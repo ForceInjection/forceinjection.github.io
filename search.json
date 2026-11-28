@@ -328,10 +328,6 @@
     "url": "/02_gpu_programming/02_cuda/gpu-memory-visual.html"
   },
   {
-    "title": "FreeCodeCamp CUDA 课 · 从 C/C++ 基础到亲手写神经网络",
-    "url": "/02_gpu_programming/02_cuda/references/cuda-course.html"
-  },
-  {
     "title": "TileLang 与 Tile-Based 编程",
     "url": "/02_gpu_programming/03_tilelang/"
   },
@@ -418,6 +414,18 @@
   {
     "title": "UMMA 深拆：tcgen05 上，反量化结果写进 TMEM",
     "url": "/02_gpu_programming/06_quant_gemm/03_umma-deep-dive.html"
+  },
+  {
+    "title": "课程目录",
+    "url": "/02_gpu_programming/99_courses/"
+  },
+  {
+    "title": "CUDA 学习课程体系：外部开源资源 × 本仓内容的完整路径",
+    "url": "/02_gpu_programming/99_courses/cuda-learning-path.html"
+  },
+  {
+    "title": "FreeCodeCamp CUDA 课 · 从 C/C++ 基础到亲手写神经网络",
+    "url": "/02_gpu_programming/99_courses/freecodecamp-cuda-course.html"
   },
   {
     "title": "华为 NPU 编程入门",
@@ -3698,6 +3706,10 @@
   {
     "title": "《Token Factory：AI 推理的成本革命》图文讲解",
     "url": "/99_misc/token_factory_talk/talk-illustrated.html"
+  },
+  {
+    "title": "Token Factory 2.0 · 逐页口播稿",
+    "url": "/99_misc/token_factory_talk/talk-script-2.0.html"
   },
   {
     "title": "390 篇新增、517 篇总量：原力注入 AI Infra 知识库 4.0 版本发布了",

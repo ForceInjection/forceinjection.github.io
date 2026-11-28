@@ -1,14 +1,42 @@
 {
-  "generated_at": "2026-11-27T22:00:07Z",
+  "generated_at": "2026-11-28T22:00:07Z",
   "window_days": 30,
   "count": 300,
   "items": [
     {
-      "title": "FreeCodeCamp CUDA 课 · 从 C/C++ 基础到亲手写神经网络",
-      "url": "/02_gpu_programming/02_cuda/references/cuda-course.html",
-      "date": "2026-11-27",
+      "title": "CUDA 学习课程体系：外部开源资源 × 本仓内容的完整路径",
+      "url": "/02_gpu_programming/99_courses/cuda-learning-path.html",
+      "date": "2026-11-28",
       "status": "new",
       "module": "GPU 编程"
+    },
+    {
+      "title": "FreeCodeCamp CUDA 课 · 从 C/C++ 基础到亲手写神经网络",
+      "url": "/02_gpu_programming/99_courses/freecodecamp-cuda-course.html",
+      "date": "2026-11-28",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "当 KV Cache 装不进内存：FAST'26 五篇论文给出的五个不同答案",
+      "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
+      "date": "2026-11-28",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "模型升级了，KV Cache 还能接着用吗：DeepSeek-V4-Flash 跨版本复用实测",
+      "url": "/09_inference_system/kv_cache/01_concepts/09_cross_model/02_cross_version_kv_reuse.html",
+      "date": "2026-11-28",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "当复用跨出同前缀与同模型：四条路线与四种对齐开销",
+      "url": "/09_inference_system/kv_cache/06_kv_reuse/01_kv-reuse-overview.html",
+      "date": "2026-11-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "AI 工厂的物理极限：CPO 光互连、CXL 解耦内存与冷存储",
@@ -224,63 +252,63 @@
       "title": "第 4 讲：对照 vLLM 的 KV 生命周期",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/hands-on-exercise.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 4 讲：课后作业",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/homework.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 4 讲：实验环境",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/lab-environment.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 4 讲：KV Cache 在 vLLM 里怎么调度与回收 — PPT 大纲",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/ppt-outline.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 4 讲：KV Cache 在 vLLM 里怎么调度与回收 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/syllabus.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 7 讲：课后作业",
       "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/homework.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 7 讲：实验环境",
       "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/lab-environment.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 7 讲：KV Cache 在 DeepSeek-V4.1-Flash 里怎么压缩 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/syllabus.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "KV Cache 八讲 — 实验环境",
       "url": "/10_ai_related_course/kv_cache_course/lab-environment.html",
       "date": "2026-11-25",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -1103,13 +1131,6 @@
       "module": "推理系统"
     },
     {
-      "title": "当复用跨出同前缀与同模型：四条路线与四种对齐开销",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/01_kv-reuse-overview.html",
-      "date": "2026-11-12",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "没有 KV Cache 的模型：delta-rule 线性注意力的推理挑战",
       "url": "/09_inference_system/linear_attention/linear-attention-serving.html",
       "date": "2026-11-12",
@@ -1642,13 +1663,6 @@
       "module": "推理系统"
     },
     {
-      "title": "当 KV Cache 装不进内存：FAST'26 五篇论文给出的五个不同答案",
-      "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "128k 上下文塞进 16 GB 内存：FAST'26 把 KV Cache 拆碎了放 SSD",
       "url": "/09_inference_system/kv_cache/03_fast26/02_solidattention.html",
       "date": "2026-11-06",
@@ -1904,77 +1918,77 @@
       "title": "第 1 讲：课后作业",
       "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/homework.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 1 讲：实验环境",
       "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/lab-environment.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 1 讲：KV Cache 为什么存在 — PPT 大纲",
       "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/ppt-outline.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 1 讲：KV Cache 为什么存在 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 2 讲：KV Cache 怎么放 — PPT 大纲",
       "url": "/10_ai_related_course/kv_cache_course/02-kv-cache-layout/ppt-outline.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 2 讲：KV Cache 怎么放 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/02-kv-cache-layout/syllabus.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 5 讲：KV Cache 怎么复用与分层 — PPT 大纲",
       "url": "/10_ai_related_course/kv_cache_course/05-kv-cache-reuse/ppt-outline.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 5 讲：KV Cache 怎么复用与分层 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/05-kv-cache-reuse/syllabus.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 7 讲：DeepSeek-V4.1-Flash 的 890 B/token",
       "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/hands-on-exercise.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 8 讲：KV Cache 怎么算容量、怎么选引擎 — 教学大纲",
       "url": "/10_ai_related_course/kv_cache_course/08-kv-capacity-planning/syllabus.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "KV Cache 八讲 — 课程总纲",
       "url": "/10_ai_related_course/kv_cache_course/syllabus.html",
       "date": "2026-11-06",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -2085,20 +2099,6 @@
     {
       "title": "大模型 Embedding 层与独立 Embedding 模型：区别与联系",
       "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/embedding/embedding.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "深入了解文本嵌入技术",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/embedding/text_embeddings_comprehensive_guide.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "LLM 评估体系——方法、基准与判断力",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/evaluation/llm_evaluation.html",
       "date": "2026-11-05",
       "status": "updated",
       "module": "LLM 理论"
