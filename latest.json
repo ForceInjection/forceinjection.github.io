@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-11-29T22:38:11Z",
+  "generated_at": "2026-11-30T22:00:03Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略",
+      "url": "/08_agentic_system/concepts/recursive-self-improvement.html",
+      "date": "2026-11-30",
+      "status": "new",
+      "module": "智能体"
+    },
     {
       "title": "CUDA 学习路径完整版：从第一行代码到手写 FlashAttention",
       "url": "/02_gpu_programming/99_courses/cuda-learning-path.html",
@@ -2092,13 +2099,6 @@
     {
       "title": "LLM 嵌入技术详解：图文指南",
       "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/embedding/LLM_embeddings_explained_visual_guide.zh-CN.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "大模型 Embedding 层与独立 Embedding 模型：区别与联系",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/embedding/embedding.html",
       "date": "2026-11-05",
       "status": "updated",
       "module": "LLM 理论"
