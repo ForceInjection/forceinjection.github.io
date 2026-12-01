@@ -1,8 +1,162 @@
 {
-  "generated_at": "2026-11-30T22:00:03Z",
+  "generated_at": "2026-12-01T22:00:04Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "118 元一卡一小时：DeepInfer 昇腾生产代码拆解（二）",
+      "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive-v2.html",
+      "date": "2026-12-01",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "《Vibe Coding 编程实战》课程提纲",
+      "url": "/10_ai_related_course/vibe-coding/《Vibe Coding 编程实战》课程提纲（对外）.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第一章 Vibe Coding 简介与环境配置",
+      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第一章-Vibe Coding 简介与环境配置.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第三章 实战练习：Hello World 项目",
+      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第三章-实战练习-HelloWorld项目.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第二章 基础交互模式",
+      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第二章-基础交互模式.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第四章 第一部分总结与进阶准备",
+      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第四章-第一部分总结与进阶准备.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第九章 AI 模型集成与智能应用开发",
+      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第九章-AI模型集成与智能应用开发.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十一章 数据分析与智能可视化",
+      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十一章-数据分析与智能可视化.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十二章 微服务架构与服务治理",
+      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十二章-微服务架构与服务治理.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十章 实时通信与消息系统",
+      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十章-实时通信与消息系统.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第七章 数据库设计与优化",
+      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第七章-数据库设计与优化.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第五章 现代前端开发实战",
+      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第五章-现代前端开发实战.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第八章 安全认证与权限管理",
+      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第八章-安全认证与权限管理.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第六章 高性能后端 API 开发",
+      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第六章-高性能后端API开发.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第二十章 部署运维与生产优化",
+      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第二十章-部署运维.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十七章 项目规划与系统架构设计",
+      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十七章-项目规划与架构设计.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十九章 高级功能与AI增强",
+      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十九章-高级功能实现.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十八章 核心业务功能开发",
+      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十八章-核心功能开发.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十三章 代码质量管理与自动化测试",
+      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十三章-代码质量管理与自动化测试.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十五章 云平台部署与 DevOps 实践",
+      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十五章-云平台部署与DevOps实践.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十六章 安全最佳实践与性能优化",
+      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十六章-安全最佳实践与性能优化.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
+    {
+      "title": "第十四章 项目管理与团队协作",
+      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十四章-项目管理与团队协作.html",
+      "date": "2026-12-01",
+      "status": "updated",
+      "module": "课程"
+    },
     {
       "title": "递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略",
       "url": "/08_agentic_system/concepts/recursive-self-improvement.html",
@@ -1948,160 +2102,6 @@
       "date": "2026-11-06",
       "status": "updated",
       "module": "课程"
-    },
-    {
-      "title": "第 2 讲：KV Cache 怎么放 — PPT 大纲",
-      "url": "/10_ai_related_course/kv_cache_course/02-kv-cache-layout/ppt-outline.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 2 讲：KV Cache 怎么放 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/02-kv-cache-layout/syllabus.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲：KV Cache 怎么复用与分层 — PPT 大纲",
-      "url": "/10_ai_related_course/kv_cache_course/05-kv-cache-reuse/ppt-outline.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲：KV Cache 怎么复用与分层 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/05-kv-cache-reuse/syllabus.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲：DeepSeek-V4.1-Flash 的 890 B/token",
-      "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/hands-on-exercise.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 8 讲：KV Cache 怎么算容量、怎么选引擎 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/08-kv-capacity-planning/syllabus.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "KV Cache 八讲 — 课程总纲",
-      "url": "/10_ai_related_course/kv_cache_course/syllabus.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "素材：成本技术（物理三维框架 / 模型架构 / KV Cache / 硬件 / 价格历史）",
-      "url": "/99_misc/token_factory_talk/references/04-cost-technology.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "杂项"
-    },
-    {
-      "title": "57 行代码的 FlashAttention：TileLang 前向算子源码级拆解",
-      "url": "/02_gpu_programming/03_tilelang/02_tilelang_flash_attention.html",
-      "date": "2026-11-06",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "TileLang 快速入门",
-      "url": "/02_gpu_programming/03_tilelang/01_tilelang_quick_start.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "DeepWiki 使用方法与技术原理深度分析",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/deepwiki/deepwiki_usage_and_technical_analysis.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "订单履约 Agent 需求分析",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/design/order_fulfillment_agent_requirement_analysis.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "订单履约 Agent 系统设计文档",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/design/order_fulfillment_agent_system_design.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "科研助手 Agent 需求与场景清单",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/design/research_assistant.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "《Building Research Agents for Tech Insights》深度解读",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/research_agents/building_research_agents_for_tech_insights.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "Cursor IDE 架构概览",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/research_agents/cursor-deepsearch.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "Databricks Assistant Data Science Agent 使用场景指南",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/research_agents/databricks_data_agent.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "深度解读「通义 DeepResearch」：ReAct 范式驱动的智能 Agent 架构",
-      "url": "/06_llm_theory_and_fundamentals/deep_research/research_agents/qwen_deepresearch_analysis.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "图解注意力算力账：从 171.7 亿格，到 2048 格",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/architecture_evolution/attention_compute_fifteen_charts.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "LLM 架构演进史——从 GPT-1 到 DeepSeek-V3 的七个拐点",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/architecture_evolution/llm_architecture_evolution.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "一文读懂思维链（Chain-of-Thought, CoT）",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/cot/chain_of_thought_cot_intro.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
-    },
-    {
-      "title": "LLM 嵌入技术详解：图文指南",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/embedding/LLM_embeddings_explained_visual_guide.zh-CN.html",
-      "date": "2026-11-05",
-      "status": "updated",
-      "module": "LLM 理论"
     }
   ]
 }
