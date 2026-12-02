@@ -644,6 +644,10 @@
     "url": "/03_ai_cluster_ops/02_infiniband/01_ib_network_theory.html"
   },
   {
+    "title": "以太网 AI 网络：UEC 1.1、Spectrum-X 与 Scale-up 的三条路线",
+    "url": "/03_ai_cluster_ops/02_infiniband/02_ethernet_ai_networks.html"
+  },
+  {
     "title": "InfiniBand 网卡健康检查脚本使用说明",
     "url": "/03_ai_cluster_ops/02_infiniband/health/"
   },
@@ -708,6 +712,10 @@
     "url": "/03_ai_cluster_ops/04_gpu_scheduling/04_gpu_sharing_scheduling.html"
   },
   {
+    "title": "NVL72 时代：NVLink 域从 8 卡到 72 卡，调度假设要重写",
+    "url": "/03_ai_cluster_ops/04_gpu_scheduling/05_nvl72_rack_scale.html"
+  },
+  {
     "title": "数据中心市场与容量",
     "url": "/03_ai_cluster_ops/05_datacenter/"
   },
@@ -718,6 +726,10 @@
   {
     "title": "GPUDirect Async 深拆：把通信的控制权从 CPU 手里拿回来",
     "url": "/03_ai_cluster_ops/06_gpudirect_async/01_gpudirect-async-deep-dive.html"
+  },
+  {
+    "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
+    "url": "/03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.html"
   },
   {
     "title": "云原生 AI 平台",
@@ -2210,10 +2222,6 @@
   {
     "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
     "url": "/09_inference_system/parallelism/parallelism_strategies.html"
-  },
-  {
-    "title": "parallelism visual",
-    "url": "/09_inference_system/parallelism/parallelism_visual.html"
   },
   {
     "title": "Prefill 与 Decode：两阶段的推理机制",

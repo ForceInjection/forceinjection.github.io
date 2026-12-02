@@ -1,8 +1,141 @@
 {
-  "generated_at": "2026-12-01T22:00:04Z",
+  "generated_at": "2026-12-02T22:00:03Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "GPU 设备属性查询：写 Kernel 前先查这张卡的并行上限",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/01_device_query.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "nvidia-smi 场景速查",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/03_nvidia_smi_guide.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "nvtop 快速入门",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/04_nvtop_guide.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "DCGM 监控实操",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/05_dcgm_monitoring.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPU 集群健康检查",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/06_gpu_health_check.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPU 进程与资源管理",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/07_gpu_process_management.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "以太网 AI 网络：UEC 1.1、Spectrum-X 与 Scale-up 的三条路线",
+      "url": "/03_ai_cluster_ops/02_infiniband/02_ethernet_ai_networks.html",
+      "date": "2026-12-02",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL 技术理论深度解析",
+      "url": "/03_ai_cluster_ops/03_nccl/01_nccl_theory.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL 单卡验证指南",
+      "url": "/03_ai_cluster_ops/03_nccl/02_nccl_helloworld.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL 测试验证工具说明文档",
+      "url": "/03_ai_cluster_ops/03_nccl/03_nccl_tutorial.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL 基准测试方法论",
+      "url": "/03_ai_cluster_ops/03_nccl/04_nccl_benchmark.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL Debug 输出实战解读",
+      "url": "/03_ai_cluster_ops/03_nccl/05_nccl_debug_output.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NCCL 通信路径逐层压测——从 NVLink 到 PCIe Fallback",
+      "url": "/03_ai_cluster_ops/03_nccl/06_nccl_path_benchmark.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPU 调度为什么比 CPU 调度难——碎片化、拓扑、Gang Scheduling",
+      "url": "/03_ai_cluster_ops/04_gpu_scheduling/01_gpu_scheduling_problem.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "拓扑感知调度——让调度器知道 NVLink 和 NUMA",
+      "url": "/03_ai_cluster_ops/04_gpu_scheduling/03_topology_aware_scheduling.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "NVL72 时代：NVLink 域从 8 卡到 72 卡，调度假设要重写",
+      "url": "/03_ai_cluster_ops/04_gpu_scheduling/05_nvl72_rack_scale.html",
+      "date": "2026-12-02",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.html",
+      "date": "2026-12-02",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "专家并行（EP）深度解析——MoE 时代的第五种并行维度",
+      "url": "/09_inference_system/parallelism/expert_parallelism_deep_dive.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
+      "url": "/09_inference_system/parallelism/parallelism_strategies.html",
+      "date": "2026-12-02",
+      "status": "updated",
+      "module": "推理系统"
+    },
     {
       "title": "118 元一卡一小时：DeepInfer 昇腾生产代码拆解（二）",
       "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive-v2.html",
@@ -1969,139 +2102,6 @@
       "date": "2026-11-06",
       "status": "updated",
       "module": "推理系统"
-    },
-    {
-      "title": "压缩后的 Key 就是索引：AAAI'26 Self-Indexing KVCache 让 KV 内存少占 78%",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/02_self-indexing.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "压 KV 要赶在旋转之前：NeurIPS 2025 SALS 压到 1/8，访存只剩基线 5.8%",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/03_sals.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "丢掉的 KV 还能重建：NeurIPS 2026 EchoKV 缓存减半保住 97% 精度、可按需切换",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/04_echokv.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "当百万 Token KV Cache 从 250GB 降到 5GB：推理系统的新挑战",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/05-post-kv-cache-era.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "七池与八池：HiCache 支持 DeepSeek V4 与 V4.1 的不同接法",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/07-multilevel-cache.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "EchoKV 精读报告（NeurIPS 2026）",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/references/echokv-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "Self-Indexing KVCache 精读报告",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/references/self-indexing-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "推理量化技术基础：FP8、INT8 与 FP4 的格式、粒度与算法",
-      "url": "/09_inference_system/model_optimization/inference_quantization.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "MTP 深度解析：把投机能力训进模型里",
-      "url": "/09_inference_system/model_optimization/mtp-multi-token-prediction.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
-      "url": "/09_inference_system/parallelism/parallelism_strategies.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "为什么 GPU 生成每个 token 时利用率不到 5%？——Prefill 与 Decode 深度拆解",
-      "url": "/09_inference_system/prefill_decode/prefill_decode_qkv_calculation.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "SGLang HiSparse：当稀疏注意力从算法变为系统组件",
-      "url": "/09_inference_system/sglang/hisparse_deep_dive.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "MoE 与百万上下文：请求怎么分卡，长文怎么切",
-      "url": "/09_inference_system/sglang/sglang-dp-attention-dcp.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "SGLang KV Pool 管理：物理存储、Radix Tree 索引与请求视图",
-      "url": "/09_inference_system/sglang/sglang-kv-pool-management.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
-      "url": "/09_inference_system/vllm/module_analysis/speculative_decoding_landscape.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "第 1 讲：课后作业",
-      "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/homework.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲：实验环境",
-      "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/lab-environment.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲：KV Cache 为什么存在 — PPT 大纲",
-      "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/ppt-outline.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲：KV Cache 为什么存在 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "课程"
     }
   ]
 }

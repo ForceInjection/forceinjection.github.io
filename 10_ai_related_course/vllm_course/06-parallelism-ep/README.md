@@ -6,6 +6,8 @@
 
 知识链：`ParallelConfig` 六轴(TP/PP/PCP/DP/DCP/EP)→ 进程组初始化（九种 group，按 rank 布局）→ attention 层走 TP 切分 + allreduce 优先级链 → MoE 层走 EP（dispatch/combine 抽象 + all2all 后端族）→ Wide-EP 部署形态（`EP_SIZE` = TP×DP 自动计算）。
 
+配套交互页：[assets/parallelism-explorer.html](assets/parallelism-explorer.html)——六种部署形态（单机 TP8 / DP8+EP8 / PCP8，双机 TP8×PP2 / DP16+EP16 / PCP8×DCP8⊕DP8）× 权重 / KV Cache 视图切换，点 GPU 卡片看它与其他卡的异同（哪些是复制、哪些独有，PCP/DCP 形态附对比条联动高亮）；PCP/DCP 与 P/D 双机形态依据 [vLLM 博客（GLM-5.3 on 16×H200，2026-10-23）](https://vllm.ai/blog/2026-10-23-glm53-part2-pcp-dcp-hisparse)，性能数字为厂商口径。
+
 ## 一、nano 已学形态（回顾）
 
 先修课第 8 课你看过的 nano TP（`nanovllm/engine/model_runner.py`）：
@@ -42,7 +44,7 @@ attention 与稠密层走经典 TP 切分：`ColumnParallelLinear`（列切，`l
 
 ### 环节 4:EP——专家怎么切
 
-MoE 层的并行判定在 `FusedMoEParallelConfig`（`fused_moe/config.py:1067`）：`use_ep = (DP×PCP×TP > 1) and enable_expert_parallel`（`:1260-1264`）；**开 EP 后专家层的 `tp_size` 置 1**——每只专家整只放在一张卡上，无张量切分（`:1292-1296`）。专家放置：`determine_expert_map`（`expert_map_manager.py:22`，linear 连续分段或 `round_robin`；`deepep_ll`/nixl_ep 强制 `round_robin`，`:137-139`）；EPLB 动态重平衡在 `vllm/distributed/eplb/`。
+MoE 层的并行判定在 `FusedMoEParallelConfig`（`fused_moe/config.py:1067`）：`use_ep = (DP×PCP×TP > 1) and enable_expert_parallel`（`:1260-1264`）；**开 EP 后专家层的 `tp_size` 置 1**——每只专家整只放在一张卡上，无张量切分（`:1292-1296`）。专家放置：`determine_expert_placement_strategy`（`expert_map_manager.py:116`，默认 `linear` 连续分段；`round_robin` 需显式 `--expert-placement-strategy round_robin`，且仅 grouped-expert 模型 + deepep_ll/nixl_ep 后端时保留，其余情况回退 `linear`，`:123-141`）；EPLB 动态重平衡在 `vllm/distributed/eplb/`。
 
 token 的往返走 **dispatch/combine 抽象**：接口 `FusedMoEPrepareAndFinalize`（`modular_kernel.py:241`），后端实现族在 `fused_moe/prepare_finalize/`（`deepep_ht` / `deepep_ll` / `deepep_v2` / `flashinfer_nvlink_one_sided`/two_sided / moonep / mori / `nixl_ep` / passthrough / batched 等），通信实体是 EP 组上的 all2all manager（`device_communicators/all2all.py`：AgRs 拼装版 / DeepEP HT / DeepEP LL）。deepep 的触发条件（`fused_moe/config.py:1094-1103`）：`use_ep` **且** DP（或 PCP/SP）>1 **且** `all2all_backend=="deepep_*"`。
 
