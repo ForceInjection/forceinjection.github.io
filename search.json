@@ -2992,6 +2992,10 @@
     "url": "/10_ai_related_course/vllm_course/01-engine-architecture/homework.html"
   },
   {
+    "title": "第 1 讲图解教程：引擎总架构——从单进程到三进程（学生版）",
+    "url": "/10_ai_related_course/vllm_course/01-engine-architecture/lecture-1-walkthrough.html"
+  },
+  {
     "title": "第 1 讲：引擎总架构 — PPT 大纲",
     "url": "/10_ai_related_course/vllm_course/01-engine-architecture/ppt-outline.html"
   },
@@ -3014,6 +3018,10 @@
   {
     "title": "第 2 讲课后作业",
     "url": "/10_ai_related_course/vllm_course/02-scheduler/homework.html"
+  },
+  {
+    "title": "第 2 讲图解教程：调度器——从 FIFO 到策略化（学生版）",
+    "url": "/10_ai_related_course/vllm_course/02-scheduler/lecture-2-walkthrough.html"
   },
   {
     "title": "第 2 讲：调度器 — PPT 大纲",
@@ -3040,6 +3048,10 @@
     "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/homework.html"
   },
   {
+    "title": "第 3 讲图解教程：KV cache 管理——PagedAttention 的生与死（学生版）",
+    "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/lecture-3-walkthrough.html"
+  },
+  {
     "title": "第 3 讲：KV cache 管理 — PPT 大纲",
     "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/ppt-outline.html"
   },
@@ -3058,6 +3070,10 @@
   {
     "title": "第 4 讲课后作业",
     "url": "/10_ai_related_course/vllm_course/04-attention-backends/homework.html"
+  },
+  {
+    "title": "第 4 讲图解教程：注意力后端——从 if-else 到后端矩阵（学生版）",
+    "url": "/10_ai_related_course/vllm_course/04-attention-backends/lecture-4-walkthrough.html"
   },
   {
     "title": "第 4 讲：注意力后端 — PPT 大纲",
@@ -3084,6 +3100,10 @@
     "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/homework.html"
   },
   {
+    "title": "第 5 讲图解教程：CUDA Graph 与编译（学生版）",
+    "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/lecture-5-walkthrough.html"
+  },
+  {
     "title": "第 5 讲：CUDA Graph 与编译 — PPT 大纲",
     "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/ppt-outline.html"
   },
@@ -3102,6 +3122,10 @@
   {
     "title": "第 6 讲课后作业",
     "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/homework.html"
+  },
+  {
+    "title": "第 6 讲图文教材：并行——从 TP 到 EP",
+    "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/lecture-6-walkthrough.html"
   },
   {
     "title": "第 6 讲：并行 TP 到 EP — PPT 大纲",
@@ -3124,6 +3148,10 @@
     "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/homework.html"
   },
   {
+    "title": "第 7 讲图解教程：投机解码（学生版）",
+    "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/lecture-7-walkthrough.html"
+  },
+  {
     "title": "第 7 讲：投机解码 — PPT 大纲",
     "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/ppt-outline.html"
   },
@@ -3144,6 +3172,10 @@
     "url": "/10_ai_related_course/vllm_course/08-quantization/homework.html"
   },
   {
+    "title": "第 8 讲图解教程：量化——从 checkpoint 识别到 kernel 路由（学生版）",
+    "url": "/10_ai_related_course/vllm_course/08-quantization/lecture-8-walkthrough.html"
+  },
+  {
     "title": "第 8 讲：量化 — PPT 大纲",
     "url": "/10_ai_related_course/vllm_course/08-quantization/ppt-outline.html"
   },
@@ -3162,6 +3194,10 @@
   {
     "title": "第 9 讲课后作业",
     "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/homework.html"
+  },
+  {
+    "title": "第 9 讲图解教程：KV 分载与 PD 分离（学生版）",
+    "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/lecture-9-walkthrough.html"
   },
   {
     "title": "第 9 讲：KV 分载与 PD 分离 — PPT 大纲",
@@ -3186,6 +3222,10 @@
   {
     "title": "第 10 讲课后作业",
     "url": "/10_ai_related_course/vllm_course/10-production-ops/homework.html"
+  },
+  {
+    "title": "第 10 讲图解教程：生产运维与生态——从一次请求到一组服务（学生版）",
+    "url": "/10_ai_related_course/vllm_course/10-production-ops/lecture-10-walkthrough.html"
   },
   {
     "title": "第 10 讲：生产运维与生态 — PPT 大纲",

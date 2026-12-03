@@ -1,8 +1,106 @@
 {
-  "generated_at": "2026-12-02T22:00:03Z",
+  "generated_at": "2026-12-03T22:00:04Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "第 1 讲图解教程：引擎总架构——从单进程到三进程（学生版）",
+      "url": "/10_ai_related_course/vllm_course/01-engine-architecture/lecture-1-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 2 讲图解教程：调度器——从 FIFO 到策略化（学生版）",
+      "url": "/10_ai_related_course/vllm_course/02-scheduler/lecture-2-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 3 讲图解教程：KV cache 管理——PagedAttention 的生与死（学生版）",
+      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/lecture-3-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 4 讲图解教程：注意力后端——从 if-else 到后端矩阵（学生版）",
+      "url": "/10_ai_related_course/vllm_course/04-attention-backends/lecture-4-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 5 讲图解教程：CUDA Graph 与编译（学生版）",
+      "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/lecture-5-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 6 讲课后作业",
+      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/homework.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 6 讲：并行 TP 到 EP — PPT 大纲",
+      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/ppt-outline.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 6 讲教学大纲：并行：TP 到 EP",
+      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/syllabus.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 7 讲图解教程：投机解码（学生版）",
+      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/lecture-7-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 8 讲图解教程：量化——从 checkpoint 识别到 kernel 路由（学生版）",
+      "url": "/10_ai_related_course/vllm_course/08-quantization/lecture-8-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 9 讲图解教程：KV 分载与 PD 分离（学生版）",
+      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/lecture-9-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 10 讲图解教程：生产运维与生态——从一次请求到一组服务（学生版）",
+      "url": "/10_ai_related_course/vllm_course/10-production-ops/lecture-10-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "GPU 进程与资源管理",
+      "url": "/03_ai_cluster_ops/01_gpu_ops/07_gpu_process_management.html",
+      "date": "2026-12-03",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "第 6 讲图文教材：并行——从 TP 到 EP",
+      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/lecture-6-walkthrough.html",
+      "date": "2026-12-03",
+      "status": "new",
+      "module": "课程"
+    },
     {
       "title": "GPU 设备属性查询：写 Kernel 前先查这张卡的并行上限",
       "url": "/03_ai_cluster_ops/01_gpu_ops/01_device_query.html",
@@ -34,13 +132,6 @@
     {
       "title": "GPU 集群健康检查",
       "url": "/03_ai_cluster_ops/01_gpu_ops/06_gpu_health_check.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "GPU 进程与资源管理",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/07_gpu_process_management.html",
       "date": "2026-12-02",
       "status": "updated",
       "module": "集群运维"
@@ -762,27 +853,6 @@
     {
       "title": "第 6 讲课堂实验",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 6 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 6 讲：并行 TP 到 EP — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 6 讲教学大纲：并行：TP 到 EP",
-      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/syllabus.html",
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"
@@ -2029,76 +2099,6 @@
     {
       "title": "NEO（MLSys 2025）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/neo-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "Strata（OSDI '26）精读报告",
-      "url": "/09_inference_system/kv_cache/04_memory_tiering/references/strata-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "缓存命中的 1 个 bit 出卖了你：NDSS'25 PromptPeek 平均 99% 成功率复原他人 prompt",
-      "url": "/09_inference_system/kv_cache/05_kv_security/02_i-know-what-you-asked.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "你的 prompt 就存在 KV Cache 里：NDSS'26 三类攻击逐 token 复原输入，KV-Cloak 以 prefill 0.45% 的延迟挡住",
-      "url": "/09_inference_system/kv_cache/05_kv_security/03_shadow-in-the-cache.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "0.03 秒命中、0.1 秒未命中：ICML'25 审计发现 7 家 LLM API 跨用户共享 prompt 缓存",
-      "url": "/09_inference_system/kv_cache/05_kv_security/04_auditing-prompt-caching.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "Auditing Prompt Caching（ICML 2025）精读报告",
-      "url": "/09_inference_system/kv_cache/05_kv_security/references/auditing-prompt-caching-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "PromptPeek（NDSS '25）精读报告 ——《I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving》",
-      "url": "/09_inference_system/kv_cache/05_kv_security/references/i-know-what-you-asked-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "缓存不必同前缀：NeurIPS 2025 KVLink 把 RAG 首 token 延迟最高降 96%",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/02_kvlink.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "借来的 KV 不能全借：NSDI'26 DroidSpeak 只重算约一成层，预填充最高快 3.1×",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/03_droidspeak.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "DroidSpeak（NSDI '26）精读报告",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/references/droidspeak-report.html",
-      "date": "2026-11-06",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "当压缩表示被继续使用：三篇论文给出的三种二次决策",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/01_kv-compression-overview.html",
       "date": "2026-11-06",
       "status": "updated",
       "module": "推理系统"
