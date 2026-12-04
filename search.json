@@ -1476,6 +1476,10 @@
     "url": "/08_agentic_system/papers/deep-research-agent.html"
   },
   {
+    "title": "DeepSeek《系统性风险管理政策摘要》精读报告",
+    "url": "/08_agentic_system/reports/deepseek-systemic-risk-policy.html"
+  },
+  {
     "title": "智能体工程现状",
     "url": "/08_agentic_system/reports/langchain-state-of-agent-engineering.html"
   },
@@ -2178,6 +2182,18 @@
   {
     "title": "LLM 模型推理显存占用深度的分析",
     "url": "/09_inference_system/memory_calc/memory_analysis.html"
+  },
+  {
+    "title": "MiniMax M4（MiniMax-AI，2026-12）",
+    "url": "/09_inference_system/minimax_m4/"
+  },
+  {
+    "title": "当 KV Cache 住进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
+    "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html"
+  },
+  {
+    "title": "MiniMax M4 技术报告精读报告——兼与公众号发布文对照",
+    "url": "/09_inference_system/minimax_m4/minimax-m4-report.html"
   },
   {
     "title": "模型优化技术",
