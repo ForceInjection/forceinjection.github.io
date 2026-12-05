@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-05T01:36:40Z",
+  "generated_at": "2026-12-05T05:25:59Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
+      "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html",
+      "date": "2026-12-05",
+      "status": "new",
+      "module": "推理系统"
+    },
     {
       "title": "DeepSeek《系统性风险管理政策摘要》精读报告",
       "url": "/08_agentic_system/reports/deepseek-systemic-risk-policy.html",
@@ -15,13 +22,6 @@
       "url": "/09_inference_system/kv_cache/04_memory_tiering/01_memory-tiering-overview.html",
       "date": "2026-12-05",
       "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
-      "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html",
-      "date": "2026-12-05",
-      "status": "new",
       "module": "推理系统"
     },
     {
