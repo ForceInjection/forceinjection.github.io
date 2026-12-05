@@ -2188,11 +2188,11 @@
     "url": "/09_inference_system/minimax_m4/"
   },
   {
-    "title": "当 KV Cache 住进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
+    "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
     "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html"
   },
   {
-    "title": "MiniMax M4 技术报告精读报告——兼与公众号发布文对照",
+    "title": "MiniMax M4 技术报告精读报告",
     "url": "/09_inference_system/minimax_m4/minimax-m4-report.html"
   },
   {
