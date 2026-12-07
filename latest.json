@@ -1,8 +1,120 @@
 {
-  "generated_at": "2026-12-06T22:00:06Z",
+  "generated_at": "2026-12-07T22:00:05Z",
   "window_days": 30,
-  "count": 228,
+  "count": 242,
   "items": [
+    {
+      "title": "AI 发现的密码学弱点影响了什么：一次「银河级」攻击的完整拆解",
+      "url": "/08_agentic_system/reports/ai-crypto-event/ai-crypto-event.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/01-cirg-statement-1.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/02-anthropic-openai-joint-statement.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/03-joint-statement-pqc-transition.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/04-aaronson-now-it-can-be-told.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/05-quantum-computing-report.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Anthropic's quantum lattice attack is out, and it falls far short of ML-KEM",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/06-mlq-anthropic-lattice-attack.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Anthropic Post-Quantum Cryptography Breakthrough",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/07-vulncheck-anthropic-pqc.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Discovering cryptographic weaknesses with Claude",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/08-anthropic-claude-crypto-weaknesses.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/09-government-pqc-statement.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/10-cloudflare-pqc-still-secure.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/11-valsorda-nsa-reading.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/12-schneier-nsa-urging-pqc.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "SMBlog -- 3 December 2026",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/13-bellovin-smblog-nsa-advisory.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/14-nist-statement.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Nearly 39,000 dormant Bitcoin move as CryptoQuant CEO signals possible quantum wallet migration",
+      "url": "/08_agentic_system/reports/ai-crypto-event/references/15-cryptonews-dormant-wallets.html",
+      "date": "2026-12-07",
+      "status": "new",
+      "module": "智能体"
+    },
     {
       "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
       "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html",
@@ -1554,7 +1666,7 @@
       "title": "手搓 RoPE：一百行 numpy 讲透旋转位置编码",
       "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/positional_encoding/hand_roll_rope.html",
       "date": "2026-11-09",
-      "status": "new",
+      "status": "updated",
       "module": "LLM 理论"
     },
     {
@@ -1584,20 +1696,6 @@
       "date": "2026-11-09",
       "status": "new",
       "module": "GPU 编程"
-    },
-    {
-      "title": "TTFT 多了 15 毫秒之后：一套实证过的 KV Cache 性能分析方法论",
-      "url": "/09_inference_system/kv_cache/08_methodology/01_kv-cache-perf-methodology.html",
-      "date": "2026-11-07",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "位置编码：从 Sinusoidal 到 RoPE",
-      "url": "/06_llm_theory_and_fundamentals/llm_basic_concepts/positional_encoding/positional_encoding.html",
-      "date": "2026-11-07",
-      "status": "updated",
-      "module": "LLM 理论"
     }
   ]
 }
