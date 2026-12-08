@@ -2256,6 +2256,10 @@
     "url": "/09_inference_system/minimax_m4/mflashkv-open-source.html"
   },
   {
+    "title": "MFlashKV 论文解读",
+    "url": "/09_inference_system/minimax_m4/mflashkv-paper.html"
+  },
+  {
     "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
     "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html"
   },

@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-07T22:00:05Z",
+  "generated_at": "2026-12-08T00:30:06Z",
   "window_days": 30,
-  "count": 242,
+  "count": 244,
   "items": [
+    {
+      "title": "MFlashKV 开源解析：把 GPU 驱动的 SSD I/O 引擎拆开看",
+      "url": "/09_inference_system/minimax_m4/mflashkv-open-source.html",
+      "date": "2026-12-08",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "MFlashKV 论文解读",
+      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
+      "date": "2026-12-08",
+      "status": "new",
+      "module": "推理系统"
+    },
     {
       "title": "AI 发现的密码学弱点影响了什么：一次「银河级」攻击的完整拆解",
       "url": "/08_agentic_system/reports/ai-crypto-event/ai-crypto-event.html",
