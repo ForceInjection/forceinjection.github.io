@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:30:06Z",
+  "generated_at": "2026-12-08T22:00:07Z",
   "window_days": 30,
   "count": 244,
   "items": [
@@ -1708,7 +1708,7 @@
       "title": "launch、occupancy、overlap：什么时候手写 kernel，什么时候交给编译器",
       "url": "/02_gpu_programming/05_compiler/01_kernel-compiler-megakernel.html",
       "date": "2026-11-09",
-      "status": "new",
+      "status": "updated",
       "module": "GPU 编程"
     }
   ]
