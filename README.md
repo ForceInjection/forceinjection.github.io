@@ -420,7 +420,7 @@ SFT 之后把推理能力推上去要靠 RL，而 RL 的 rollout 由推理引擎
   - [Continuous Batching 深度解析](09_inference_system/prefill_decode/continuous_batching.md) - 静态批处理的三重浪费、vLLM V1 的 token-level 统一调度与 SGLang prefill-first 主动驱逐
 - [大模型推理并行策略](09_inference_system/parallelism/parallelism_strategies.md)（[交互可视化](10_ai_related_course/vllm_course/06-parallelism-ep/assets/parallelism-explorer.html)） - DP、TP、PP、EP、SP 五种策略的统一拆解与混合部署案例
   - [专家并行（EP）深度解析](09_inference_system/parallelism/expert_parallelism_deep_dive.md) - EP 独立深度文章：DP/TP/PP 为什么解决不了 MoE、All-to-All 通信模式、EP+DP 耦合、DeepEP 低延迟后端、EPLB 负载均衡、选型决策
-- [从推理调度到 CXL 一致性：SOSP 2026 十三篇系统论文精读](09_inference_system/sosp2026/sosp2026-systems-review.md) - OS 顶会 13 篇综述（AI 相关 9 篇 + CXL 介质层 4 篇）：Janus 多 LLM 调度、Bedrock 全球多区域服务、LLM-42 确定性推理、ACDC 离线推理刻画、StreamEP 无屏障 MoE 解码、CrystalLLM 训练仿真、Ave agentic 内核优化、YoloFS Agent 原生文件系统、Skill VM、Borges CXL 共享日志、Disk-Based LSMs 索引、StarfishOS 单系统映像、XTRA 分布式事务，四条主线 + 折扣清单，分篇笔记与 PDF 同目录归档
+- [从推理调度到 CXL 一致性：SOSP 2026 十三篇系统论文精读](09_inference_system/sosp2026/sosp2026-systems-review.md) - OS 顶会 13 篇综述（AI 相关 9 篇 + CXL 介质层 4 篇）：Janus 多 LLM 调度、Bedrock 全球多区域服务、LLM-42 确定性推理、ACDC 离线推理刻画、StreamEP 无屏障 MoE 解码、CrystalLLM 训练仿真、Ave agentic 内核优化、YoloFS Agent 原生文件系统、Skill VM、Borges CXL 共享日志、Disk-Based LSMs 索引、StarfishOS 单系统映像、XTRA 分布式事务，四条主线 + 适用边界，分篇笔记与 PDF 同目录归档
 
 ### 9.2 核心框架与平台
 
@@ -646,7 +646,7 @@ DeepSeek 模型极致性能优化实战，深度解析 vLLM 宽端点 (Wide Endp
 **认知与基础理论**：
 
 - [世界模型简介](08_agentic_system/concepts/world-model-introduction.md) - 解析智能体理解世界的内部引擎
-- [递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略](08_agentic_system/concepts/recursive-self-improvement.md) - RSI 的三级工程台阶（AlphaEvolve 反哺训练基础设施、DGM 自改、2026 年实验室研发战略）、METR 时间线、三条边界、开源复现 OpenEvolve 与带折扣清单的总评，数字经一手来源核对
+- [递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略](08_agentic_system/concepts/recursive-self-improvement.md) - RSI 的三级工程台阶（AlphaEvolve 反哺训练基础设施、DGM 自改、2026 年实验室研发战略）、METR 时间线、三条边界、开源复现 OpenEvolve 与带适用边界的总评，数字经一手来源核对
 
 ### 10.2 核心工程组件与基础设施
 
@@ -853,6 +853,12 @@ AI 进入**开发流程**与**应用架构**之外，还有一条线：进入**�
 - [《FDE：AI落地实战指南》导读](11_ai_native_everything/fde/fde-ai-landing-guide.md) - 樊中恺（百度主任架构师、文心应用技术负责人）著，人民邮电出版社 2026 年 10 月出版。七篇三十章的骨架，五种死法、访谈提问法与"工作化石"三处要点，以及第 22 章按周复盘的案例写法
 - [FDE 落地最大的难点：有结果责任，没有组织权力](11_ai_native_everything/fde/fde-result-responsibility-without-authority.md) - 把五种死法、24 个案例与 80/95/99 归结为责任、权力、激励三个错位；提出责任、权限、能力、知识四次移交，以及合同、效果基线与产品化闸门的落地做法
 - [别让写代码的 Agent 评审自己：AI 代码评审的三道闸门](11_ai_native_everything/vibe_coding/docs/ai-code-review-three-gates.md) - 生成成本归零后评审成为新瓶颈：METR 实验自评 +20% 实测 −19% 的感知差、LLM 评审的否定盲区、假统计传播三个信号失真；给出机械门（确定性脚本）、流程门（六步自评审）、多 Agent 门（Builder–Critic 信息边界）三道闸门，融合 OpenCodeReview 三阶段架构与公开研究数据，含 6 张手绘图
+
+---
+
+## 14. 视频生成模型
+
+- [视频生成模型地图：两篇综述的整理与导读](12_video_generation/01-视频生成模型综述整理.md) - 基于 TMLR《Survey of Video Diffusion Models》（93 页）与《Controllable Video Generation: A Survey》（41 页）的地图式整理：范式演化（GAN/自回归→扩散→流匹配 DiT）、视频化三个新问题（时序一致/时空潜空间/数据算力）、VAE 演化线五阶段、可控性七类信号；第六节给出综述缺口（视频 DiT 推理成本）作为后续方向，综述 PDF 同目录归档
 
 ---
 

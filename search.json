@@ -2252,6 +2252,10 @@
     "url": "/09_inference_system/minimax_m4/"
   },
   {
+    "title": "算力受限下的万亿 MoE：M4 的五个系统对策",
+    "url": "/09_inference_system/minimax_m4/m4-deployment-stack.html"
+  },
+  {
     "title": "MFlashKV 开源解析：把 GPU 驱动的 SSD I/O 引擎拆开看",
     "url": "/09_inference_system/minimax_m4/mflashkv-open-source.html"
   },
@@ -3390,6 +3394,14 @@
   {
     "title": "别让写代码的 Agent 评审自己：AI 代码评审的三道闸门",
     "url": "/11_ai_native_everything/vibe_coding/docs/ai-code-review-three-gates.html"
+  },
+  {
+    "title": "视频生成模型（12_video_generation）",
+    "url": "/12_video_generation/"
+  },
+  {
+    "title": "视频生成模型地图：两篇综述的整理与导读",
+    "url": "/12_video_generation/01-视频生成模型综述整理.html"
   },
   {
     "title": "Agent Skills (AI 技能)",

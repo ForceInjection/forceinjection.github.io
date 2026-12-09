@@ -138,4 +138,4 @@ _论文图源：Figure 6 · 原文第 10 页（papers/mflashkv-minimax.pdf）_
 - 开源仓库：[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)（HEAD `d9abc9d`，2026-12-06；本文 file:line 锚点均指向此版本）
 - 论文：_MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving_，35 页，[papers/mflashkv-minimax.pdf](papers/mflashkv-minimax.pdf)（随仓 `docs/` 归档）
 - 官方公告：[MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%](https://mp.weixin.qq.com/s/CZPsRTL-NxZDkKAEw8kMEw)，抓取 2026-12-07
-- 前作与本系列：[MiniMax M4 技术报告精读](minimax-m4-report.md)（MSA2 机制逐条核对）· [MSA2 + MFlashKV 与五篇系统侧论文的路线对照](mflashkv-vs-tiering.md)（第六条路线「计划暴露」与开源问题清单出处）· [本目录门户](README.md)
+- 前作与本系列：[MiniMax M4 技术报告精读](minimax-m4-report.md)（MSA2 机制逐条核对）· [MSA2 + MFlashKV 与五篇系统侧论文的路线对照](mflashkv-vs-tiering.md)（第六条路线「计划暴露」与开源问题清单出处）· [MFlashKV 论文解读](mflashkv-paper.md)（姊妹篇，论文文本层逐数核对）· [算力受限下的万亿 MoE：M4 的五个系统对策](m4-deployment-stack.md)（部署栈全景，本文的部署栈定位为其第三节）· [本目录门户](README.md)
