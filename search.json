@@ -316,6 +316,10 @@
     "url": "/02_gpu_programming/02_cuda/21_write_attention_from_scratch.html"
   },
   {
+    "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
+    "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html"
+  },
+  {
     "title": "bank conflict visual",
     "url": "/02_gpu_programming/02_cuda/bank-conflict-visual.html"
   },

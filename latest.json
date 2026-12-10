@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-10T06:57:58Z",
+  "generated_at": "2026-12-10T22:00:07Z",
   "window_days": 30,
-  "count": 275,
+  "count": 276,
   "items": [
+    {
+      "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
+      "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "GPU 编程"
+    },
     {
       "title": "视频生成模型地图：两篇综述的整理与导读",
       "url": "/12_video_generation/01-video-generation-survey-map.html",
