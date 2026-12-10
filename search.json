@@ -3401,7 +3401,27 @@
   },
   {
     "title": "视频生成模型地图：两篇综述的整理与导读",
-    "url": "/12_video_generation/01-视频生成模型综述整理.html"
+    "url": "/12_video_generation/01-video-generation-survey-map.html"
+  },
+  {
+    "title": "流匹配与整流：视频生成模型的训练目标",
+    "url": "/12_video_generation/02-flow-matching.html"
+  },
+  {
+    "title": "3D token 化：视频 DiT 的架构分野与推理成本",
+    "url": "/12_video_generation/03-dit-3d-tokenization.html"
+  },
+  {
+    "title": "NaviCache 精读：视频 DiT 缓存跳步的自校准卡尔曼滤波",
+    "url": "/12_video_generation/04-navicache-inference.html"
+  },
+  {
+    "title": "S²Q-VDiT 精读：视频 DiT 量化的两个观察与两组件",
+    "url": "/12_video_generation/05-s2qvdit-quantization.html"
+  },
+  {
+    "title": "papers/ 论文库索引",
+    "url": "/12_video_generation/papers/"
   },
   {
     "title": "Agent Skills (AI 技能)",

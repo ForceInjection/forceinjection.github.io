@@ -1,413 +1,448 @@
 {
-  "generated_at": "2026-12-09T22:00:07Z",
+  "generated_at": "2026-12-10T06:57:58Z",
   "window_days": 30,
-  "count": 271,
+  "count": 275,
   "items": [
+    {
+      "title": "视频生成模型地图：两篇综述的整理与导读",
+      "url": "/12_video_generation/01-video-generation-survey-map.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "12_video_generation"
+    },
+    {
+      "title": "流匹配与整流：视频生成模型的训练目标",
+      "url": "/12_video_generation/02-flow-matching.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "12_video_generation"
+    },
+    {
+      "title": "3D token 化：视频 DiT 的架构分野与推理成本",
+      "url": "/12_video_generation/03-dit-3d-tokenization.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "12_video_generation"
+    },
+    {
+      "title": "NaviCache 精读：视频 DiT 缓存跳步的自校准卡尔曼滤波",
+      "url": "/12_video_generation/04-navicache-inference.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "12_video_generation"
+    },
+    {
+      "title": "S²Q-VDiT 精读：视频 DiT 量化的两个观察与两组件",
+      "url": "/12_video_generation/05-s2qvdit-quantization.html",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "12_video_generation"
+    },
     {
       "title": "launch、occupancy、overlap：什么时候手写 kernel，什么时候交给编译器",
       "url": "/02_gpu_programming/05_compiler/01_kernel-compiler-megakernel.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "GPU 编程"
     },
     {
       "title": "云原生高性能分布式 LLM 推理框架 llm-d 介绍",
       "url": "/04_cloud_native_ai_platform/k8s/05_llm_d_intro.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "云原生 AI"
     },
     {
       "title": "Cursor IDE ReAct Agent 技术架构深度分析",
       "url": "/08_agentic_system/agent_design/deep-dives/01_react-agent.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "支持多轮对话指代消解的 ChatBot 系统：架构设计与实现详解",
       "url": "/08_agentic_system/agent_design/deep-dives/04_coreference-resolution-dialogue-system.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "Agent Substrate 深拆：Google 给百万级 Agent 造的沙箱底座",
       "url": "/08_agentic_system/agent_infra/16_substrate-deep-dive.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "四分之一的 Agent Skill 有漏洞：NVIDIA 把安装前的扫描器开源了",
       "url": "/08_agentic_system/agent_skills/04_skillspector-security-scanner.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略",
       "url": "/08_agentic_system/concepts/recursive-self-improvement.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "DeepSeek《系统性风险管理政策摘要》精读报告",
       "url": "/08_agentic_system/reports/deepseek-systemic-risk-policy.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "智能体"
     },
     {
       "title": "引擎之上的那一层：SGLang Gateway 与 vLLM Router 源码对照",
       "url": "/09_inference_system/agent_serving/05_gateway-routing.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "一座 384 卡的 TokenFactory：CloudMatrix384 论文精读",
       "url": "/09_inference_system/cloudmatrix_infer/cloudmatrix384-tokenfactory.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "118 元一卡一小时：DeepInfer 昇腾生产代码拆解（二）",
       "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive-v2.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "HBF 是 HBM 的替代吗？单位存储便宜了，Token 成本却可能更高",
       "url": "/09_inference_system/hbf-vs-hbm.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "LMCache v0.5.8 · MPCacheServer 内部深读",
       "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/10_mp_server_internals.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "128k 上下文塞进 16 GB 内存：FAST'26 把 KV Cache 拆碎了放 SSD",
       "url": "/09_inference_system/kv_cache/03_fast26/02_solidattention.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Agent 的 KV 为什么复用不了：位置一漂移，前缀缓存就失效",
       "url": "/09_inference_system/kv_cache/03_fast26/03_cacheslide.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "多轮对话的 KV 放上 SSD，延迟为什么反涨 3.8 倍",
       "url": "/09_inference_system/kv_cache/03_fast26/04_bidaw.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "AITURBO 精读报告（FAST'26）",
       "url": "/09_inference_system/kv_cache/03_fast26/references/aiturbo-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Bidaw 精读报告（FAST'26）",
       "url": "/09_inference_system/kv_cache/03_fast26/references/bidaw-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "CacheSlide 精读报告（FAST'26）",
       "url": "/09_inference_system/kv_cache/03_fast26/references/cacheslide-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "SolidAttention 精读报告（FAST'26）",
       "url": "/09_inference_system/kv_cache/03_fast26/references/solidattention-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "不搬 KV 反而更快：OSDI'26 DirectKV 让显存少占 43%",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/02_directkv.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "显存卡死 batch 的 GPU 上：NEO 把 decoding attention 搬给了随卡白送的 CPU",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/03_neo.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "30.8% 的显存按 200K 上下文预留，实际只用 1%：eLLM 让 Activation 与 KV Cache 互相借内存",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/04_ellm.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "8192 个 token 的 KV 只跑出 22% PCIe 带宽：Strata 重做分层缓存的搬运与调度",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/05_strata.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "DirectKV（OSDI '26）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/directkv-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "eLLM（DAC 2026）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/ellm-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "NEO（MLSys 2025）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/neo-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Strata（OSDI '26）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/strata-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "缓存命中的 1 个 bit 出卖了你：NDSS'25 PromptPeek 平均 99% 成功率复原他人 prompt",
       "url": "/09_inference_system/kv_cache/05_kv_security/02_i-know-what-you-asked.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "你的 prompt 就存在 KV Cache 里：NDSS'26 三类攻击逐 token 复原输入，KV-Cloak 以 prefill 0.45% 的延迟挡住",
       "url": "/09_inference_system/kv_cache/05_kv_security/03_shadow-in-the-cache.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Auditing Prompt Caching（ICML 2025）精读报告",
       "url": "/09_inference_system/kv_cache/05_kv_security/references/auditing-prompt-caching-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "PromptPeek（NDSS '25）精读报告 ——《I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving》",
       "url": "/09_inference_system/kv_cache/05_kv_security/references/i-know-what-you-asked-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Shadow in the Cache（NDSS '26）精读报告",
       "url": "/09_inference_system/kv_cache/05_kv_security/references/shadow-in-the-cache-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "缓存不必同前缀：NeurIPS 2025 KVLink 把 RAG 首 token 延迟最高降 96%",
       "url": "/09_inference_system/kv_cache/06_kv_reuse/02_kvlink.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "借来的 KV 不能全借：NSDI'26 DroidSpeak 只重算约一成层，预填充最高快 3.1×",
       "url": "/09_inference_system/kv_cache/06_kv_reuse/03_droidspeak.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "DroidSpeak（NSDI '26）精读报告",
       "url": "/09_inference_system/kv_cache/06_kv_reuse/references/droidspeak-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "KVLink（NeurIPS 2025）精读报告",
       "url": "/09_inference_system/kv_cache/06_kv_reuse/references/kvlink-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "压缩后的 Key 就是索引：AAAI'26 Self-Indexing KVCache 让 KV 内存少占 78%",
       "url": "/09_inference_system/kv_cache/07_kv_compression/02_self-indexing.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "压 KV 要赶在旋转之前：NeurIPS 2025 SALS 压到 1/8，访存只剩基线 5.8%",
       "url": "/09_inference_system/kv_cache/07_kv_compression/03_sals.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "丢掉的 KV 还能重建：NeurIPS 2026 EchoKV 缓存减半保住 97% 精度、可按需切换",
       "url": "/09_inference_system/kv_cache/07_kv_compression/04_echokv.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "EchoKV 精读报告（NeurIPS 2026）",
       "url": "/09_inference_system/kv_cache/07_kv_compression/references/echokv-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "SALS（NeurIPS 2025）精读报告",
       "url": "/09_inference_system/kv_cache/07_kv_compression/references/sals-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "Self-Indexing KVCache 精读报告",
       "url": "/09_inference_system/kv_cache/07_kv_compression/references/self-indexing-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "从 TTFT 到 goodput：官方基准工具的口径与六个陷阱",
       "url": "/09_inference_system/kv_cache/08_methodology/02_inference-benchmark-methodology.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "算力受限下的万亿 MoE：M4 的五个系统对策",
       "url": "/09_inference_system/minimax_m4/m4-deployment-stack.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "MFlashKV 开源解析：把 GPU 驱动的 SSD I/O 引擎拆开看",
       "url": "/09_inference_system/minimax_m4/mflashkv-open-source.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "MFlashKV 论文解读",
+      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
       "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "MiniMax M4 技术报告精读报告",
       "url": "/09_inference_system/minimax_m4/minimax-m4-report.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "Loop Transformer：当「多想一轮」的边际成本趋近零——智谱 GLM-5.4 机制与成本拆解",
       "url": "/09_inference_system/model_optimization/loop-transformer-glm54.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "03 · LLM-42：用验证投机实现确定性 LLM 推理",
       "url": "/09_inference_system/sosp2026/references/03-llm-42-determinism.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "05 · Ave：用数据流不变量指导 Agentic GPU 优化",
       "url": "/09_inference_system/sosp2026/references/05-ave-agentic-gpu-optimization.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "10 · Borges：CXL 内存/SSD 混合上的低延迟分布式共享日志",
       "url": "/09_inference_system/sosp2026/references/10-borges-cxl-shared-log.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "从推理调度到 CXL 一致性：SOSP 2026 十三篇系统论文精读",
       "url": "/09_inference_system/sosp2026/sosp2026-systems-review.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "一行 do_not_specialize，9% TTFT：vLLM fused MoE 的低成本 kernel 优化",
       "url": "/09_inference_system/vllm/hardware_optimization/vllm_fused_moe_hopper_optimization.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "6819 条 JD 里的 AI Infra 技能版图",
       "url": "/99_misc/ai_infra_jd_survey/01-岗位技能版图.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "杂项"
     },
     {
       "title": "AI Infra 校招版图：3412 条校招 JD 的岗位与技能",
       "url": "/99_misc/ai_infra_jd_survey/02-校招岗位与技能.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "杂项"
     },
     {
       "title": "《词元（Token）经济发展研究报告（2026 年）》——信通院读图提炼版",
       "url": "/99_misc/token_factory_talk/references/14-token-economy-report-2026.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "new",
       "module": "杂项"
-    },
-    {
-      "title": "MFlashKV 论文解读",
-      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
-      "date": "2026-12-08",
-      "status": "new",
-      "module": "推理系统"
     },
     {
       "title": "AI 发现的密码学弱点影响了什么：一次「银河级」攻击的完整拆解",
@@ -1891,13 +1926,6 @@
       "url": "/09_inference_system/kv_cache/06_kv_reuse/04_framework-kv-reuse-support.html",
       "date": "2026-11-11",
       "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "当 KV Cache 跨过信任边界：三篇论文给出的三种泄露面，与一个「共享层级 + 默认加密」的设想",
-      "url": "/09_inference_system/kv_cache/05_kv_security/01_kv-security-overview.html",
-      "date": "2026-11-10",
-      "status": "updated",
       "module": "推理系统"
     }
   ]

@@ -209,3 +209,6 @@ Gemfile.lock
 # LangGraph / LangChain memory demo runtime artifacts
 08_agentic_system/memory/langchain/code/sessions/*.sqlite
 08_agentic_system/memory/langchain/code/sessions/*.db
+
+# 12_video_generation：论文 PDF 不入库（下载地址见 papers/README.md）
+12_video_generation/**/*.pdf

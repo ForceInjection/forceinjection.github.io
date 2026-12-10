@@ -1,6 +1,6 @@
 # 视频生成模型地图：两篇综述的整理与导读
 
-> **元信息**：本文整理自两篇综述——底座篇《Survey of Video Diffusion Models: Foundations, Implementations, and Applications》（arXiv:2504.16081 v3，93 页，TMLR 2025-09 发表，Waterloo，下称「VDM 综述」，PDF 见 [references/01-video-diffusion-survey-tmlr-2504.16081.pdf](references/01-video-diffusion-survey-tmlr-2504.16081.pdf)）与可控篇《Controllable Video Generation: A Survey》（arXiv:2507.16869，41 页，HKUST，下称「可控综述」，[references/02-controllable-video-gen-survey-2507.16869.pdf](references/02-controllable-video-gen-survey-2507.16869.pdf)），两篇 PDF 均为 2026-12-09 抓取。整理日期 2026-12-09；领域月级迭代，数字与模型格局为快照口径。文中标注（VDM §x.x）/（可控 §x）的为综述章节出处；一手技术报告（Movie Gen、HunyuanVideo、Wan、Open-Sora 等）与推理侧论文作对照补充，单独标注来源。
+> **元信息**：本文整理自两篇综述——底座篇《Survey of Video Diffusion Models: Foundations, Implementations, and Applications》（arXiv:2504.16081 v3，93 页，TMLR 2025-09 发表，Waterloo，下称「VDM 综述」，[arXiv:2504.16081](https://arxiv.org/abs/2504.16081)）与可控篇《Controllable Video Generation: A Survey》（[arXiv:2507.16869](https://arxiv.org/abs/2507.16869)，41 页，HKUST，下称「可控综述」）。两篇 PDF 本地归档于 papers/surveys/（不入库，2026-12-09 抓取）。整理日期 2026-12-09；领域月级迭代，数字与模型格局为快照口径。文中标注（VDM §x.x）/（可控 §x）的为综述章节出处；一手技术报告（Movie Gen、HunyuanVideo、Wan、Open-Sora 等）与推理侧论文作对照补充，单独标注来源。
 
 ## 结论先行
 
@@ -71,8 +71,8 @@ VDM 第 3 章是同类综述里少见的工程章。**数据**（§3.1）：真�
 
 ## 参考
 
-- VDM 综述：《Survey of Video Diffusion Models: Foundations, Implementations, and Applications》，arXiv:2504.16081 v3（TMLR 2025-09），[references/01-video-diffusion-survey-tmlr-2504.16081.pdf](references/01-video-diffusion-survey-tmlr-2504.16081.pdf)，配套文献库 [Eyeline-Labs/Survey-Video-Diffusion](https://github.com/Eyeline-Labs/Survey-Video-Diffusion)
-- 可控综述：《Controllable Video Generation: A Survey》，arXiv:2507.16869，[references/02-controllable-video-gen-survey-2507.16869.pdf](references/02-controllable-video-gen-survey-2507.16869.pdf)
+- VDM 综述：《Survey of Video Diffusion Models: Foundations, Implementations, and Applications》，arXiv:2504.16081 v3（TMLR 2025-09，[PDF 本地归档](papers/surveys/01-video-diffusion-survey-tmlr-2504.16081.pdf) 不入库），配套文献库 [Eyeline-Labs/Survey-Video-Diffusion](https://github.com/Eyeline-Labs/Survey-Video-Diffusion)
+- 可控综述：《Controllable Video Generation: A Survey》，arXiv:2507.16869（[PDF 本地归档](papers/surveys/02-controllable-video-gen-survey-2507.16869.pdf) 不入库）
 - 一手技术报告（对照用）：Movie Gen（Meta）、HunyuanVideo（腾讯）、Wan 2.1/2.2（阿里）、Open-Sora 2.0、CogVideoX（智谱）、Sora（OpenAI）
 - 底座补充：《An Introduction to Flow Matching and Diffusion Models》（arXiv:2506.02070）、DiT（arXiv:2212.09748）、SD3 Rectified Flow（arXiv:2403.03206）
 - 推理侧入口：[NaviCache（arXiv:2606.26795）](https://www.alphaxiv.org/zh/abs/2606.26795v1)、SQ-VDiT（IEEE TPAMI 2026）
