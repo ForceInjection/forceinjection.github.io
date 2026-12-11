@@ -1,14 +1,49 @@
 {
-  "generated_at": "2026-12-10T22:00:07Z",
+  "generated_at": "2026-12-11T07:33:32Z",
   "window_days": 30,
-  "count": 276,
+  "count": 280,
   "items": [
     {
       "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
       "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "status": "new",
       "module": "GPU 编程"
+    },
+    {
+      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
+      "date": "2026-12-11",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPU Direct Storage (GDS) 基础",
+      "url": "/01_hardware_architecture/gpudirect/03_gds_basics.html",
+      "date": "2026-12-11",
+      "status": "updated",
+      "module": "硬件架构"
+    },
+    {
+      "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.html",
+      "date": "2026-12-11",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "BaM 深拆：GPU 主动发起 NVMe 访问的完整链路",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/03_bam-deep-dive.html",
+      "date": "2026-12-11",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
+      "url": "/09_inference_system/vllm/module_analysis/weight_loading_deep_dive.html",
+      "date": "2026-12-11",
+      "status": "new",
+      "module": "推理系统"
     },
     {
       "title": "视频生成模型地图：两篇综述的整理与导读",
@@ -112,7 +147,7 @@
       "title": "一座 384 卡的 TokenFactory：CloudMatrix384 论文精读",
       "url": "/09_inference_system/cloudmatrix_infer/cloudmatrix384-tokenfactory.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -769,13 +804,6 @@
     {
       "title": "NVL72 时代：NVLink 域从 8 卡到 72 卡，调度假设要重写",
       "url": "/03_ai_cluster_ops/04_gpu_scheduling/05_nvl72_rack_scale.html",
-      "date": "2026-12-02",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.html",
       "date": "2026-12-02",
       "status": "new",
       "module": "集群运维"
