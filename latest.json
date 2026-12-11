@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-11T07:33:32Z",
+  "generated_at": "2026-12-11T22:00:07Z",
   "window_days": 30,
-  "count": 280,
+  "count": 281,
   "items": [
+    {
+      "title": "Reduction：从朴素实现到 Warp Shuffle",
+      "url": "/02_gpu_programming/02_cuda/10_reduction.html",
+      "date": "2026-12-11",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "CUDA Graphs 编程",
+      "url": "/02_gpu_programming/02_cuda/09_cuda_graphs.html",
+      "date": "2026-12-11",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
     {
       "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
       "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
@@ -1954,13 +1968,6 @@
       "url": "/09_inference_system/linear_attention/linear-attention-serving.html",
       "date": "2026-11-12",
       "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "四条路线，一条落地：vLLM 与 SGLang 的 KV 复用支持现状",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/04_framework-kv-reuse-support.html",
-      "date": "2026-11-11",
-      "status": "new",
       "module": "推理系统"
     }
   ]
