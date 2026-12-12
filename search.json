@@ -292,7 +292,7 @@
     "url": "/02_gpu_programming/02_cuda/15_multi_gpu_programming.html"
   },
   {
-    "title": "异步拷贝与现代 Pipeline——从 cp.async 到 memcpy_async",
+    "title": "异步拷贝与现代 Pipeline——从 `cp.async` 到 `memcpy_async",
     "url": "/02_gpu_programming/02_cuda/16_async_copy_pipeline.html"
   },
   {
@@ -318,6 +318,14 @@
   {
     "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
     "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html"
+  },
+  {
+    "title": "手搓 FlashAttention Forward：从 numpy 到 CUDA 的实测差距",
+    "url": "/02_gpu_programming/02_cuda/23_flash_attention_forward_cuda.html"
+  },
+  {
+    "title": "单 Kernel 跨 Block 归约：cooperative launch、grid sync 与原子操作",
+    "url": "/02_gpu_programming/02_cuda/24_cooperative_reduction.html"
   },
   {
     "title": "bank conflict visual",
