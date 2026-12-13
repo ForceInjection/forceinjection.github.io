@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-12T22:00:06Z",
+  "generated_at": "2026-12-13T00:54:25Z",
   "window_days": 30,
   "count": 292,
   "items": [
+    {
+      "title": "CUDA 性能调优方法论——从 Roofline Model 到 ncu 诊断",
+      "url": "/02_gpu_programming/02_cuda/17_roofline_optimization.html",
+      "date": "2026-12-13",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
     {
       "title": "Warp-level Programming——从 Shuffle 到 Cooperative Groups",
       "url": "/02_gpu_programming/02_cuda/14_warp_level_programming.html",
@@ -139,13 +146,6 @@
     {
       "title": "异步拷贝与现代 Pipeline——从 `cp.async` 到 `memcpy_async",
       "url": "/02_gpu_programming/02_cuda/16_async_copy_pipeline.html",
-      "date": "2026-12-12",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "CUDA 性能调优方法论——从 Roofline Model 到 ncu 诊断",
-      "url": "/02_gpu_programming/02_cuda/17_roofline_optimization.html",
       "date": "2026-12-12",
       "status": "updated",
       "module": "GPU 编程"
@@ -2044,7 +2044,7 @@
       "title": "GPUDirect Async 深拆：把通信的控制权从 CPU 手里拿回来",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/01_gpudirect-async-deep-dive.html",
       "date": "2026-11-13",
-      "status": "new",
+      "status": "updated",
       "module": "集群运维"
     }
   ]
