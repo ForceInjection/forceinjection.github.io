@@ -328,6 +328,18 @@
     "url": "/02_gpu_programming/02_cuda/24_cooperative_reduction.html"
   },
   {
+    "title": "手搓 GEMM 优化阶梯：6 级从 naive 到 82.7% cuBLAS",
+    "url": "/02_gpu_programming/02_cuda/25_gemm_optimization_ladder.html"
+  },
+  {
+    "title": "手搓 FlashAttention Backward：dQ、dK、dV 与重算",
+    "url": "/02_gpu_programming/02_cuda/26_flash_attention_backward.html"
+  },
+  {
+    "title": "Triton 入门：从 CUDA 视角看 block-level 编程",
+    "url": "/02_gpu_programming/02_cuda/27_triton_intro_vs_cuda.html"
+  },
+  {
     "title": "bank conflict visual",
     "url": "/02_gpu_programming/02_cuda/bank-conflict-visual.html"
   },
@@ -3524,6 +3536,10 @@
     "url": "/21_openspec_practise/docs-en/openspec-v2.1.0-workflow-practice.html"
   },
   {
+    "title": "The Router, Lifecycle Actions, and the Last Debt: OpenSpec v2.4.1 Workflow Practice",
+    "url": "/21_openspec_practise/docs-en/openspec-v2.4.1-workflow-practice.html"
+  },
+  {
     "title": "OpenSpec 实战指南：AI 辅助软件工程全流程深度复盘",
     "url": "/21_openspec_practise/docs/openspec-ai-workflow-analysis.html"
   },
@@ -3562,6 +3578,10 @@
   {
     "title": "命令退场，技能登场：OpenSpec 2.1.0 工作流实践",
     "url": "/21_openspec_practise/docs/openspec-v2.1.0-workflow-practice.html"
+  },
+  {
+    "title": "路由器、生命周期与最后一笔债务：OpenSpec v2.4.1 工作流实践",
+    "url": "/21_openspec_practise/docs/openspec-v2.4.1-workflow-practice.html"
   },
   {
     "title": "Design: Ecommerce Mini Architecture",
@@ -3698,6 +3718,18 @@
   {
     "title": "Tasks",
     "url": "/21_openspec_practise/openspec/changes/archive/2026-11-18-payment-implementation/tasks.html"
+  },
+  {
+    "title": "design",
+    "url": "/21_openspec_practise/openspec/changes/archive/2026-12-14-unify-python-error-format/design.html"
+  },
+  {
+    "title": "proposal",
+    "url": "/21_openspec_practise/openspec/changes/archive/2026-12-14-unify-python-error-format/proposal.html"
+  },
+  {
+    "title": "Tasks",
+    "url": "/21_openspec_practise/openspec/changes/archive/2026-12-14-unify-python-error-format/tasks.html"
   },
   {
     "title": "Cart Management Specification",
