@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-14T03:01:28Z",
+  "generated_at": "2026-12-14T07:07:23Z",
   "window_days": 30,
   "count": 279,
   "items": [
     {
-      "title": "两篇综述读懂视频生成：范式演化、流匹配底座与推理成本缺口",
+      "title": "视频生成模型综述：范式演化、流匹配底座与推理成本缺口",
       "url": "/12_video_generation/01-video-generation-survey-map.html",
       "date": "2026-12-14",
       "status": "new",
       "module": "12_video_generation"
+    },
+    {
+      "title": "CUDA 调试实战——从 cuda-gdb 到 compute-sanitizer",
+      "url": "/02_gpu_programming/02_cuda/18_cuda_debugging.html",
+      "date": "2026-12-14",
+      "status": "updated",
+      "module": "GPU 编程"
     },
     {
       "title": "CUDA 性能调优方法论——从 Roofline Model 到 ncu 诊断",
@@ -158,13 +165,6 @@
       "module": "GPU 编程"
     },
     {
-      "title": "CUDA 调试实战——从 cuda-gdb 到 compute-sanitizer",
-      "url": "/02_gpu_programming/02_cuda/18_cuda_debugging.html",
-      "date": "2026-12-12",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
       "title": "GPU 访问系统内存：MMU、IOMMU、MMIO、mmap、ioremap 五种机制对照",
       "url": "/02_gpu_programming/02_cuda/19_gpu_system_memory_access.html",
       "date": "2026-12-12",
@@ -280,7 +280,7 @@
       "title": "Agent Substrate 深拆：Google 给百万级 Agent 造的沙箱底座",
       "url": "/08_agentic_system/agent_infra/16_substrate-deep-dive.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "智能体"
     },
     {
