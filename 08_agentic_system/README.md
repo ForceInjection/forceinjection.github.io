@@ -46,6 +46,7 @@
 让 Agent 像人类一样建立对物理与数字世界的内部模型、能够预测未来并进行长期规划，是从「任务型助手」走向「自主性智能」的关键跳转。
 
 - [世界模型简介：智能体理解世界的内部引擎](./concepts/world-model-introduction.md) - 解析智能体理解世界的内部引擎，涵盖 RSSM、JEPA 架构及生成式世界模型的最新进展。
+- [JEPA「已被解决」事件与开源审计：open_solved_jepa 深度分析](./concepts/jepa-open-audit.md) - 「I have completely solved JEPA」热帖的 24 小时社区复现审计：切空间 Δz 语言接地机制的成立项与三个结构性局限，40 个 LIBERO 任务实测对拍（51.7% vs 17.5%），以及泄露图对拍的审计方法论。
 
 ---
 

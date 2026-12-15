@@ -1356,6 +1356,10 @@
     "url": "/08_agentic_system/concepts/12-factor-agents-intro.html"
   },
   {
+    "title": "JEPA「已被解决」事件与开源审计：open_solved_jepa 深度分析",
+    "url": "/08_agentic_system/concepts/jepa-open-audit.html"
+  },
+  {
     "title": "Agent 的每一步，都需要大模型吗？七张图看懂刚爆火的决策模型 Jev",
     "url": "/08_agentic_system/concepts/jev-seven-charts.html"
   },
@@ -2302,6 +2306,10 @@
   {
     "title": "MiniMax M4 技术报告精读报告",
     "url": "/09_inference_system/minimax_m4/minimax-m4-report.html"
+  },
+  {
+    "title": "MiniMax Sparse Attention 2（MSA2）全解：架构、训练与推理系统",
+    "url": "/09_inference_system/minimax_m4/msa2-overview.html"
   },
   {
     "title": "模型优化技术",
