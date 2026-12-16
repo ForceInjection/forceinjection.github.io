@@ -1356,8 +1356,8 @@
     "url": "/08_agentic_system/concepts/12-factor-agents-intro.html"
   },
   {
-    "title": "JEPA「已被解决」事件与开源审计：open_solved_jepa 深度分析",
-    "url": "/08_agentic_system/concepts/jepa-open-audit.html"
+    "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
+    "url": "/08_agentic_system/concepts/jepa-deep-dive.html"
   },
   {
     "title": "Agent 的每一步，都需要大模型吗？七张图看懂刚爆火的决策模型 Jev",

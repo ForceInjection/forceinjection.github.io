@@ -68,9 +68,9 @@ Indexer 有 16 个索引 query 头、共享 1 个索引 key 头（d=128）。在
 
 稀疏注意力省了计算量，但训练 CP（context parallel）下完整 KV 仍然存在：朴素 all-gather CP 不省 KV 通信量，且 Indexer 的二次方计算负载不均。MagiSparse（论文 §4.3）是通用组件——MSA1/MSA2 乃至其他 Sparse Attention 都能用。
 
-- **CP dispatch**：两个均衡目标（token 数、二次方计算负载）+ 一个通信目标。非通信瓶颈用 MagiAttention 式 min-heap LPT solver；通信瓶颈用 hierarchy solver——中等长度 document 约束在高速互联域内、超长 document 连续大块切给相邻节点。同等负载均衡下跨机通信量比 min-heap 低 66%（4 机×2 卡示例）。
+- **CP dispatch**：两个均衡目标（token 数、二次方计算负载）+ 一个通信目标。非通信瓶颈用 MagiAttention 式 min-heap LPT solver；通信瓶颈用 hierarchy solver——中等长度 document 约束在高速互联域内、超长 document 连续大块切给相邻节点。同等负载均衡下跨机通信量比 min-heap 低 66%（公众号 4 机×2 卡示例口径）。
 - **fragment_indices**：dispatch 后单 rank 持有同一 document 的多个不相邻 chunk 并共享 KV prefix，`cu_seqlen` 表达不了重叠区间——引入 fragment_indices 记录共享 KV 起点，kernel 重定向 KV 区间并还原逻辑前缀长度以复用 bottom-right 因果掩码。
-- **三种 KV 通信**：all-gather（最简、量最大）→ 按 varlen causal mask 的稀疏 all-to-all-v（省 68.7%，采用）→ 按实时 Top-k idx 并集 fetch（再省 10%，实现最难）。
+- **三种 KV 通信**：all-gather（最简、量最大）→ 按 varlen causal mask 的稀疏 all-to-all-v（省 68.7%，采用）→ 按实时 Top-k idx 并集 fetch（再省 10%，公众号口径，实现最难）。
 - **3-stage hierarchical 通信**：跨机同轨去重 + 域内复制；机内网卡间发送量均衡；机内 copy engine、跨机 host RMA，少占计算资源。
 - **调度**：MoE 负载不均时把 KL 提前到 MLP 空隙、Indexer 调进通信 bound 位置；512K 批次下每层 KV 通信量 −68.7%、剩余跨机流量再 −77.2%。
 

@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-15T22:00:07Z",
+  "generated_at": "2026-12-16T22:00:07Z",
   "window_days": 30,
-  "count": 280,
+  "count": 282,
   "items": [
+    {
+      "title": "MiniMax Sparse Attention 2（MSA2）全解：架构、训练与推理系统",
+      "url": "/09_inference_system/minimax_m4/msa2-overview.html",
+      "date": "2026-12-16",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
+      "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
+      "date": "2026-12-16",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "世界模型简介：智能体理解世界的内部引擎",
+      "url": "/08_agentic_system/concepts/world-model-introduction.html",
+      "date": "2026-12-16",
+      "status": "updated",
+      "module": "智能体"
+    },
     {
       "title": "GPU 原子操作与 PCIe 能力查询",
       "url": "/02_gpu_programming/02_cuda/06_device_attributes.html",
@@ -1955,13 +1976,6 @@
       "date": "2026-11-18",
       "status": "new",
       "module": "智能体"
-    },
-    {
-      "title": "Humming 深拆：不预制 kernel，把组合爆炸交给 JIT",
-      "url": "/02_gpu_programming/06_quant_gemm/02_humming-arch-jit.html",
-      "date": "2026-11-16",
-      "status": "updated",
-      "module": "GPU 编程"
     }
   ]
 }
