@@ -424,6 +424,14 @@
     "url": "/02_gpu_programming/05_compiler/01_kernel-compiler-megakernel.html"
   },
   {
+    "title": "PipeLink 调研：把 megakernel 拆成包，再用链接器合回来",
+    "url": "/02_gpu_programming/05_compiler/02_pipelink.html"
+  },
+  {
+    "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
+    "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html"
+  },
+  {
     "title": "量化 GEMM 算子：从 Marlin 到 Humming",
     "url": "/02_gpu_programming/06_quant_gemm/"
   },

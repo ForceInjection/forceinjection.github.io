@@ -91,7 +91,51 @@ Platonic INTACT 的解法分三层：
 
 **12-16 二笔（commit 83d3af6b，机制简化 + 新基准）**：审计仓把自己的实现从「词法模板」（761-D locus/fiber 分解）换成**零模板居中 CKA+Δz 头**——宏平均从 51.7% 降到 46.7%（仍为静态对齐 17.5% 的 2.67×），延迟降到 1.62 ms（CUDA Graph 0.44 ms）；并新增 3D 双向反转专用套件（800 rollouts、5 模型对照、零手写模板）：反义反转**自发涌现 75%**，其中 **Open/Close 从上一版的 0% 升到 100%**——词法轴漂移失败被「双向训练数据 + 去模板」修复；One-Way 对照组 0% 证明反转确实来自双向数据。离线副词批测修订为 37.5%（12-16 凌晨口径为 16.25%——数字仍在快速修订）。长程 LIBERO-10 升至 23.3%，干扰 0% 与 raise/lower 边界（delta cos +0.053）不变。启示有二：词法模板分解可能是过度工程化（去掉后反转反而自发涌现）；本节的全部数字是快照，审计仓仍在按日迭代。
 
-## 十一、谱系、意义与延伸
+**12-17 复查**：审计仓无新 commit（头部仍为机制简化版）；作者 GitHub 与 zju3dv 组织均无新仓库、arXiv 无「Platonic INTACT」论文——官方发布继续缺位，本复现仓仍是唯一可检验实现。热度仍在上升：347★ → **658★**（一天翻倍）。
+
+## 十一、源码拆解：三个仓库
+
+想自己验证或复用，三个仓库的定位与代码结构如下（2026-12-17 检索）。
+
+### 11.1 zju3dv/SADL——正则与训练底座
+
+Supply And Demand Loss 的官方 PyTorch 实现，口号是「No architecture changes · No extra trainable parameters · One hyperparameter」；同时训练 **LeWM 与 INTACT 两类世界模型**，HuggingFace 上有 checkpoints 与训练数据。代码结构：
+
+- `src/model/collapse_study/regularizers.py`（41 KB）：SIGReg 的核心——`GaussianQQRegularizer`、`VISRegularizer`、`CanonicalCapacityMatching` 等正则类，附容量谱统计与边际/激励容量分数等辅助函数；
+- `src/engine.py`：训练引擎；
+- `src/kernels/`：自带的执行层（`fa4_execution` / `sadl_execution` / `native_execution` / `infra_execution_shared` 等）——这条谱系连 kernel 执行都自己实现；
+- `eval/`：action_history、planners、protocol、checks（评测协议）。
+
+团队：浙大 CAD&CG + RoboParty + 阿里巴巴；Hao Zhao（清华 AIR）与 Guofeng Zhang 为通讯作者。本篇复现仓 import 的「SIGReg 抗坍塌正则」与 `CanonicalCapacityMatching` 就来自这里。
+
+### 11.2 zju3dv/INTACT-JEPA——免搜索动作世界模型
+
+定位是「Train a world model to answer the control query it will receive at deployment」：目标条件机器人控制的端到端 JEPA 世界模型，不依赖宽动作搜索（arXiv:2607.26056，HuggingFace 有模型）。代码结构：
+
+- `jepa.py` / `module.py`：JEPA 世界模型本体；
+- `abcd_solvers.py` / `cem_solvers.py` / `direct_solver.py`：三类求解器——含免搜索的 direct 路线；
+- `history_policy.py`：带历史的策略（对照组）；
+- `paper_runtime/`：论文精确复现运行时（jepa/module/eval 独立成套）；
+- `clear_eval.py`：CLEAR 评测接入；`config/train/`：goal / multitask / waypoint 三种训练配置。
+
+本篇复现仓的 4-slot `IntentActionActor` 与 ARPredictor 来自这里；「search-free」即第六节说的「免 CEM 采样直出动作」。
+
+### 11.3 vanwayplus/open_solved_jepa——社区审计与压力测试
+
+本篇的审计仓（24 小时复现 + 持续迭代）。代码结构：
+
+- `src/models.py`（`DualViewSpatialEncoder` / `TangentBundleMorphism` / `UnifiedPlatonicJEPA`）、`src/cka_losses.py`（Linear CKA + tangent hybrid loss + 官方 SADL SIGReg 包装）；
+- `src/train.py`：三模式统一训练器（visual_intact / frame_align / platonic_intact）；
+- `src/eval_offline.py`（对拍 / 检索 / 180 反转 / 未见副词）、`eval_mujoco.py`（40 任务闭环）、`bimanual_handoff.py`（双臂压力测试）；
+- `benchmarks/`：JSON 结果套件 + leaderboard；`campaigns/`：attention、megakernel 与 MoE 训练案例——审计仓 12-16 起把范围扩展到 kernel 组件化案例，超出了 JEPA 本身。
+
+第五至九节的全部判定表与对拍数字都来自这个仓库的运行。
+
+### 阅读顺序建议
+
+SADL README（方法）→ `regularizers.py`（SIGReg 实现）→ INTACT README（免搜索世界模型）→ `jepa.py` / `abcd_solvers.py` → open_solved_jepa README + `src/`（审计复现）→ 回到本文判定表对照。
+
+## 十二、谱系、意义与延伸
 
 - **JEPA 谱系**（I-JEPA/V-JEPA 表示学习）→ **SADL**（表征坍缩正则）→ **INTACT**（免搜索动作世界模型）→ **宣称的 Platonic INTACT**（语言接地）→ **社区复现实测**（机制成立、宣称过度）：本篇第三节与第六节正好覆盖这条谱系的两端。
 - **切空间 Δz 对齐是一个可迁移的接口设计模式**：把语言对齐到「状态的变化量」而非「状态本身」，天然消解静态背景——适用于任何「指令 → 动态」的接地问题。
