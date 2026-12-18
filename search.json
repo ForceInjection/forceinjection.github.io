@@ -432,6 +432,14 @@
     "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html"
   },
   {
+    "title": "torch.compile 深拆：一行装饰器到 Triton kernel 的完整链路",
+    "url": "/02_gpu_programming/05_compiler/04_torch_compile_inductor.html"
+  },
+  {
+    "title": "num_stages 到底调了什么：Triton 编译流水线源码拆解（3.6 口径）",
+    "url": "/02_gpu_programming/05_compiler/05_triton_compiler_stack.html"
+  },
+  {
     "title": "量化 GEMM 算子：从 Marlin 到 Humming",
     "url": "/02_gpu_programming/06_quant_gemm/"
   },

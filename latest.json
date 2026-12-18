@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-17T22:00:05Z",
+  "generated_at": "2026-12-18T22:00:07Z",
   "window_days": 30,
-  "count": 284,
+  "count": 281,
   "items": [
+    {
+      "title": "torch.compile 深拆：一行装饰器到 Triton kernel 的完整链路",
+      "url": "/02_gpu_programming/05_compiler/04_torch_compile_inductor.html",
+      "date": "2026-12-18",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "num_stages 到底调了什么：Triton 编译流水线源码拆解（3.6 口径）",
+      "url": "/02_gpu_programming/05_compiler/05_triton_compiler_stack.html",
+      "date": "2026-12-18",
+      "status": "new",
+      "module": "GPU 编程"
+    },
     {
       "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
       "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
@@ -406,7 +420,7 @@
       "title": "四分之一的 Agent Skill 有漏洞：NVIDIA 把安装前的扫描器开源了",
       "url": "/08_agentic_system/agent_skills/04_skillspector-security-scanner.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "智能体"
     },
     {
@@ -749,14 +763,14 @@
       "title": "一行 do_not_specialize，9% TTFT：vLLM fused MoE 的低成本 kernel 优化",
       "url": "/09_inference_system/vllm/hardware_optimization/vllm_fused_moe_hopper_optimization.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
       "title": "6819 条 JD 里的 AI Infra 技能版图",
       "url": "/99_misc/ai_infra_jd_survey/01-岗位技能版图.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "杂项"
     },
     {
@@ -1955,41 +1969,6 @@
       "date": "2026-11-19",
       "status": "new",
       "module": "课程"
-    },
-    {
-      "title": "从 H200 到 Blackwell 的飞跃：vLLM 助力 DeepSeek 吞吐量飙升 5 倍的五大技术内幕",
-      "url": "/09_inference_system/vllm/hardware_optimization/deepseek_blackwell_wide_ep.html",
-      "date": "2026-11-18",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "素材快照：Mixture-of-Experts kernel engineering on Amazon SageMaker AI",
-      "url": "/09_inference_system/vllm/hardware_optimization/references/aws-blog-moe-kernel.html",
-      "date": "2026-11-18",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "分层存储的两个前提同时破产：FlatCake 把 DRAM 和 SSD 放到同一层",
-      "url": "/09_inference_system/kv_cache/04_memory_tiering/06_flatcake.html",
-      "date": "2026-11-18",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "Skill 生态扫描：2026 年论文与项目盘点",
-      "url": "/08_agentic_system/agent_skills/references/02-ecosystem-scan-2026-11.html",
-      "date": "2026-11-18",
-      "status": "new",
-      "module": "智能体"
-    },
-    {
-      "title": "《Agent Skills in the Wild》论文总结",
-      "url": "/08_agentic_system/agent_skills/references/01-agent-skills-in-the-wild.html",
-      "date": "2026-11-18",
-      "status": "new",
-      "module": "智能体"
     }
   ]
 }
