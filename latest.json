@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-18T22:00:07Z",
+  "generated_at": "2026-12-19T22:00:06Z",
   "window_days": 30,
-  "count": 281,
+  "count": 279,
   "items": [
+    {
+      "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html",
+      "date": "2026-12-19",
+      "status": "new",
+      "module": "集群运维"
+    },
     {
       "title": "torch.compile 深拆：一行装饰器到 Triton kernel 的完整链路",
       "url": "/02_gpu_programming/05_compiler/04_torch_compile_inductor.html",
@@ -1904,7 +1911,7 @@
       "title": "CMU 11-868 · Large Language Model Systems",
       "url": "/10_ai_related_course/university_courses/cmu-11-868.html",
       "date": "2026-11-23",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -1948,27 +1955,6 @@
       "date": "2026-11-20",
       "status": "new",
       "module": "杂项"
-    },
-    {
-      "title": "AI Agents for Beginners 课程之 AI Agent及使用场景简介",
-      "url": "/10_ai_related_course/AI Agents for Beginners 课程之 AI Agent及使用场景简介.html",
-      "date": "2026-11-19",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "UC Berkeley · LLM Agents（MOOC）",
-      "url": "/10_ai_related_course/university_courses/berkeley-llm-agents.html",
-      "date": "2026-11-19",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "Stanford CS336 · Language Modeling from Scratch",
-      "url": "/10_ai_related_course/university_courses/stanford-cs336.html",
-      "date": "2026-11-19",
-      "status": "new",
-      "module": "课程"
     }
   ]
 }

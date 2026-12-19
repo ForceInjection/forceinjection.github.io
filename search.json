@@ -780,6 +780,14 @@
     "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html"
   },
   {
+    "title": "存储专题：DeepSeek 3FS",
+    "url": "/03_ai_cluster_ops/07_storage_3fs/"
+  },
+  {
+    "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
+    "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html"
+  },
+  {
     "title": "云原生 AI 平台",
     "url": "/04_cloud_native_ai_platform/"
   },
