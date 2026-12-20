@@ -1,12 +1,369 @@
 {
-  "generated_at": "2026-12-19T22:00:06Z",
+  "generated_at": "2026-12-20T22:00:04Z",
   "window_days": 30,
-  "count": 279,
+  "count": 300,
   "items": [
+    {
+      "title": "GPU 如何访问另一块 GPU 的显存：同进程 P2P、跨进程 IPC 与 VMM Fabric",
+      "url": "/02_gpu_programming/02_cuda/20_gpu_peer_memory_access.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
+      "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "手搓 FlashAttention Forward：从 numpy 到 CUDA 的实测差距",
+      "url": "/02_gpu_programming/02_cuda/23_flash_attention_forward_cuda.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "launch、occupancy、overlap：什么时候手写 kernel，什么时候交给编译器",
+      "url": "/02_gpu_programming/05_compiler/01_kernel-compiler-megakernel.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "Phase 切换从 681 秒到 6.2 秒：Evolving Infra 论文精读",
+      "url": "/09_inference_system/agent_serving/02_evolving-infra.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "基础设施的回应：当 serving 开始读懂 harness",
+      "url": "/09_inference_system/agent_serving/03_infra-response.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "一座 384 卡的 TokenFactory：CloudMatrix384 论文精读",
+      "url": "/09_inference_system/cloudmatrix_infer/cloudmatrix384-tokenfactory.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "155 万亿 tokens/天背后的引擎：DeepInfer 源码拆解",
+      "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DeepSeek 把家底搬上了昇腾：六个组件、三种双端模式与一份 950 微架构报告",
+      "url": "/09_inference_system/deepseek_ascend/deepseek-ascend-open-source.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "不同注意力类型的 KV Cache 到底长什么样——MHA、GQA、MQA、MLA、CSA/HCA 的存储形态",
+      "url": "/09_inference_system/kv_cache/01_concepts/01_basic/05_attention_kv_cache_formats.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "稀疏注意力分类学：读什么、不读什么、以及为什么读得少不等于存得少",
+      "url": "/09_inference_system/kv_cache/01_concepts/01_basic/06_sparse_attention_taxonomy.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "手搓 MLA：从 MHA 到 weight absorption，看懂 DeepSeek 的 KV 压缩",
+      "url": "/09_inference_system/kv_cache/01_concepts/01_basic/07_hand_roll_mla.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "CUDA Graph 与 KV Cache：静态执行图如何容纳动态 Block Table？",
+      "url": "/09_inference_system/kv_cache/01_concepts/04_execution/01_vllm_cuda_graph.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "稀疏注意力 × KV Cache Offloading：跨层联动必须回答的八个问题",
+      "url": "/09_inference_system/kv_cache/01_concepts/07_offloading/04_sparse_attention_driven_offloading_problems.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "四条路线，一条落地：vLLM 与 SGLang 的 KV 复用支持现状",
+      "url": "/09_inference_system/kv_cache/06_kv_reuse/04_framework-kv-reuse-support.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "把 KV Cache 压缩推到极限：DeepSeek-V4.1-Flash 技术报告精读",
+      "url": "/09_inference_system/kv_cache/07_kv_compression/06-deepseek-v41-flash.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "七池与八池：HiCache 支持 DeepSeek V4 与 V4.1 的不同接法",
+      "url": "/09_inference_system/kv_cache/07_kv_compression/07-multilevel-cache.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "状态语义深水区：rollback、fork、重放一致性、TP 状态",
+      "url": "/09_inference_system/linear_attention/03-state-semantics.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "LLM 模型推理显存占用深度的分析",
+      "url": "/09_inference_system/memory_calc/memory_analysis.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "MTP 深度解析：把投机能力训进模型里",
+      "url": "/09_inference_system/model_optimization/mtp-multi-token-prediction.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "专家并行（EP）深度解析——MoE 时代的第五种并行维度",
+      "url": "/09_inference_system/parallelism/expert_parallelism_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "Continuous Batching 深度解析：从静态批处理到迭代级调度",
+      "url": "/09_inference_system/prefill_decode/continuous_batching.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "SGLang HiSparse：当稀疏注意力从算法变为系统组件",
+      "url": "/09_inference_system/sglang/hisparse_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM 内置 KV Cache Offloading 模块解析",
+      "url": "/09_inference_system/vllm/module_analysis/01_native_kv_offloading.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
+      "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "Hybrid KV Cache Manager 深度解析",
+      "url": "/09_inference_system/vllm/module_analysis/03_hybrid_kv_cache_manager_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "CUDA Graphs 深度解析",
+      "url": "/09_inference_system/vllm/module_analysis/04_cuda_graph_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
+      "url": "/09_inference_system/vllm/module_analysis/05_weight_loading_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM 注意力机制演进与支持全景：从 MHA 到 MLA 及其稀疏变体的架构解析",
+      "url": "/09_inference_system/vllm/module_analysis/06_attention_mha_mla_nsa.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM 中的 DeepSeek V4：高效长上下文注意力",
+      "url": "/09_inference_system/vllm/module_analysis/07_deepseek_v4_attention_support.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "从 MLA 到 CSA + HCA：DeepSeek 注意力架构的进化之路",
+      "url": "/09_inference_system/vllm/module_analysis/08_deepseek_attention_evolution_mla_to_csa_hca.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DeepSeek-V3 端到端推理 Pipeline 走读：一个 Token 的 61 层旅程",
+      "url": "/09_inference_system/vllm/module_analysis/09_deepseek_v3_inference_pipeline.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DeepSeek-V4 端到端推理 Pipeline 走读：多流残差、MQA 压缩与哈希路由",
+      "url": "/09_inference_system/vllm/module_analysis/10_deepseek_v4_inference_pipeline.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "FlashAttention 深度解析：从 IO-Aware Tiling 到 Hopper 异步计算",
+      "url": "/09_inference_system/vllm/module_analysis/11_flashattention_deep_dive.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "PagedAttention 这个让 vLLM 成名的技术，为什么走到了尽头？",
+      "url": "/09_inference_system/vllm/module_analysis/12_pagedattention_retirement.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "gpu-memory-utilization 的谢幕：vLLM 如何用「实测」替代「估算」",
+      "url": "/09_inference_system/vllm/module_analysis/13_gpu-memory-utilization-retirement.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "MLA 的 TP 切分：为什么 8 张 GPU 存了同一份 KV cache",
+      "url": "/09_inference_system/vllm/module_analysis/14_mla_tp_kv_redundancy.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
+      "url": "/09_inference_system/vllm/module_analysis/15_speculative_decoding_landscape.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "Kimi K3 注意力机制深度解析：KDA、Gated MLA 与 AttnRes 的混合架构",
+      "url": "/09_inference_system/vllm/module_analysis/16_kimi_k3_attention.html",
+      "date": "2026-12-20",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "第 3 讲图解教程：KV cache 管理——PagedAttention 的生与死（学生版）",
+      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/lecture-3-walkthrough.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 3 讲：KV cache 管理 — PPT 大纲",
+      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/ppt-outline.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 3 讲教学大纲：KV cache 管理",
+      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 4 讲教学大纲：注意力后端",
+      "url": "/10_ai_related_course/vllm_course/04-attention-backends/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 6 讲教学大纲：并行：TP 到 EP",
+      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 7 讲图解教程：投机解码（学生版）",
+      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/lecture-7-walkthrough.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 7 讲：投机解码 — PPT 大纲",
+      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/ppt-outline.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 7 讲教学大纲：投机解码",
+      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 9 讲教学大纲：KV 分载与 PD 分离",
+      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "课程总纲",
+      "url": "/10_ai_related_course/vllm_course/syllabus.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "课程"
+    },
     {
       "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
       "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.html",
+      "date": "2026-12-20",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/03_chain_replication.html",
+      "date": "2026-12-20",
       "status": "new",
       "module": "集群运维"
     },
@@ -99,13 +456,6 @@
       "url": "/02_gpu_programming/02_cuda/15_multi_gpu_programming.html",
       "date": "2026-12-14",
       "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "手搓 FlashAttention Forward：从 numpy 到 CUDA 的实测差距",
-      "url": "/02_gpu_programming/02_cuda/23_flash_attention_forward_cuda.html",
-      "date": "2026-12-14",
-      "status": "new",
       "module": "GPU 编程"
     },
     {
@@ -235,13 +585,6 @@
       "module": "GPU 编程"
     },
     {
-      "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
-      "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
-      "date": "2026-12-12",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
       "title": "GPU Architecture and Programming — An Introduction",
       "url": "/02_gpu_programming/02_cuda/01_gpu_programming_introduction.html",
       "date": "2026-12-12",
@@ -312,13 +655,6 @@
       "module": "GPU 编程"
     },
     {
-      "title": "GPU 如何访问另一块 GPU 的显存：同进程 P2P、跨进程 IPC 与 VMM Fabric",
-      "url": "/02_gpu_programming/02_cuda/20_gpu_peer_memory_access.html",
-      "date": "2026-12-12",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
       "title": "手搓 Attention：从三行循环到看懂 FlashAttention",
       "url": "/02_gpu_programming/02_cuda/21_write_attention_from_scratch.html",
       "date": "2026-12-12",
@@ -354,13 +690,6 @@
       "module": "集群运维"
     },
     {
-      "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
-      "url": "/09_inference_system/vllm/module_analysis/weight_loading_deep_dive.html",
-      "date": "2026-12-11",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "流匹配与整流：视频生成模型的训练目标",
       "url": "/12_video_generation/02-flow-matching.html",
       "date": "2026-12-10",
@@ -387,13 +716,6 @@
       "date": "2026-12-10",
       "status": "new",
       "module": "12_video_generation"
-    },
-    {
-      "title": "launch、occupancy、overlap：什么时候手写 kernel，什么时候交给编译器",
-      "url": "/02_gpu_programming/05_compiler/01_kernel-compiler-megakernel.html",
-      "date": "2026-12-10",
-      "status": "updated",
-      "module": "GPU 编程"
     },
     {
       "title": "云原生高性能分布式 LLM 推理框架 llm-d 介绍",
@@ -449,13 +771,6 @@
       "url": "/09_inference_system/agent_serving/05_gateway-routing.html",
       "date": "2026-12-10",
       "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "一座 384 卡的 TokenFactory：CloudMatrix384 论文精读",
-      "url": "/09_inference_system/cloudmatrix_infer/cloudmatrix384-tokenfactory.html",
-      "date": "2026-12-10",
-      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -784,7 +1099,7 @@
       "title": "AI Infra 校招版图：3412 条校招 JD 的岗位与技能",
       "url": "/99_misc/ai_infra_jd_survey/02-校招岗位与技能.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "杂项"
     },
     {
@@ -928,13 +1243,6 @@
       "module": "课程"
     },
     {
-      "title": "第 3 讲图解教程：KV cache 管理——PagedAttention 的生与死（学生版）",
-      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/lecture-3-walkthrough.html",
-      "date": "2026-12-03",
-      "status": "new",
-      "module": "课程"
-    },
-    {
       "title": "第 4 讲图解教程：注意力后端——从 if-else 到后端矩阵（学生版）",
       "url": "/10_ai_related_course/vllm_course/04-attention-backends/lecture-4-walkthrough.html",
       "date": "2026-12-03",
@@ -958,20 +1266,6 @@
     {
       "title": "第 6 讲：并行 TP 到 EP — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/ppt-outline.html",
-      "date": "2026-12-03",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 6 讲教学大纲：并行：TP 到 EP",
-      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/syllabus.html",
-      "date": "2026-12-03",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲图解教程：投机解码（学生版）",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/lecture-7-walkthrough.html",
       "date": "2026-12-03",
       "status": "new",
       "module": "课程"
@@ -1115,13 +1409,6 @@
       "date": "2026-12-02",
       "status": "new",
       "module": "集群运维"
-    },
-    {
-      "title": "专家并行（EP）深度解析——MoE 时代的第五种并行维度",
-      "url": "/09_inference_system/parallelism/expert_parallelism_deep_dive.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "推理系统"
     },
     {
       "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
@@ -1523,13 +1810,6 @@
       "module": "课程"
     },
     {
-      "title": "第 3 讲：KV cache 管理 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/ppt-outline.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "课程"
-    },
-    {
       "title": "第 4 讲：对照 vLLM 的 KV 生命周期",
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/hands-on-exercise.html",
       "date": "2026-11-25",
@@ -1590,20 +1870,6 @@
       "url": "/10_ai_related_course/kv_cache_course/lab-environment.html",
       "date": "2026-11-25",
       "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 3 讲教学大纲：KV cache 管理",
-      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "课程总纲",
-      "url": "/10_ai_related_course/vllm_course/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
       "module": "课程"
     },
     {
@@ -1691,13 +1957,6 @@
       "module": "课程"
     },
     {
-      "title": "第 4 讲教学大纲：注意力后端",
-      "url": "/10_ai_related_course/vllm_course/04-attention-backends/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
       "title": "第 5 讲课堂实验",
       "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/hands-on-exercise.html",
       "date": "2026-11-25",
@@ -1742,20 +2001,6 @@
     {
       "title": "第 7 讲课后作业",
       "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲：投机解码 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲教学大纲：投机解码",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/syllabus.html",
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"
@@ -1810,13 +2055,6 @@
       "module": "课程"
     },
     {
-      "title": "第 9 讲教学大纲：KV 分载与 PD 分离",
-      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
       "title": "第 10 讲课堂实验",
       "url": "/10_ai_related_course/vllm_course/10-production-ops/hands-on-exercise.html",
       "date": "2026-11-25",
@@ -1864,97 +2102,6 @@
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"
-    },
-    {
-      "title": "共用实验环境",
-      "url": "/10_ai_related_course/vllm_course/lab-environment.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "可复用配图索引",
-      "url": "/10_ai_related_course/vllm_course/visuals.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "素材：上市公司与 IPO 公司的 Token 财报数据",
-      "url": "/99_misc/token_factory_talk/references/06-listed-companies.html",
-      "date": "2026-11-23",
-      "status": "updated",
-      "module": "杂项"
-    },
-    {
-      "title": "素材：Silicon Data LLM Token 支出指数——全市场平均支付价跌破 1 美元",
-      "url": "/99_misc/token_factory_talk/references/12-silicon-data-token-index.html",
-      "date": "2026-11-23",
-      "status": "updated",
-      "module": "杂项"
-    },
-    {
-      "title": "硅基流动港股 IPO 进展与最新运营数据（2026-11）",
-      "url": "/99_misc/token_factory_talk/references/13-siliconflow-ipo-progress.html",
-      "date": "2026-11-23",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "词元工厂的四条路线——行业真方案盘点素材（2.0）",
-      "url": "/99_misc/token_factory_talk/references/15-token-factory-landscape.html",
-      "date": "2026-11-23",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "CMU 11-868 · Large Language Model Systems",
-      "url": "/10_ai_related_course/university_courses/cmu-11-868.html",
-      "date": "2026-11-23",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "visualization",
-      "url": "/99_misc/ai_infra_jd_survey/visualization.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "技能分类体系设计（skill kind 体系）",
-      "url": "/99_misc/ai_infra_jd_survey/docs/技能分类体系设计.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "jobs campus",
-      "url": "/99_misc/ai_infra_jd_survey/jobs-campus.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "jobs society",
-      "url": "/99_misc/ai_infra_jd_survey/jobs-society.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "skill map campus",
-      "url": "/99_misc/ai_infra_jd_survey/skill-map-campus.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
-    },
-    {
-      "title": "skill map society",
-      "url": "/99_misc/ai_infra_jd_survey/skill-map-society.html",
-      "date": "2026-11-20",
-      "status": "new",
-      "module": "杂项"
     }
   ]
 }

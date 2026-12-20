@@ -788,6 +788,14 @@
     "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html"
   },
   {
+    "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
+    "url": "/03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.html"
+  },
+  {
+    "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
+    "url": "/03_ai_cluster_ops/07_storage_3fs/03_chain_replication.html"
+  },
+  {
     "title": "云原生 AI 平台",
     "url": "/04_cloud_native_ai_platform/"
   },
@@ -2592,64 +2600,68 @@
     "url": "/09_inference_system/vllm/hardware_optimization/vllm_fused_moe_hopper_optimization.html"
   },
   {
-    "title": "vLLM 注意力机制演进与支持全景：从 MHA 到 MLA 及其稀疏变体的架构解析",
-    "url": "/09_inference_system/vllm/module_analysis/attention_mha_mla_nsa.html"
+    "title": "vLLM 内置 KV Cache Offloading 模块解析",
+    "url": "/09_inference_system/vllm/module_analysis/01_native_kv_offloading.html"
   },
   {
-    "title": "CUDA Graphs 深度解析",
-    "url": "/09_inference_system/vllm/module_analysis/cuda_graph_deep_dive.html"
-  },
-  {
-    "title": "从 MLA 到 CSA + HCA：DeepSeek 注意力架构的进化之路",
-    "url": "/09_inference_system/vllm/module_analysis/deepseek_attention_evolution_mla_to_csa_hca.html"
-  },
-  {
-    "title": "DeepSeek-V3 端到端推理 Pipeline 走读：一个 Token 的 61 层旅程",
-    "url": "/09_inference_system/vllm/module_analysis/deepseek_v3_inference_pipeline.html"
-  },
-  {
-    "title": "vLLM 中的 DeepSeek V4：高效长上下文注意力",
-    "url": "/09_inference_system/vllm/module_analysis/deepseek_v4_attention_support.html"
-  },
-  {
-    "title": "DeepSeek-V4 端到端推理 Pipeline 走读：多流残差、MQA 压缩与哈希路由",
-    "url": "/09_inference_system/vllm/module_analysis/deepseek_v4_inference_pipeline.html"
-  },
-  {
-    "title": "FlashAttention 深度解析：从 IO-Aware Tiling 到 Hopper 异步计算",
-    "url": "/09_inference_system/vllm/module_analysis/flashattention_deep_dive.html"
-  },
-  {
-    "title": "gpu-memory-utilization 的谢幕：vLLM 如何用「实测」替代「估算」",
-    "url": "/09_inference_system/vllm/module_analysis/gpu-memory-utilization-retirement.html"
+    "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
+    "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html"
   },
   {
     "title": "Hybrid KV Cache Manager 深度解析",
-    "url": "/09_inference_system/vllm/module_analysis/hybrid_kv_cache_manager_deep_dive.html"
+    "url": "/09_inference_system/vllm/module_analysis/03_hybrid_kv_cache_manager_deep_dive.html"
   },
   {
-    "title": "Kimi K3 注意力机制深度解析：KDA、Gated MLA 与 AttnRes 的混合架构",
-    "url": "/09_inference_system/vllm/module_analysis/kimi_k3_attention.html"
-  },
-  {
-    "title": "MLA 的 TP 切分：为什么 8 张 GPU 存了同一份 KV cache",
-    "url": "/09_inference_system/vllm/module_analysis/mla_tp_kv_redundancy.html"
-  },
-  {
-    "title": "vLLM 内置 KV Cache Offloading 模块解析",
-    "url": "/09_inference_system/vllm/module_analysis/native_kv_offloading.html"
-  },
-  {
-    "title": "PagedAttention 这个让 vLLM 成名的技术，为什么走到了尽头？",
-    "url": "/09_inference_system/vllm/module_analysis/pagedattention_retirement.html"
-  },
-  {
-    "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
-    "url": "/09_inference_system/vllm/module_analysis/speculative_decoding_landscape.html"
+    "title": "CUDA Graphs 深度解析",
+    "url": "/09_inference_system/vllm/module_analysis/04_cuda_graph_deep_dive.html"
   },
   {
     "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
-    "url": "/09_inference_system/vllm/module_analysis/weight_loading_deep_dive.html"
+    "url": "/09_inference_system/vllm/module_analysis/05_weight_loading_deep_dive.html"
+  },
+  {
+    "title": "vLLM 注意力机制演进与支持全景：从 MHA 到 MLA 及其稀疏变体的架构解析",
+    "url": "/09_inference_system/vllm/module_analysis/06_attention_mha_mla_nsa.html"
+  },
+  {
+    "title": "vLLM 中的 DeepSeek V4：高效长上下文注意力",
+    "url": "/09_inference_system/vllm/module_analysis/07_deepseek_v4_attention_support.html"
+  },
+  {
+    "title": "从 MLA 到 CSA + HCA：DeepSeek 注意力架构的进化之路",
+    "url": "/09_inference_system/vllm/module_analysis/08_deepseek_attention_evolution_mla_to_csa_hca.html"
+  },
+  {
+    "title": "DeepSeek-V3 端到端推理 Pipeline 走读：一个 Token 的 61 层旅程",
+    "url": "/09_inference_system/vllm/module_analysis/09_deepseek_v3_inference_pipeline.html"
+  },
+  {
+    "title": "DeepSeek-V4 端到端推理 Pipeline 走读：多流残差、MQA 压缩与哈希路由",
+    "url": "/09_inference_system/vllm/module_analysis/10_deepseek_v4_inference_pipeline.html"
+  },
+  {
+    "title": "FlashAttention 深度解析：从 IO-Aware Tiling 到 Hopper 异步计算",
+    "url": "/09_inference_system/vllm/module_analysis/11_flashattention_deep_dive.html"
+  },
+  {
+    "title": "PagedAttention 这个让 vLLM 成名的技术，为什么走到了尽头？",
+    "url": "/09_inference_system/vllm/module_analysis/12_pagedattention_retirement.html"
+  },
+  {
+    "title": "gpu-memory-utilization 的谢幕：vLLM 如何用「实测」替代「估算」",
+    "url": "/09_inference_system/vllm/module_analysis/13_gpu-memory-utilization-retirement.html"
+  },
+  {
+    "title": "MLA 的 TP 切分：为什么 8 张 GPU 存了同一份 KV cache",
+    "url": "/09_inference_system/vllm/module_analysis/14_mla_tp_kv_redundancy.html"
+  },
+  {
+    "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
+    "url": "/09_inference_system/vllm/module_analysis/15_speculative_decoding_landscape.html"
+  },
+  {
+    "title": "Kimi K3 注意力机制深度解析：KDA、Gated MLA 与 AttnRes 的混合架构",
+    "url": "/09_inference_system/vllm/module_analysis/16_kimi_k3_attention.html"
   },
   {
     "title": "vLLM Router：高性能 LLM 推理网关",
