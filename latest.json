@@ -1,14 +1,168 @@
 {
-  "generated_at": "2026-12-20T22:00:04Z",
+  "generated_at": "2026-12-21T22:00:07Z",
   "window_days": 30,
   "count": 300,
   "items": [
     {
-      "title": "GPU 如何访问另一块 GPU 的显存：同进程 P2P、跨进程 IPC 与 VMM Fabric",
-      "url": "/02_gpu_programming/02_cuda/20_gpu_peer_memory_access.html",
-      "date": "2026-12-20",
+      "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
+      "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "CUDA 调试实战——从 cuda-gdb 到 compute-sanitizer",
+      "url": "/02_gpu_programming/02_cuda/18_cuda_debugging.html",
+      "date": "2026-12-21",
       "status": "updated",
       "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 访问系统内存：MMU、IOMMU、MMIO、mmap、ioremap 五种机制对照",
+      "url": "/02_gpu_programming/02_cuda/19_gpu_system_memory_access.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 如何访问另一块 GPU 的显存：同进程 P2P、跨进程 IPC 与 VMM Fabric",
+      "url": "/02_gpu_programming/02_cuda/20_gpu_peer_memory_access.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "手搓 GEMM 优化阶梯：6 级从 naive 到 82.7% cuBLAS",
+      "url": "/02_gpu_programming/02_cuda/25_gemm_optimization_ladder.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "手搓 FlashAttention Backward：dQ、dK、dV 与重算",
+      "url": "/02_gpu_programming/02_cuda/26_flash_attention_backward.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "Triton 入门：从 CUDA 视角看 block-level 编程",
+      "url": "/02_gpu_programming/02_cuda/27_triton_intro_vs_cuda.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "CPU 直接访问 GPU 显存——GDRCopy、BAR1 与写合并映射",
+      "url": "/02_gpu_programming/02_cuda/28_cpu_direct_gpu_memory_access.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 访问网卡——GPUDirect RDMA、nvidia-peermem 与 ibverbs 注册链路",
+      "url": "/02_gpu_programming/02_cuda/29_gpu_nic_access.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "PipeLink 调研：把 megakernel 拆成包，再用链接器合回来",
+      "url": "/02_gpu_programming/05_compiler/02_pipelink.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
+      "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "torch.compile 深拆：一行装饰器到 Triton kernel 的完整链路",
+      "url": "/02_gpu_programming/05_compiler/04_torch_compile_inductor.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "num_stages 到底调了什么：Triton 编译流水线源码拆解（3.6 口径）",
+      "url": "/02_gpu_programming/05_compiler/05_triton_compiler_stack.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "CUDA 学习路径完整版：从第一行代码到手写 FlashAttention",
+      "url": "/02_gpu_programming/99_courses/cuda-learning-path.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
+      "url": "/03_ai_cluster_ops/07_storage_3fs/03_chain_replication.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "条件记忆：DeepSeek V4.1 Engram 如何用 O(1) 查表换掉一层计算",
+      "url": "/09_inference_system/engram/01-engram-deep-dive.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "七池与八池：HiCache 支持 DeepSeek V4 与 V4.1 的不同接法",
+      "url": "/09_inference_system/kv_cache/07_kv_compression/07-multilevel-cache.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "KDA 机制拆解：从 DeltaNet 到通道级门控",
+      "url": "/09_inference_system/linear_attention/01-kda-mechanism.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "没有 KV Cache 的模型：delta-rule 线性注意力的推理挑战",
+      "url": "/09_inference_system/linear_attention/linear-attention-serving.html",
+      "date": "2026-12-21",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "MiniMax Sparse Attention 2（MSA2）全解：架构、训练与推理系统",
+      "url": "/09_inference_system/minimax_m4/msa2-overview.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
+      "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html",
+      "date": "2026-12-21",
+      "status": "new",
+      "module": "推理系统"
     },
     {
       "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
@@ -116,13 +270,6 @@
       "module": "推理系统"
     },
     {
-      "title": "七池与八池：HiCache 支持 DeepSeek V4 与 V4.1 的不同接法",
-      "url": "/09_inference_system/kv_cache/07_kv_compression/07-multilevel-cache.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "状态语义深水区：rollback、fork、重放一致性、TP 状态",
       "url": "/09_inference_system/linear_attention/03-state-semantics.html",
       "date": "2026-12-20",
@@ -169,13 +316,6 @@
       "url": "/09_inference_system/vllm/module_analysis/01_native_kv_offloading.html",
       "date": "2026-12-20",
       "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
-      "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html",
-      "date": "2026-12-20",
-      "status": "new",
       "module": "推理系统"
     },
     {
@@ -347,69 +487,6 @@
       "module": "课程"
     },
     {
-      "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html",
-      "date": "2026-12-20",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.html",
-      "date": "2026-12-20",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/03_chain_replication.html",
-      "date": "2026-12-20",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "torch.compile 深拆：一行装饰器到 Triton kernel 的完整链路",
-      "url": "/02_gpu_programming/05_compiler/04_torch_compile_inductor.html",
-      "date": "2026-12-18",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "num_stages 到底调了什么：Triton 编译流水线源码拆解（3.6 口径）",
-      "url": "/02_gpu_programming/05_compiler/05_triton_compiler_stack.html",
-      "date": "2026-12-18",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
-      "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
-      "date": "2026-12-17",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
-      "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
-      "date": "2026-12-17",
-      "status": "new",
-      "module": "智能体"
-    },
-    {
-      "title": "PipeLink 调研：把 megakernel 拆成包，再用链接器合回来",
-      "url": "/02_gpu_programming/05_compiler/02_pipelink.html",
-      "date": "2026-12-17",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "MiniMax Sparse Attention 2（MSA2）全解：架构、训练与推理系统",
-      "url": "/09_inference_system/minimax_m4/msa2-overview.html",
-      "date": "2026-12-16",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "世界模型简介：智能体理解世界的内部引擎",
       "url": "/08_agentic_system/concepts/world-model-introduction.html",
       "date": "2026-12-16",
@@ -522,34 +599,6 @@
       "module": "GPU 编程"
     },
     {
-      "title": "手搓 GEMM 优化阶梯：6 级从 naive 到 82.7% cuBLAS",
-      "url": "/02_gpu_programming/02_cuda/25_gemm_optimization_ladder.html",
-      "date": "2026-12-14",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "手搓 FlashAttention Backward：dQ、dK、dV 与重算",
-      "url": "/02_gpu_programming/02_cuda/26_flash_attention_backward.html",
-      "date": "2026-12-14",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "Triton 入门：从 CUDA 视角看 block-level 编程",
-      "url": "/02_gpu_programming/02_cuda/27_triton_intro_vs_cuda.html",
-      "date": "2026-12-14",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "CUDA 学习路径完整版：从第一行代码到手写 FlashAttention",
-      "url": "/02_gpu_programming/99_courses/cuda-learning-path.html",
-      "date": "2026-12-14",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
       "title": "手搓系列导航",
       "url": "/hand_roll_series.html",
       "date": "2026-12-14",
@@ -562,13 +611,6 @@
       "date": "2026-12-14",
       "status": "new",
       "module": "12_video_generation"
-    },
-    {
-      "title": "CUDA 调试实战——从 cuda-gdb 到 compute-sanitizer",
-      "url": "/02_gpu_programming/02_cuda/18_cuda_debugging.html",
-      "date": "2026-12-14",
-      "status": "updated",
-      "module": "GPU 编程"
     },
     {
       "title": "CUDA 性能调优方法论——从 Roofline Model 到 ncu 诊断",
@@ -643,13 +685,6 @@
     {
       "title": "异步拷贝与现代 Pipeline——从 `cp.async` 到 `memcpy_async",
       "url": "/02_gpu_programming/02_cuda/16_async_copy_pipeline.html",
-      "date": "2026-12-12",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "GPU 访问系统内存：MMU、IOMMU、MMIO、mmap、ioremap 五种机制对照",
-      "url": "/02_gpu_programming/02_cuda/19_gpu_system_memory_access.html",
       "date": "2026-12-12",
       "status": "updated",
       "module": "GPU 编程"
@@ -2064,41 +2099,6 @@
     {
       "title": "第 10 讲课后作业",
       "url": "/10_ai_related_course/vllm_course/10-production-ops/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 10 讲：生产运维与生态 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/10-production-ops/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 10 讲教学大纲：生产运维与生态",
-      "url": "/10_ai_related_course/vllm_course/10-production-ops/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "结课考试卷 · 参考答案与评分标准",
-      "url": "/10_ai_related_course/vllm_course/exam/answers.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "vLLM 推理系统课程 · 结课考试卷",
-      "url": "/10_ai_related_course/vllm_course/exam/final-exam.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "术语表",
-      "url": "/10_ai_related_course/vllm_course/glossary.html",
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"

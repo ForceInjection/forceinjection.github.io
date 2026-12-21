@@ -1,6 +1,6 @@
 # JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测
 
-> **元信息**：分析对象为 GitHub 仓库 [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)（2026-12-14 创建，截至 2026-12-15 已 347★/55 fork，Python；同日追加 4 个 commit，新增 benchmarks/ 套件，见第九节）及其文档（README / [TECHNICAL_REPORT](https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/TECHNICAL_REPORT.md) / [FAQ_CN](https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md)）。事件源头为 X 用户 [@DavidSunok47](https://x.com/DavidSunok47)（Junhan Sun，浙江大学一年级博士生，zju3dv，INTACT/SADL 作者）2026-12-13 的热帖。分析日期 2026-12-15（12-16 增补自查修正）。口径声明：复现方为第三方独立复现（非原作者官方发布），全部数字为复现者口径；复现可信度的核心证据是泄露图对拍（val_cos 0.738 vs 泄露值 0.73）。第一至三节为 JEPA 科普（概念谱系详见 [world-model-introduction](world-model-introduction.md)），第四至十一节为事件与复现实测。
+> **元信息**：分析对象为 GitHub 仓库 [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)（2026-12-14 创建，截至 2026-12-15 已 347★/55 fork，Python；同日追加 4 个 commit，新增 benchmarks/ 套件，见第九节）及其文档（README / [TECHNICAL_REPORT](https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/TECHNICAL_REPORT.md) / [FAQ_CN](https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md)）。事件源头为 X 用户 [@DavidSunok47](https://x.com/DavidSunok47)（Junhan Sun，浙江大学一年级博士生，zju3dv，INTACT/SADL 作者）2026-12-13 的热帖。分析日期 2026-12-15（12-16 增补自查修正）。口径声明：复现方为第三方独立复现（非原作者官方发布），全部数字为复现者口径；复现可信度的核心证据是泄露图对拍（val_cos 0.738 vs 泄露值 0.73）。第一至三节为 JEPA 科普（概念谱系详见 [world-model-introduction](world-model-introduction.md)），第四至十二节为事件、复现实测与源码拆解。
 
 ## 一、路线之争：LLM 的「书呆子」困境与世界模型
 
@@ -94,6 +94,8 @@ Platonic INTACT 的解法分三层：
 **12-17 复查**：审计仓无新 commit（头部仍为机制简化版）；作者 GitHub 与 zju3dv 组织均无新仓库、arXiv 无「Platonic INTACT」论文——官方发布继续缺位，本复现仓仍是唯一可检验实现。热度仍在上升：347★ → **658★**（一天翻倍）。
 
 **12-18 复查**：审计仓无新 commit（HEAD 仍为 83d3af6b，最新 push 12-16）；作者 GitHub（DavidSunok）无新仓库，CLEAR-LeWM 之后无新 push；zju3dv 新增仓库 NeuralCut（ICLR 2027 的数据无关神经降阶切割模拟），与 JEPA 无关；arXiv 仍无「Platonic INTACT」论文——官方发布继续缺位，本复现仓仍是唯一可检验实现。热度增速放缓：658★ → **746★**（+88，不再翻倍）。
+
+**12-21 复查**：审计仓无新 commit（HEAD 仍为 83d3af6b，最后 push 12-16）；zju3dv 无新动态、arXiv 仍无「Platonic INTACT」论文——官方发布继续缺位，本复现仓仍是唯一可检验实现。热度回升：746★ → **886★**（两天 +140，12-18「增速放缓」的判断未获延续）。
 
 ## 十一、源码拆解：三个仓库
 

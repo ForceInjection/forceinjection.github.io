@@ -340,6 +340,14 @@
     "url": "/02_gpu_programming/02_cuda/27_triton_intro_vs_cuda.html"
   },
   {
+    "title": "CPU 直接访问 GPU 显存——GDRCopy、BAR1 与写合并映射",
+    "url": "/02_gpu_programming/02_cuda/28_cpu_direct_gpu_memory_access.html"
+  },
+  {
+    "title": "GPU 访问网卡——GPUDirect RDMA、nvidia-peermem 与 ibverbs 注册链路",
+    "url": "/02_gpu_programming/02_cuda/29_gpu_nic_access.html"
+  },
+  {
     "title": "bank conflict visual",
     "url": "/02_gpu_programming/02_cuda/bank-conflict-visual.html"
   },
