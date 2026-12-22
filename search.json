@@ -448,6 +448,10 @@
     "url": "/02_gpu_programming/05_compiler/05_triton_compiler_stack.html"
   },
   {
+    "title": "绕过 ptxas：Blackwell SASS 级 GPU 编程的完整工具链",
+    "url": "/02_gpu_programming/05_compiler/06_sass_programming.html"
+  },
+  {
     "title": "量化 GEMM 算子：从 Marlin 到 Humming",
     "url": "/02_gpu_programming/06_quant_gemm/"
   },
@@ -786,6 +790,10 @@
   {
     "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
     "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html"
+  },
+  {
+    "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
+    "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html"
   },
   {
     "title": "存储专题：DeepSeek 3FS",
@@ -2356,32 +2364,64 @@
     "url": "/09_inference_system/model_optimization/"
   },
   {
-    "title": "DFlash 2 块扩散投机解码技术详解",
-    "url": "/09_inference_system/model_optimization/dflash-block-diffusion-speculative-decoding.html"
-  },
-  {
-    "title": "draft 不再重建历史：DLite 的 history-free 投机解码",
-    "url": "/09_inference_system/model_optimization/dlite-history-free-speculative-decoding.html"
-  },
-  {
     "title": "图解投机解码",
-    "url": "/09_inference_system/model_optimization/illustrated-speculative-decoding.html"
-  },
-  {
-    "title": "推理量化技术基础：FP8、INT8 与 FP4 的格式、粒度与算法",
-    "url": "/09_inference_system/model_optimization/inference_quantization.html"
-  },
-  {
-    "title": "Loop Transformer：当「多想一轮」的边际成本趋近零——智谱 GLM-5.4 机制与成本拆解",
-    "url": "/09_inference_system/model_optimization/loop-transformer-glm54.html"
+    "url": "/09_inference_system/model_optimization/01_illustrated-speculative-decoding.html"
   },
   {
     "title": "MTP 深度解析：把投机能力训进模型里",
-    "url": "/09_inference_system/model_optimization/mtp-multi-token-prediction.html"
+    "url": "/09_inference_system/model_optimization/02_mtp-multi-token-prediction.html"
+  },
+  {
+    "title": "DFlash 2 块扩散投机解码技术详解",
+    "url": "/09_inference_system/model_optimization/03_dflash-block-diffusion-speculative-decoding.html"
+  },
+  {
+    "title": "draft 不再重建历史：DLite 的 history-free 投机解码",
+    "url": "/09_inference_system/model_optimization/04_dlite-history-free-speculative-decoding.html"
+  },
+  {
+    "title": "推理量化技术基础：FP8、INT8 与 FP4 的格式、粒度与算法",
+    "url": "/09_inference_system/model_optimization/05_inference_quantization.html"
   },
   {
     "title": "NVIDIA Model Optimizer 技术详解：功能、原理与实现",
-    "url": "/09_inference_system/model_optimization/nvidia_model_optimizer.html"
+    "url": "/09_inference_system/model_optimization/06_nvidia_model_optimizer.html"
+  },
+  {
+    "title": "显存不够时系统怎么办：vLLM-Moet 把 753B MoE 塞进消费级 GPU 的方法栈",
+    "url": "/09_inference_system/model_optimization/07_vllm-moet-moe-on-consumer-gpus.html"
+  },
+  {
+    "title": "Loop Transformer：当「多想一轮」的边际成本趋近零——智谱 GLM-5.4 机制与成本拆解",
+    "url": "/09_inference_system/model_optimization/08_loop-transformer-glm54.html"
+  },
+  {
+    "title": "OSDI 2026 AI Infra 论文精读",
+    "url": "/09_inference_system/osdi2026/"
+  },
+  {
+    "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+    "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html"
+  },
+  {
+    "title": "papers/：论文 PDF 不入库",
+    "url": "/09_inference_system/osdi2026/papers/"
+  },
+  {
+    "title": "01 · Strata：GPU 当 I/O 引擎的分层上下文缓存",
+    "url": "/09_inference_system/osdi2026/references/01-strata-hierarchical-context-caching.html"
+  },
+  {
+    "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
+    "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html"
+  },
+  {
+    "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
+    "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html"
+  },
+  {
+    "title": "09 · CPU-GPU 混合本地 MoE 引擎（论文未命名）：消费级 CPU-GPU 混合本地 MoE 推理",
+    "url": "/09_inference_system/osdi2026/references/09-local-moe-cpu-gpu-hybrid.html"
   },
   {
     "title": "大模型推理并行策略",

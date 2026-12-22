@@ -17,7 +17,7 @@
 
 ## 1. 核心技能介绍
 
-针对复杂代码阅读、项目逆向工程、规范驱动开发等工程挑战，本项目封装了 20 个独立智能体技能，旨在通过多角色协同解决实际开发瓶颈。
+针对复杂代码阅读、项目逆向工程、规范驱动开发等工程挑战，本项目封装了 26 个独立智能体技能，旨在通过多角色协同解决实际开发瓶颈。
 
 | 技能                                                          | 功能                                                                                                                                                                          | 触发命令                                  |
 | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
@@ -32,7 +32,7 @@
 | [`openspec-assistant`](./skills/openspec-assistant)           | OpenSpec 规范驱动开发：架构师 / 开发 / QA 三角色协同，覆盖意图对齐、规范生成、代码实现与自动化验证，内置 `/opsx` 指令体系                                                     | `/openspec-assistant [执行意图]`          |
 | [`web-content-downloader`](./skills/web-content-downloader)   | 网页内容下载器：Jina Reader 正文提取 + 核心配图智能下载重命名 + HTML 表格转 Markdown，保留网页原始语言                                                                        | `/web-content-downloader <URL>`           |
 | [`md-translator`](./skills/md-translator)                     | Markdown 翻译器：翻译为指定语言（默认中文），严格保留 Markdown 格式，内置中英空格等排版规范检查                                                                               | `/md-translator <target-file>`            |
-| [`humanizer-zh`](./skills/humanizer-zh)                       | 中文去 AI 化：检测并修复 35 种 AI 写作特征（夸大意义宣称、宣传语、AI 高频词、破折号滥用、三段式结构等），改写为自然的人类文风且不改变原意，基于维基百科 "Signs of AI writing" | `/humanizer-zh <文本或文件>`              |
+| [`humanizer-zh`](./skills/humanizer-zh)                       | 中文去 AI 化：检测并修复 30 种 AI 写作特征——25 种通用按强度排序（「不是X而是Y」式对比、金句式收尾、强行三段式、破折号滥用等）+ 5 种中文专项（层叠的"的"、被字句堆叠、四字词排比等），改写得像作者本人写的而不改变原文所说，基于维基百科 "Signs of AI writing" | `/humanizer-zh <文本或文件>`              |
 | [`reference-organizer`](./skills/reference-organizer)         | 参考文献整理：arXiv API / Crossref DOI / 无头浏览器三种抓取通道，输出符合 GB/T 7714 / APA / IEEE 标准的引文                                                                   | `/reference-organizer [URL/DOI/ID]`       |
 | [`md-link-checker`](./skills/md-link-checker)                 | Markdown 链接检查器：多线程并发 + LRU 缓存，校验本地与外部链接连通性，兼容 HTML 图片标签                                                                                      | `/md-link-checker <target-file\|dir>`     |
 | [`drawio-designer`](./skills/drawio-designer)                 | Draw.io 架构图设计器：直接操作 `.drawio` XML，内置 AWS 官方图标映射与防重叠连线规则，headless 导出透明背景高分辨率 PNG                                                        | `/drawio-designer <diagram-file>`         |
@@ -41,8 +41,14 @@
 | [`ontology`](./skills/ontology)                               | 知识图谱本体管理：16 种实体 / 15 种关系的类型化知识图谱，属性 / 基数 / 环路约束校验，JSONL 事件日志落盘审计，作为跨技能状态共享的记忆基座                                     | `python3 scripts/ontology.py <cmd>`       |
 | [`editorial-card-designer`](./skills/editorial-card-designer) | 杂志编辑式信息卡：现代杂志 + 瑞士国际主义风格的高密度 HTML 信息卡，8 种固定比例预设，headless Chrome 渲染为精确对齐的 PNG                                                     | 对话式工作流                              |
 | [`tech-outline-planner`](./skills/tech-outline-planner)       | 技术文章大纲规划：Context-first + Process narrative 组合叙事结构，遵循 Given-before-new 认知原则，产出"架构评审级"大纲                                                        | `/tech-outline-planner [主题/痛点/方案]`  |
+| [`tech-article-pipeline`](./skills/tech-article-pipeline)     | 技术文章写作流水线：素材获取 → 事实核对 → 大纲设计 → 写作 → 门户更新 → 去 AI 味 → 链接校验 → 提交，九步带闸门流程，串联 `humanizer-zh`、`md-link-checker` 等技能              | `/tech-article-pipeline [选题/链接/主题]` |
+| [`md-pretty`](./skills/md-pretty)                             | Markdown 格式化：不自研格式化器，直接使用 mdformat（默认）与 prettier（备选）两个标准工具，CJK 感知按显示宽度对齐表格，`--check` 模式可作 CI 格式门禁                          | `mdformat <文件或目录>`                   |
+| [`md-structure-checker`](./skills/md-structure-checker)       | Markdown 结构机械检查：检测「渲染结果与写作意图不一致」的内容凭空消失——代码围栏未闭合吞掉后文、中文序号章节断号，脚本判定、退出码即结论                                        | `/md-structure-checker <target-file>`     |
+| [`multi-session-collab`](./skills/multi-session-collab)       | 多会话协作编排：评审者/修改者/测试者 + 评判者角色分工，跨会话消息 / Agent Teams / Dynamic Workflow 三路线选型，窗口命名、任务卡模板与 judge rubric，裁决分三档可执行流程        | 对话式工作流                              |
+| [`wechat-article-downloader`](./skills/wechat-article-downloader) | 微信公众号文章下载：经 MCP 协议直连免费服务，零依赖下载为 Markdown/HTML/PDF 并自动清理微信页脚                                                                                | `/wechat-article-downloader <URL>`        |
+| [`hand-drawn-figure`](./skills/hand-drawn-figure)             | 手绘风技术配图：rough.js + 霞鹜文楷生成暖纸底、墨线、荧光笔风格技术图解，无头 Chrome 渲染 1080px PNG 并逐张目检修掉元素碰撞                                                    | 对话式工作流                              |
 
-> 来源说明：`ontology` 导入自 [hanzoskill/ontology](https://github.com/hanzoskill/ontology)（本地增强为超集），`editorial-card-designer` 导入自 [shaom/infocard-skills](https://github.com/shaom/infocard-skills)（本地更名 + 加固），`pptx-reader` 参考自 [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md)，`humanizer-zh` 翻译自 [blader/humanizer](https://github.com/blader/humanizer)（中文语境适配）。各技能的详细使用示例与端到端演示见各自 `SKILL.md` 及 `examples/` 目录。
+> 来源说明：`ontology` 导入自 [hanzoskill/ontology](https://github.com/hanzoskill/ontology)（本地增强为超集），`editorial-card-designer` 导入自 [shaom/infocard-skills](https://github.com/shaom/infocard-skills)（本地更名 + 加固），`pptx-reader` 参考自 [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md)，`humanizer-zh` 翻译自 [blader/humanizer](https://github.com/blader/humanizer)（基于其 v3.0.0，中文语境适配）。各技能的详细使用示例与端到端演示见各自 `SKILL.md` 及 `examples/` 目录。
 
 ---
 
@@ -72,7 +78,7 @@
 
 ## 3. `Agent Skill` 最佳实践
 
-从生产级目录组织到渐进式上下文加载，一套标准化的工程规范是确保智能体技能稳定运行的基石。以下实践均参考自 [给 Claude 写本"标准操作手册"：Agent Skills 实战与深度解析](https://github.com/ForceInjection/AI-fundamentals/blob/main/08_agentic_system/agent_skills/docs/claude_skills_guide.md) 文档。
+从生产级目录组织到渐进式上下文加载，一套标准化的工程规范是确保智能体技能稳定运行的基石。以下实践均参考自 [给 Claude 写本"标准操作手册"：Agent Skills 实战与深度解析](https://github.com/ForceInjection/AI-fundamentals/blob/main/08_agentic_system/agent_skills/01_claude_skills_guide.md) 文档。
 
 ### 3.1 生产级目录结构
 

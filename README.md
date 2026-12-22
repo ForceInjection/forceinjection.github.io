@@ -64,6 +64,7 @@
 - **GPUDirect Async**
   - [GPUDirect Async 深拆：把通信的控制权从 CPU 手里拿回来](./03_ai_cluster_ops/06_gpudirect_async/01_gpudirect-async-deep-dive.md) - 控制面十年演进：GDA → IBGDA → GDAKI 三代机制、NCCL 2.28 GIN 双后端、mKernel 持久内核三路重叠与控制路径三路线对比
   - [BaM 深拆：GPU 主动发起 NVMe 访问的完整链路](./03_ai_cluster_ops/06_gpudirect_async/03_bam-deep-dive.md) - GPUDirect Async KI Storage 源码级拆解：队列对驻留显存、st.mmio 门铃、ticket 轮换缓存、二次读一致性屏障，与 MFlashKV 引擎同族对照
+  - [BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步](./03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.md) - OSDI '26 深拆：三类轮询停顿量化、SQ/CQ 分离与 barrier 挂起、自适应切绑不迁移，附公开仓库 5ac629b 的五点一手复验
   - [GPU-SSD 研究地图：BaM 之后的机制线与应用线](./03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.md) - 机制线（AGILE/CAM/CoPilotIO/GORIO/uGDS）与应用线（Janus/Tutti/MFlashKV）两条谱系、对照总表与演进空档
   - [DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性](./03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.md) - 论文行号级拆解：data-decoupled FUSE 客户端、FoundationDB 元数据三机制、BIBD 链表放置、240 节点生产集群实测与 DSec 新角色
   - [USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存](./03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.md) - vnext 分支源码逐跳拆解：两条共享内存协议、ring 布局与提交位、自创管道门铃、凑批三模式、-EAGAIN 背压，与 io_uring 逐点对照，篇末附 FUSE 架构讲解（securefs 实例）
@@ -552,10 +553,10 @@ SGLang 以 RadixAttention 前缀缓存和高效调度器著称，涵盖 KV Cache
 
 - [模型优化导航](09_inference_system/model_optimization/README.md) - 模型优化技术概览与导读
 - [NIXL 网络存储介绍](09_inference_system/kv_cache/02_systems/05_nixl/01_nixl_introduction.md) - 高性能网络存储架构与应用
-- [NVIDIA 模型优化器](09_inference_system/model_optimization/nvidia_model_optimizer.md) - NVIDIA 模型优化工具链详解
-- [图解投机解码](09_inference_system/model_optimization/illustrated-speculative-decoding.md) - Speculative Decoding 的核心思想、系统实现与工程调优要点
-- [一次前向，白赚 4 个 token：DFlash 2 块扩散投机解码技术详解](09_inference_system/model_optimization/dflash-block-diffusion-speculative-decoding.md) - 块扩散式的投机解码架构与实现深度解析
-- [draft 不再重建历史：DLite 的 history-free 投机解码](09_inference_system/model_optimization/dlite-history-free-speculative-decoding.md) - Agent 负载下把历史建模留给 target 的投机解码：2.07–2.74× 加速、两阶段训练与工程边界
+- [NVIDIA 模型优化器](09_inference_system/model_optimization/06_nvidia_model_optimizer.md) - NVIDIA 模型优化工具链详解
+- [图解投机解码](09_inference_system/model_optimization/01_illustrated-speculative-decoding.md) - Speculative Decoding 的核心思想、系统实现与工程调优要点
+- [一次验证平均接受 4.8–5.7 个 token：DFlash 2 块扩散投机解码技术详解](09_inference_system/model_optimization/03_dflash-block-diffusion-speculative-decoding.md) - 块扩散式的投机解码架构与实现深度解析
+- [draft 不再重建历史：DLite 的 history-free 投机解码](09_inference_system/model_optimization/04_dlite-history-free-speculative-decoding.md) - Agent 负载下把历史建模留给 target 的投机解码：2.07–2.74× 加速、两阶段训练与工程边界
 - [vLLM GB200 优化](09_inference_system/vllm/hardware_optimization/gb200_optimization.pptx) - vLLM 在 GB200 硬件上的性能优化策略
 
 ### 9.5 推理优化参考设计

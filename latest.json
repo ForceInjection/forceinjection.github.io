@@ -1,8 +1,183 @@
 {
-  "generated_at": "2026-12-21T22:00:07Z",
+  "generated_at": "2026-12-22T22:00:12Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
+      "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "01 · Strata：GPU 当 I/O 引擎的分层上下文缓存",
+      "url": "/09_inference_system/osdi2026/references/01-strata-hierarchical-context-caching.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
+      "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "09 · CPU-GPU 混合本地 MoE 引擎（论文未命名）：消费级 CPU-GPU 混合本地 MoE 推理",
+      "url": "/09_inference_system/osdi2026/references/09-local-moe-cpu-gpu-hybrid.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "绕过 ptxas：Blackwell SASS 级 GPU 编程的完整工具链",
+      "url": "/02_gpu_programming/05_compiler/06_sass_programming.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "投机解码如何与 KV Cache 交互：Placeholder、回滚与草稿 KV",
+      "url": "/09_inference_system/kv_cache/01_concepts/03_scheduling/02_vllm_spec_decode.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "图解投机解码",
+      "url": "/09_inference_system/model_optimization/01_illustrated-speculative-decoding.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "MTP 深度解析：把投机能力训进模型里",
+      "url": "/09_inference_system/model_optimization/02_mtp-multi-token-prediction.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DFlash 2 块扩散投机解码技术详解",
+      "url": "/09_inference_system/model_optimization/03_dflash-block-diffusion-speculative-decoding.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "draft 不再重建历史：DLite 的 history-free 投机解码",
+      "url": "/09_inference_system/model_optimization/04_dlite-history-free-speculative-decoding.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "推理量化技术基础：FP8、INT8 与 FP4 的格式、粒度与算法",
+      "url": "/09_inference_system/model_optimization/05_inference_quantization.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "NVIDIA Model Optimizer 技术详解：功能、原理与实现",
+      "url": "/09_inference_system/model_optimization/06_nvidia_model_optimizer.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "显存不够时系统怎么办：vLLM-Moet 把 753B MoE 塞进消费级 GPU 的方法栈",
+      "url": "/09_inference_system/model_optimization/07_vllm-moet-moe-on-consumer-gpus.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "Loop Transformer：当「多想一轮」的边际成本趋近零——智谱 GLM-5.4 机制与成本拆解",
+      "url": "/09_inference_system/model_optimization/08_loop-transformer-glm54.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DeepSeek-V3 端到端推理 Pipeline 走读：一个 Token 的 61 层旅程",
+      "url": "/09_inference_system/vllm/module_analysis/09_deepseek_v3_inference_pipeline.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "DeepSeek-V4 端到端推理 Pipeline 走读：多流残差、MQA 压缩与哈希路由",
+      "url": "/09_inference_system/vllm/module_analysis/10_deepseek_v4_inference_pipeline.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
+      "url": "/09_inference_system/vllm/module_analysis/15_speculative_decoding_landscape.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "第 7 讲教学大纲：投机解码",
+      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/syllabus.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "第 8 讲教学大纲：量化",
+      "url": "/10_ai_related_course/vllm_course/08-quantization/syllabus.html",
+      "date": "2026-12-22",
+      "status": "new",
+      "module": "课程"
+    },
+    {
+      "title": "《Token Factory: AI 推理的成本革命》演讲提纲（可排练版）",
+      "url": "/99_misc/token_factory_talk/outline-1.0.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "杂项"
+    },
+    {
+      "title": "GPU 调度为什么比 CPU 调度难——碎片化、拓扑、Gang Scheduling",
+      "url": "/03_ai_cluster_ops/04_gpu_scheduling/01_gpu_scheduling_problem.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "集群运维"
+    },
+    {
+      "title": "Gang Scheduling——分布式训练的 All-or-Nothing 调度",
+      "url": "/03_ai_cluster_ops/04_gpu_scheduling/02_gang_scheduling_for_training.html",
+      "date": "2026-12-22",
+      "status": "updated",
+      "module": "集群运维"
+    },
     {
       "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
       "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
@@ -284,13 +459,6 @@
       "module": "推理系统"
     },
     {
-      "title": "MTP 深度解析：把投机能力训进模型里",
-      "url": "/09_inference_system/model_optimization/mtp-multi-token-prediction.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "专家并行（EP）深度解析——MoE 时代的第五种并行维度",
       "url": "/09_inference_system/parallelism/expert_parallelism_deep_dive.html",
       "date": "2026-12-20",
@@ -361,20 +529,6 @@
       "module": "推理系统"
     },
     {
-      "title": "DeepSeek-V3 端到端推理 Pipeline 走读：一个 Token 的 61 层旅程",
-      "url": "/09_inference_system/vllm/module_analysis/09_deepseek_v3_inference_pipeline.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "DeepSeek-V4 端到端推理 Pipeline 走读：多流残差、MQA 压缩与哈希路由",
-      "url": "/09_inference_system/vllm/module_analysis/10_deepseek_v4_inference_pipeline.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "FlashAttention 深度解析：从 IO-Aware Tiling 到 Hopper 异步计算",
       "url": "/09_inference_system/vllm/module_analysis/11_flashattention_deep_dive.html",
       "date": "2026-12-20",
@@ -398,13 +552,6 @@
     {
       "title": "MLA 的 TP 切分：为什么 8 张 GPU 存了同一份 KV cache",
       "url": "/09_inference_system/vllm/module_analysis/14_mla_tp_kv_redundancy.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "vLLM 投机解码方法全景：六种草拟方法的工程选择",
-      "url": "/09_inference_system/vllm/module_analysis/15_speculative_decoding_landscape.html",
       "date": "2026-12-20",
       "status": "updated",
       "module": "推理系统"
@@ -461,13 +608,6 @@
     {
       "title": "第 7 讲：投机解码 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/ppt-outline.html",
-      "date": "2026-12-20",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲教学大纲：投机解码",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/syllabus.html",
       "date": "2026-12-20",
       "status": "new",
       "module": "课程"
@@ -695,13 +835,6 @@
       "date": "2026-12-12",
       "status": "updated",
       "module": "GPU 编程"
-    },
-    {
-      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
-      "date": "2026-12-11",
-      "status": "new",
-      "module": "集群运维"
     },
     {
       "title": "GPU Direct Storage (GDS) 基础",
@@ -1082,13 +1215,6 @@
       "module": "推理系统"
     },
     {
-      "title": "Loop Transformer：当「多想一轮」的边际成本趋近零——智谱 GLM-5.4 机制与成本拆解",
-      "url": "/09_inference_system/model_optimization/loop-transformer-glm54.html",
-      "date": "2026-12-10",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "03 · LLM-42：用验证投机实现确定性 LLM 推理",
       "url": "/09_inference_system/sosp2026/references/03-llm-42-determinism.html",
       "date": "2026-12-10",
@@ -1425,13 +1551,6 @@
       "module": "集群运维"
     },
     {
-      "title": "GPU 调度为什么比 CPU 调度难——碎片化、拓扑、Gang Scheduling",
-      "url": "/03_ai_cluster_ops/04_gpu_scheduling/01_gpu_scheduling_problem.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
       "title": "拓扑感知调度——让调度器知道 NVLink 和 NUMA",
       "url": "/03_ai_cluster_ops/04_gpu_scheduling/03_topology_aware_scheduling.html",
       "date": "2026-12-02",
@@ -1598,13 +1717,6 @@
       "date": "2026-12-01",
       "status": "updated",
       "module": "课程"
-    },
-    {
-      "title": "《Token Factory: AI 推理的成本革命》演讲提纲（可排练版）",
-      "url": "/99_misc/token_factory_talk/outline-1.0.html",
-      "date": "2026-11-29",
-      "status": "updated",
-      "module": "杂项"
     },
     {
       "title": "《Token Factory 2.0:词元工厂的四条路线》演讲提纲(可排练版)",
@@ -1987,118 +2099,6 @@
     {
       "title": "第 4 讲：注意力后端 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/04-attention-backends/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲：CUDA Graph 与编译 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 5 讲教学大纲：CUDA Graph 与编译",
-      "url": "/10_ai_related_course/vllm_course/05-cuda-graph-compile/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 6 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 8 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/08-quantization/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 8 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/08-quantization/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 8 讲：量化 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/08-quantization/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 8 讲教学大纲：量化",
-      "url": "/10_ai_related_course/vllm_course/08-quantization/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 9 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 9 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 9 讲：KV 分载与 PD 分离 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 10 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/10-production-ops/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 10 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/10-production-ops/homework.html",
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"
