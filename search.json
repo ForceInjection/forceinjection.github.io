@@ -2400,6 +2400,10 @@
     "url": "/09_inference_system/osdi2026/"
   },
   {
+    "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
+    "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html"
+  },
+  {
     "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
     "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html"
   },
@@ -2416,12 +2420,44 @@
     "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html"
   },
   {
+    "title": "03 · DirectKV：NVLink-C2C 上的零拷贝 KV 卸载",
+    "url": "/09_inference_system/osdi2026/references/03-directkv-zero-copy-kv-offloading.html"
+  },
+  {
+    "title": "04 · LMetric：两个指标相乘的 LLM 请求调度",
+    "url": "/09_inference_system/osdi2026/references/04-lmetric-multiplication-scheduling.html"
+  },
+  {
+    "title": "05 · Prism：显存气球驱动的多 LLM 共存服务",
+    "url": "/09_inference_system/osdi2026/references/05-prism-gpu-memory-ballooning.html"
+  },
+  {
     "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
     "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html"
   },
   {
+    "title": "07 · MPK：把 multi-GPU 推理编译成一个 mega-kernel",
+    "url": "/09_inference_system/osdi2026/references/07-mpk-mega-kernel-compiler.html"
+  },
+  {
+    "title": "08 · Twill：软件流水与 warp specialization 的联合最优调度",
+    "url": "/09_inference_system/osdi2026/references/08-twill-optimal-swp-warp-specialization.html"
+  },
+  {
     "title": "09 · CPU-GPU 混合本地 MoE 引擎（论文未命名）：消费级 CPU-GPU 混合本地 MoE 推理",
     "url": "/09_inference_system/osdi2026/references/09-local-moe-cpu-gpu-hybrid.html"
+  },
+  {
+    "title": "10 · BatchGen：序列协程模型的批量推理",
+    "url": "/09_inference_system/osdi2026/references/10-batchgen-batch-inference-coroutine.html"
+  },
+  {
+    "title": "11 · Helmsman：全闪服务器上的聚类 ANNS 生产系统",
+    "url": "/09_inference_system/osdi2026/references/11-helmsman-clustering-anns-all-flash.html"
+  },
+  {
+    "title": "12 · FlowANN：解开图依赖的 GPU 十亿级向量检索",
+    "url": "/09_inference_system/osdi2026/references/12-flowann-gpu-billion-scale-anns.html"
   },
   {
     "title": "大模型推理并行策略",
@@ -3882,6 +3918,14 @@
   {
     "title": "杂项与专题合集",
     "url": "/99_misc/"
+  },
+  {
+    "title": "2026 足迹",
+    "url": "/99_misc/2026-footprint/"
+  },
+  {
+    "title": "footprint 2026",
+    "url": "/99_misc/2026-footprint/footprint-2026.html"
   },
   {
     "title": "AI Infra / Agent 岗位 JD 数据集",

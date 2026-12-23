@@ -1,8 +1,92 @@
 {
-  "generated_at": "2026-12-22T22:00:12Z",
+  "generated_at": "2026-12-23T22:00:07Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "当 KV Cache 装不进内存：FAST'26 五篇论文给出的五个不同答案",
+      "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
+      "date": "2026-12-23",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
+      "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "03 · DirectKV：NVLink-C2C 上的零拷贝 KV 卸载",
+      "url": "/09_inference_system/osdi2026/references/03-directkv-zero-copy-kv-offloading.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "04 · LMetric：两个指标相乘的 LLM 请求调度",
+      "url": "/09_inference_system/osdi2026/references/04-lmetric-multiplication-scheduling.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "05 · Prism：显存气球驱动的多 LLM 共存服务",
+      "url": "/09_inference_system/osdi2026/references/05-prism-gpu-memory-ballooning.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "07 · MPK：把 multi-GPU 推理编译成一个 mega-kernel",
+      "url": "/09_inference_system/osdi2026/references/07-mpk-mega-kernel-compiler.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "08 · Twill：软件流水与 warp specialization 的联合最优调度",
+      "url": "/09_inference_system/osdi2026/references/08-twill-optimal-swp-warp-specialization.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "10 · BatchGen：序列协程模型的批量推理",
+      "url": "/09_inference_system/osdi2026/references/10-batchgen-batch-inference-coroutine.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "11 · Helmsman：全闪服务器上的聚类 ANNS 生产系统",
+      "url": "/09_inference_system/osdi2026/references/11-helmsman-clustering-anns-all-flash.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "12 · FlowANN：解开图依赖的 GPU 十亿级向量检索",
+      "url": "/09_inference_system/osdi2026/references/12-flowann-gpu-billion-scale-anns.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "footprint 2026",
+      "url": "/99_misc/2026-footprint/footprint-2026.html",
+      "date": "2026-12-23",
+      "status": "new",
+      "module": "杂项"
+    },
     {
       "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
@@ -16,13 +100,6 @@
       "date": "2026-12-22",
       "status": "new",
       "module": "集群运维"
-    },
-    {
-      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
-      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
-      "date": "2026-12-22",
-      "status": "new",
-      "module": "推理系统"
     },
     {
       "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
@@ -938,7 +1015,7 @@
       "title": "引擎之上的那一层：SGLang Gateway 与 vLLM Router 源码对照",
       "url": "/09_inference_system/agent_serving/05_gateway-routing.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -1176,7 +1253,7 @@
       "title": "从 TTFT 到 goodput：官方基准工具的口径与六个陷阱",
       "url": "/09_inference_system/kv_cache/08_methodology/02_inference-benchmark-methodology.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -1267,7 +1344,7 @@
       "title": "《词元（Token）经济发展研究报告（2026 年）》——信通院读图提炼版",
       "url": "/99_misc/token_factory_talk/references/14-token-economy-report-2026.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "杂项"
     },
     {
@@ -1722,7 +1799,7 @@
       "title": "《Token Factory 2.0:词元工厂的四条路线》演讲提纲(可排练版)",
       "url": "/99_misc/token_factory_talk/outline-2.0.html",
       "date": "2026-11-29",
-      "status": "new",
+      "status": "updated",
       "module": "杂项"
     },
     {
@@ -1738,13 +1815,6 @@
       "date": "2026-11-28",
       "status": "updated",
       "module": "GPU 编程"
-    },
-    {
-      "title": "当 KV Cache 装不进内存：FAST'26 五篇论文给出的五个不同答案",
-      "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
-      "date": "2026-11-28",
-      "status": "updated",
-      "module": "推理系统"
     },
     {
       "title": "模型升级了，KV Cache 还能接着用吗：DeepSeek-V4-Flash 跨版本复用实测",
@@ -2029,76 +2099,6 @@
     {
       "title": "第 1 讲课后作业",
       "url": "/10_ai_related_course/vllm_course/01-engine-architecture/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲教学大纲：引擎总架构",
-      "url": "/10_ai_related_course/vllm_course/01-engine-architecture/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 2 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/02-scheduler/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 2 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/02-scheduler/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 2 讲：调度器 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/02-scheduler/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 2 讲教学大纲：调度器",
-      "url": "/10_ai_related_course/vllm_course/02-scheduler/syllabus.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 3 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 3 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/04-attention-backends/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/04-attention-backends/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：注意力后端 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/04-attention-backends/ppt-outline.html",
       "date": "2026-11-25",
       "status": "new",
       "module": "课程"
