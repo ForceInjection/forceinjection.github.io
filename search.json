@@ -452,6 +452,10 @@
     "url": "/02_gpu_programming/05_compiler/06_sass_programming.html"
   },
   {
+    "title": "KDA 源码深拆：agent 写 CUDA kernel，验收怎么过",
+    "url": "/02_gpu_programming/05_compiler/07_kda-kernel-design-agents.html"
+  },
+  {
     "title": "量化 GEMM 算子：从 Marlin 到 Humming",
     "url": "/02_gpu_programming/06_quant_gemm/"
   },
@@ -1444,16 +1448,24 @@
     "url": "/08_agentic_system/context/openviking-deep-dive.html"
   },
   {
-    "title": "企业级 Data Agent 敏捷落地规划：存量数据资产的 AI 智能化盘活",
-    "url": "/08_agentic_system/data_agent/data-agent-skill-mvp.html"
+    "title": "数据智能体（Data Agent）专题",
+    "url": "/08_agentic_system/data_agent/"
+  },
+  {
+    "title": "Agent 的领域知识工程：美团搜索运营本体实践深拆",
+    "url": "/08_agentic_system/data_agent/data-agent-knowledge-engineering.html"
   },
   {
     "title": "数据智能体：是重塑生产力的“自动驾驶”，还是换壳的平庸炒作？",
     "url": "/08_agentic_system/data_agent/data-agent-survey.html"
   },
   {
-    "title": "企业级 Data Agent 产品需求文档",
-    "url": "/08_agentic_system/data_agent/enterprise-data-agent-prd.html"
+    "title": "SQLBot 源码深拆：一次问数的五次调用与四道安全闸",
+    "url": "/08_agentic_system/data_agent/sqlbot-deep-dive.html"
+  },
+  {
+    "title": "WrenAI 深拆：把 SQL 生成让位给 Agent 之后",
+    "url": "/08_agentic_system/data_agent/wrenai-deep-dive.html"
   },
   {
     "title": "深度解析 MCP 与 AI 工具化的未来",

@@ -1,20 +1,69 @@
 {
-  "generated_at": "2026-12-23T22:00:07Z",
+  "generated_at": "2026-12-24T22:00:05Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "SQLBot 源码深拆：一次问数的五次调用与四道安全闸",
+      "url": "/08_agentic_system/data_agent/sqlbot-deep-dive.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "WrenAI 深拆：把 SQL 生成让位给 Agent 之后",
+      "url": "/08_agentic_system/data_agent/wrenai-deep-dive.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "Agent 学习路线图：先跑通，再理解，最后造轮子",
+      "url": "/08_agentic_system/agent_course_hub/learning-roadmap.html",
+      "date": "2026-12-24",
+      "status": "updated",
+      "module": "智能体"
+    },
+    {
+      "title": "Agent 的领域知识工程：美团搜索运营本体实践深拆",
+      "url": "/08_agentic_system/data_agent/data-agent-knowledge-engineering.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "数据智能体：是重塑生产力的“自动驾驶”，还是换壳的平庸炒作？",
+      "url": "/08_agentic_system/data_agent/data-agent-survey.html",
+      "date": "2026-12-24",
+      "status": "updated",
+      "module": "智能体"
+    },
+    {
+      "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
+      "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
+      "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "KDA 源码深拆：agent 写 CUDA kernel，验收怎么过",
+      "url": "/02_gpu_programming/05_compiler/07_kda-kernel-design-agents.html",
+      "date": "2026-12-24",
+      "status": "new",
+      "module": "GPU 编程"
+    },
     {
       "title": "当 KV Cache 装不进内存：FAST'26 五篇论文给出的五个不同答案",
       "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
       "date": "2026-12-23",
       "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
-      "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
-      "date": "2026-12-23",
-      "status": "new",
       "module": "推理系统"
     },
     {
@@ -224,14 +273,14 @@
       "title": "第 7 讲教学大纲：投机解码",
       "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/syllabus.html",
       "date": "2026-12-22",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 8 讲教学大纲：量化",
       "url": "/10_ai_related_course/vllm_course/08-quantization/syllabus.html",
       "date": "2026-12-22",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -321,13 +370,6 @@
     {
       "title": "PipeLink 调研：把 megakernel 拆成包，再用链接器合回来",
       "url": "/02_gpu_programming/05_compiler/02_pipelink.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
-      "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
       "date": "2026-12-21",
       "status": "new",
       "module": "GPU 编程"
@@ -651,28 +693,28 @@
       "title": "第 3 讲：KV cache 管理 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/ppt-outline.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 3 讲教学大纲：KV cache 管理",
       "url": "/10_ai_related_course/vllm_course/03-kv-cache-evolution/syllabus.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 4 讲教学大纲：注意力后端",
       "url": "/10_ai_related_course/vllm_course/04-attention-backends/syllabus.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 6 讲教学大纲：并行：TP 到 EP",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/syllabus.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -686,21 +728,21 @@
       "title": "第 7 讲：投机解码 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/07-speculative-decoding/ppt-outline.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 9 讲教学大纲：KV 分载与 PD 分离",
       "url": "/10_ai_related_course/vllm_course/09-kv-offload-disagg/syllabus.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "课程总纲",
       "url": "/10_ai_related_course/vllm_course/syllabus.html",
       "date": "2026-12-20",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -1498,14 +1540,14 @@
       "title": "第 6 讲课后作业",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/homework.html",
       "date": "2026-12-03",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
       "title": "第 6 讲：并行 TP 到 EP — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/ppt-outline.html",
       "date": "2026-12-03",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -2023,7 +2065,7 @@
       "title": "第 1 讲：引擎总架构 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/01-engine-architecture/ppt-outline.html",
       "date": "2026-11-26",
-      "status": "new",
+      "status": "updated",
       "module": "课程"
     },
     {
@@ -2059,48 +2101,6 @@
       "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/syllabus.html",
       "date": "2026-11-25",
       "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲：课后作业",
-      "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/homework.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲：实验环境",
-      "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/lab-environment.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 7 讲：KV Cache 在 DeepSeek-V4.1-Flash 里怎么压缩 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/07-deepseek-v41-kv-cache/syllabus.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "KV Cache 八讲 — 实验环境",
-      "url": "/10_ai_related_course/kv_cache_course/lab-environment.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲课堂实验",
-      "url": "/10_ai_related_course/vllm_course/01-engine-architecture/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "第 1 讲课后作业",
-      "url": "/10_ai_related_course/vllm_course/01-engine-architecture/homework.html",
-      "date": "2026-11-25",
-      "status": "new",
       "module": "课程"
     }
   ]
