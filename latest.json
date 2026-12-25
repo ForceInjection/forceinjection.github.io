@@ -1,8 +1,85 @@
 {
-  "generated_at": "2026-12-24T22:00:05Z",
+  "generated_at": "2026-12-25T22:00:07Z",
   "window_days": 30,
   "count": 300,
   "items": [
+    {
+      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "别让 GPU 的线程等磁盘：GPU 发起存储 I/O 六系统精读",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/06-mechanism-line-synthesis.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "AGILE：轻量异步 GPU-centric I/O 库精读",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/01-agile-async-gpu-io.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "CAM：GPU 发起、CPU 托管的存储访问精读",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/02-cam-gpu-initiated-cpu-managed.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "GORIO：远端 GPU-centric 存储访问精读",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/03-gorio-remote-gpu-io.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "uGDS：第三方 GDS 替代实现精读",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/04-ugds-gds-alternative.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "eLLM（DAC 2026）精读报告",
+      "url": "/09_inference_system/kv_cache/04_memory_tiering/references/ellm-report.html",
+      "date": "2026-12-25",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
+      "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "12 · FlowANN：解开图依赖的 GPU 十亿级向量检索",
+      "url": "/09_inference_system/osdi2026/references/12-flowann-gpu-billion-scale-anns.html",
+      "date": "2026-12-25",
+      "status": "new",
+      "module": "推理系统"
+    },
     {
       "title": "SQLBot 源码深拆：一次问数的五次调用与四道安全闸",
       "url": "/08_agentic_system/data_agent/sqlbot-deep-dive.html",
@@ -39,13 +116,6 @@
       "module": "智能体"
     },
     {
-      "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
-      "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
-      "date": "2026-12-24",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "大模型生成 GPU kernel 现状：常规算子能上线，极致性能仍靠人",
       "url": "/02_gpu_programming/05_compiler/03_ai-kernel-generation.html",
       "date": "2026-12-24",
@@ -64,13 +134,6 @@
       "url": "/09_inference_system/kv_cache/03_fast26/01_fast26-kv-storage-five-scenarios.html",
       "date": "2026-12-23",
       "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
-      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
-      "date": "2026-12-23",
-      "status": "new",
       "module": "推理系统"
     },
     {
@@ -123,32 +186,11 @@
       "module": "推理系统"
     },
     {
-      "title": "12 · FlowANN：解开图依赖的 GPU 十亿级向量检索",
-      "url": "/09_inference_system/osdi2026/references/12-flowann-gpu-billion-scale-anns.html",
-      "date": "2026-12-23",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "footprint 2026",
       "url": "/99_misc/2026-footprint/footprint-2026.html",
       "date": "2026-12-23",
       "status": "new",
       "module": "杂项"
-    },
-    {
-      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
-      "date": "2026-12-22",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html",
-      "date": "2026-12-22",
-      "status": "new",
-      "module": "集群运维"
     },
     {
       "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
@@ -1166,13 +1208,6 @@
       "module": "推理系统"
     },
     {
-      "title": "eLLM（DAC 2026）精读报告",
-      "url": "/09_inference_system/kv_cache/04_memory_tiering/references/ellm-report.html",
-      "date": "2026-12-10",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
       "title": "NEO（MLSys 2025）精读报告",
       "url": "/09_inference_system/kv_cache/04_memory_tiering/references/neo-report.html",
       "date": "2026-12-10",
@@ -2065,41 +2100,6 @@
       "title": "第 1 讲：引擎总架构 — PPT 大纲",
       "url": "/10_ai_related_course/vllm_course/01-engine-architecture/ppt-outline.html",
       "date": "2026-11-26",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：对照 vLLM 的 KV 生命周期",
-      "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/hands-on-exercise.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：课后作业",
-      "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/homework.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：实验环境",
-      "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/lab-environment.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：KV Cache 在 vLLM 里怎么调度与回收 — PPT 大纲",
-      "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/ppt-outline.html",
-      "date": "2026-11-25",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第 4 讲：KV Cache 在 vLLM 里怎么调度与回收 — 教学大纲",
-      "url": "/10_ai_related_course/kv_cache_course/04-vllm-kv-cache/syllabus.html",
-      "date": "2026-11-25",
       "status": "updated",
       "module": "课程"
     }
