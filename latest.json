@@ -1,56 +1,105 @@
 {
-  "generated_at": "2026-12-25T22:00:07Z",
+  "generated_at": "2026-12-26T22:00:14Z",
   "window_days": 30,
-  "count": 300,
+  "count": 272,
   "items": [
     {
-      "title": "GPU-SSD 研究地图：BaM 之后的机制线与应用线",
+      "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
+      "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "BaM 深拆：GPU 主动发起 NVMe 访问的完整链路",
+      "url": "/03_ai_cluster_ops/06_gpudirect_async/03_bam-deep-dive.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "集群运维"
+    },
+    {
+      "title": "GPU 访问 SSD 研究地图：BaM 之后的机制线与应用线",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "别让 GPU 的线程等磁盘：GPU 发起存储 I/O 六系统精读",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/06-mechanism-line-synthesis.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "AGILE：轻量异步 GPU-centric I/O 库精读",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/references/01-agile-async-gpu-io.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "CAM：GPU 发起、CPU 托管的存储访问精读",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/references/02-cam-gpu-initiated-cpu-managed.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "GORIO：远端 GPU-centric 存储访问精读",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/references/03-gorio-remote-gpu-io.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
     },
     {
       "title": "uGDS：第三方 GDS 替代实现精读",
       "url": "/03_ai_cluster_ops/06_gpudirect_async/references/04-ugds-gds-alternative.html",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "new",
       "module": "集群运维"
+    },
+    {
+      "title": "MFlashKV 论文解读",
+      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
+      "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
+      "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html",
+      "date": "2026-12-26",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
+      "url": "/09_inference_system/vllm/module_analysis/05_weight_loading_deep_dive.html",
+      "date": "2026-12-26",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "eLLM（DAC 2026）精读报告",
@@ -62,13 +111,6 @@
     {
       "title": "HBM 装不下 KV Cache：OSDI 2026 五篇论文回答了 KV Cache 管理的「放哪、怎么搬、怎么分、谁先跑」挑战",
       "url": "/09_inference_system/osdi2026/kv-capacity-problem-space.html",
-      "date": "2026-12-25",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
-      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
       "date": "2026-12-25",
       "status": "new",
       "module": "推理系统"
@@ -193,22 +235,8 @@
       "module": "杂项"
     },
     {
-      "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
-      "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html",
-      "date": "2026-12-22",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
       "title": "01 · Strata：GPU 当 I/O 引擎的分层上下文缓存",
       "url": "/09_inference_system/osdi2026/references/01-strata-hierarchical-context-caching.html",
-      "date": "2026-12-22",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
-      "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html",
       "date": "2026-12-22",
       "status": "new",
       "module": "推理系统"
@@ -501,13 +529,6 @@
       "module": "推理系统"
     },
     {
-      "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
-      "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
-      "date": "2026-12-20",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
       "title": "手搓 FlashAttention Forward：从 numpy 到 CUDA 的实测差距",
       "url": "/02_gpu_programming/02_cuda/23_flash_attention_forward_cuda.html",
       "date": "2026-12-20",
@@ -657,13 +678,6 @@
     {
       "title": "CUDA Graphs 深度解析",
       "url": "/09_inference_system/vllm/module_analysis/04_cuda_graph_deep_dive.html",
-      "date": "2026-12-20",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
-      "url": "/09_inference_system/vllm/module_analysis/05_weight_loading_deep_dive.html",
       "date": "2026-12-20",
       "status": "updated",
       "module": "推理系统"
@@ -1012,13 +1026,6 @@
       "module": "集群运维"
     },
     {
-      "title": "BaM 深拆：GPU 主动发起 NVMe 访问的完整链路",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/03_bam-deep-dive.html",
-      "date": "2026-12-11",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
       "title": "流匹配与整流：视频生成模型的训练目标",
       "url": "/12_video_generation/02-flow-matching.html",
       "date": "2026-12-10",
@@ -1120,7 +1127,7 @@
       "title": "LMCache v0.5.8 · MPCacheServer 内部深读",
       "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/10_mp_server_internals.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -1343,13 +1350,6 @@
     {
       "title": "MFlashKV 开源解析：把 GPU 驱动的 SSD I/O 引擎拆开看",
       "url": "/09_inference_system/minimax_m4/mflashkv-open-source.html",
-      "date": "2026-12-10",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "MFlashKV 论文解读",
-      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
       "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
@@ -1906,202 +1906,6 @@
       "date": "2026-11-28",
       "status": "updated",
       "module": "推理系统"
-    },
-    {
-      "title": "AI 工厂的物理极限：CPO 光互连、CXL 解耦内存与冷存储",
-      "url": "/01_hardware_architecture/ai_factory_limits/01_cpo_cxl_cold_storage.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "硬件架构"
-    },
-    {
-      "title": "AI 基础设施延迟金字塔",
-      "url": "/01_hardware_architecture/performance/ai_latency_pyramid.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "硬件架构"
-    },
-    {
-      "title": "LMCache v0.5.8 · MP 总架构",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/01_mp_architecture.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · vLLM 集成（MP Connector）",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/02_lmcache_mp_connector.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · MPCacheServer 与控制平面",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/03_mp_server.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · 两级存储(L1/L2)",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/04_storage_l1_l2.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · P2P 重设计：gRPC 控制面",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/05_p2p_grpc.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · CacheBlend 的 MP 模块组实现",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/06_blend_mp.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · 可观测体系",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/07_observability.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · 序列化选项与 CacheGen 外移",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/08_serde_and_cachegen.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · `lmcache` CLI",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/09_cli.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache v0.5.8 · Client 传输机制深读(SHM / ZMQ / gRPC)",
-      "url": "/09_inference_system/kv_cache/02_systems/02_lmcache_v058/11_client_transfer.html",
-      "date": "2026-11-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache 架构概览",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/01_lmcache_overview.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCacheConnector (vLLM 集成) 代码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/02_lmcache_connector.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCacheEngine 核心引擎代码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/03_lmcache_engine.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache Controller (控制平面) 架构剖析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/04_lmcache_controller.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache 分层存储架构与调度机制详解",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/05_lmcache_storage_overview.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LocalCPUBackend 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/06_local_cpu_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "P2PBackend 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/07_p2p_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "PDBackend (预填充-解码分离后端) 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/08_pd_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LocalDiskBackend 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/09_local_disk_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "GdsBackend 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/10_gds_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "NixlStorageBackend 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/11_nixl_backend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "Remote Connector (远程连接器) 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/12_remote_connector.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "LMCache Server 源码分析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/13_lmcache_server.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "CacheBlend 技术详解：RAG 场景下的 KV Cache 动态融合机制与源码剖析",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/14_cache_blend.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "CacheGen 技术详解：KV Cache 的高效压缩与流式传输",
-      "url": "/09_inference_system/kv_cache/02_systems/01_lmcache/15_cachegen.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "推理系统"
-    },
-    {
-      "title": "第 1 讲：引擎总架构 — PPT 大纲",
-      "url": "/10_ai_related_course/vllm_course/01-engine-architecture/ppt-outline.html",
-      "date": "2026-11-26",
-      "status": "updated",
-      "module": "课程"
     }
   ]
 }
