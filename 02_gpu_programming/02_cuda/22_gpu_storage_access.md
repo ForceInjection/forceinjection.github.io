@@ -121,7 +121,7 @@ __global__ void scan(bafs_ptr<uint64_t> adj, int n) {
 
 `bafs_ptr` 的解引用先经过一层 GPU 软件缓存（仓库里的 `page_cache`）：miss 时由 GPU 线程把细粒度请求合并成 NVMe 命令提交，数据从 SSD 直达显存再填进缓存。数千个线程各自解引用各自的偏移，天然形成线程级的随机访问模式。这与 GDS 的分工由此清晰：GDS 是 CPU 提交的块级顺序传输，BaM 是 GPU 提交的细粒度数据依赖访问。
 
-代价分两层。环境上，BaM 依赖 P2P 物理地址直通，开源仓库的运行前提是 Tesla/Datacenter 级 GPU（Volta+ 代际，依赖 Volta 起的内存同步原语；T4 因 BAR 空间仅 256M 不可用）、BIOS 开 Above 4G Decoding，CUDA P2P 路径下 IOMMU 需关闭（Linux 对 P2P 的 IOMMU 支持尚不稳定），这排除了相当一部分生产环境。算法上，BaM 的同步接口让发起读的线程在整次读期间自旋等待，SM 在等待期间不干活。MFlashKV 论文测过这条路线的上限（论文口径）：GPU 发起可达 28.2 MIOPS，但同步自旋让线程占住算力。后续工作（AGILE、CAM 等）围绕异步化与算力释放继续改进（谱系见[GPU 访问 SSD 研究地图](../../03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.md)），BaM 本体仍是研究原型。
+代价分两层。环境上，BaM 依赖 P2P 物理地址直通，开源仓库的运行前提是 Tesla/Datacenter 级 GPU（Volta+ 代际，依赖 Volta 起的内存同步原语；T4 因 BAR 空间仅 256M 不可用）、BIOS 开 Above 4G Decoding，CUDA P2P 路径下 IOMMU 需关闭（Linux 对 P2P 的 IOMMU 支持尚不稳定），这排除了相当一部分生产环境。算法上，BaM 的同步接口让发起读的线程在整次读期间自旋等待，SM 在等待期间不干活。MFlashKV 论文测过这条路线的上限（论文口径）：GPU 发起可达 28.2 MIOPS，但同步自旋让线程占住算力。后续工作（AGILE、CAM 等）围绕异步化与算力释放继续改进（谱系见[GPU 访问 SSD 研究地图](../../09_inference_system/gpu_ssd_io/02_gpu-ssd-research-map.md)），BaM 本体仍是研究原型。
 
 ## 五、MFlashKV：模型提前两层预告读什么
 
@@ -177,7 +177,7 @@ I/O 引擎与 BaM 的关键差异在读的等待方式上：BaM 的线程原地�
 
 - [GPU 访问系统内存：MMU、IOMMU、MMIO、mmap、ioremap 五种机制对照](19_gpu_system_memory_access.md)：本文的地址机制前置篇。
 - [GPUDirect RDMA 与 Storage 技术详解](../../01_hardware_architecture/gpudirect/01_gpudirect_technology.md)、[GPUDirect P2P 技术详解](../../01_hardware_architecture/gpudirect/02_gpudirect_p2p.md)、[GDS 基础](../../01_hardware_architecture/gpudirect/03_gds_basics.md)：GDS 在 GPUDirect 家族中的位置。
-- [GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面](../../03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.md)：本文第三节 cuFile 部分的展开篇（生命周期、运维清单、cuFile 开源生态）；同目录的 [GPUDirect Async 深拆](../../03_ai_cluster_ops/06_gpudirect_async/01_gpudirect-async-deep-dive.md)是同一家族网络侧控制面的对称拆解。
+- [GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面](../../03_ai_cluster_infra/06_gpudirect_async/02_gpudirect-storage-cufile.md)：本文第三节 cuFile 部分的展开篇（生命周期、运维清单、cuFile 开源生态）；同目录的 [GPUDirect Async 深拆](../../03_ai_cluster_infra/06_gpudirect_async/01_gpudirect-async-deep-dive.md)是同一家族网络侧控制面的对称拆解。
 - [MFlashKV 论文解读](../../09_inference_system/minimax_m4/mflashkv-paper.md)、[MFlashKV 开源解析](../../09_inference_system/minimax_m4/mflashkv-open-source.md)：第五节的事实来源，含代码走读与数字复核。
 - [MSA2 + MFlashKV 与 memory tiering 的路线对照](../../09_inference_system/minimax_m4/mflashkv-vs-tiering.md)、[KV 分层缓存学术系列](../../09_inference_system/kv_cache/04_memory_tiering/01_memory-tiering-overview.md)：系统侧对照面。
 

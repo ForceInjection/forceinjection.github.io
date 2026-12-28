@@ -1,104 +1,377 @@
 {
-  "generated_at": "2026-12-27T22:00:07Z",
+  "generated_at": "2026-12-28T22:01:52Z",
   "window_days": 30,
-  "count": 272,
+  "count": 281,
   "items": [
+    {
+      "title": "单卡 GPU 拓扑与 NUMA 分析",
+      "url": "/01_hardware_architecture/performance/02_single_gpu_topology_analysis.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "硬件架构"
+    },
     {
       "title": "GPU 访问 SSD 的四种方式：CPU staging、GPUDirect Storage、BaM 与 MFlashKV",
       "url": "/02_gpu_programming/02_cuda/22_gpu_storage_access.html",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "status": "new",
       "module": "GPU 编程"
     },
     {
-      "title": "BaM 深拆：GPU 主动发起 NVMe 访问的完整链路",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/03_bam-deep-dive.html",
-      "date": "2026-12-26",
+      "title": "GPU 访问网卡——GPUDirect RDMA、nvidia-peermem 与 ibverbs 注册链路",
+      "url": "/02_gpu_programming/02_cuda/29_gpu_nic_access.html",
+      "date": "2026-12-28",
       "status": "new",
-      "module": "集群运维"
+      "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 功耗管理实战",
+      "url": "/02_gpu_programming/04_profiling/04_power_management.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "GPU 编程"
+    },
+    {
+      "title": "GPU 设备属性查询：写 Kernel 前先查这张卡的并行上限",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/01_device_query.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 利用率是一个误导性指标",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/02_gpu_utilization_myth.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "nvidia-smi 场景速查",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/03_nvidia_smi_guide.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "nvtop 快速入门",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/04_nvtop_guide.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "DCGM 监控实操",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/05_dcgm_monitoring.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 集群健康检查",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/06_gpu_health_check.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 进程与资源管理",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/07_gpu_process_management.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 驱动故障速查——nvidia-smi 不可用时的排查路径",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/08_gpu_driver_troubleshooting.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 忙不忙怎么判断",
+      "url": "/03_ai_cluster_infra/01_gpu_ops/09_gpu_busy_check.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "InfiniBand 网络理论与实践",
+      "url": "/03_ai_cluster_infra/02_infiniband/01_ib_network_theory.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "以太网 AI 网络：UEC 1.1、Spectrum-X 与 Scale-up 的三条路线",
+      "url": "/03_ai_cluster_infra/02_infiniband/02_ethernet_ai_networks.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL 技术理论深度解析",
+      "url": "/03_ai_cluster_infra/03_nccl/01_nccl_theory.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL 单卡验证指南",
+      "url": "/03_ai_cluster_infra/03_nccl/02_nccl_helloworld.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL 测试验证工具说明文档",
+      "url": "/03_ai_cluster_infra/03_nccl/03_nccl_tutorial.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL 基准测试方法论",
+      "url": "/03_ai_cluster_infra/03_nccl/04_nccl_benchmark.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL Debug 输出实战解读",
+      "url": "/03_ai_cluster_infra/03_nccl/05_nccl_debug_output.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NCCL 通信路径逐层压测——从 NVLink 到 PCIe Fallback",
+      "url": "/03_ai_cluster_infra/03_nccl/06_nccl_path_benchmark.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 调度为什么比 CPU 调度难——碎片化、拓扑、Gang Scheduling",
+      "url": "/03_ai_cluster_infra/04_gpu_scheduling/01_gpu_scheduling_problem.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "Gang Scheduling——分布式训练的 All-or-Nothing 调度",
+      "url": "/03_ai_cluster_infra/04_gpu_scheduling/02_gang_scheduling_for_training.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "拓扑感知调度——让调度器知道 NVLink 和 NUMA",
+      "url": "/03_ai_cluster_infra/04_gpu_scheduling/03_topology_aware_scheduling.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPU 共享调度——MIG、MPS、Time-slicing 在 K8s 中的表达",
+      "url": "/03_ai_cluster_infra/04_gpu_scheduling/04_gpu_sharing_scheduling.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "NVL72 时代：NVLink 域从 8 卡到 72 卡，调度假设要重写",
+      "url": "/03_ai_cluster_infra/04_gpu_scheduling/05_nvl72_rack_scale.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "中国数据中心有多大、建在哪、谁在租：SemiAnalysis 中国数据中心模型精读",
+      "url": "/03_ai_cluster_infra/05_datacenter/china-dc-boom-semianalysis.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPUDirect Async 深拆：把通信的控制权从 CPU 手里拿回来",
+      "url": "/03_ai_cluster_infra/06_gpudirect_async/01_gpudirect-async-deep-dive.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
+      "url": "/03_ai_cluster_infra/06_gpudirect_async/02_gpudirect-storage-cufile.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
+      "url": "/03_ai_cluster_infra/07_storage_3fs/01_deepseek_3fs_paper.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
+      "url": "/03_ai_cluster_infra/07_storage_3fs/02_usrbio_io_ring.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
+      "url": "/03_ai_cluster_infra/07_storage_3fs/03_chain_replication.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "03_ai_cluster_infra"
+    },
+    {
+      "title": "BaM 深拆：GPU 主动发起 NVMe 访问的完整链路",
+      "url": "/09_inference_system/gpu_ssd_io/01_bam-deep-dive.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "GPU 访问 SSD 研究地图：BaM 之后的机制线与应用线",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/04_gpu-ssd-research-map.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
+      "url": "/09_inference_system/gpu_ssd_io/02_gpu-ssd-research-map.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/05_copilotio-deep-dive.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
+      "url": "/09_inference_system/gpu_ssd_io/03_copilotio-deep-dive.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "别让 GPU 的线程等磁盘：GPU 发起存储 I/O 六系统精读",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/06-mechanism-line-synthesis.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "AGILE：轻量异步 GPU-centric I/O 库精读",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/01-agile-async-gpu-io.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "CAM：GPU 发起、CPU 托管的存储访问精读",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/02-cam-gpu-initiated-cpu-managed.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "GORIO：远端 GPU-centric 存储访问精读",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/03-gorio-remote-gpu-io.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
+      "url": "/09_inference_system/gpu_ssd_io/04-mechanism-line-synthesis.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
       "title": "uGDS：第三方 GDS 替代实现精读",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/references/04-ugds-gds-alternative.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "集群运维"
+      "url": "/09_inference_system/gpu_ssd_io/references/04-ugds-gds-alternative.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
     },
     {
-      "title": "MFlashKV 论文解读",
-      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
-      "date": "2026-12-26",
+      "title": "MiniMax M4 技术报告精读报告",
+      "url": "/09_inference_system/minimax_m4/minimax-m4-report.html",
+      "date": "2026-12-28",
       "status": "new",
       "module": "推理系统"
     },
     {
-      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
-      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
-      "date": "2026-12-26",
-      "status": "new",
+      "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
+      "url": "/09_inference_system/parallelism/parallelism_strategies.html",
+      "date": "2026-12-28",
+      "status": "updated",
       "module": "推理系统"
     },
     {
-      "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
-      "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html",
-      "date": "2026-12-26",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
-      "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html",
-      "date": "2026-12-26",
+      "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
+      "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html",
+      "date": "2026-12-28",
       "status": "new",
       "module": "推理系统"
     },
     {
       "title": "权重加载慢在哪：vLLM 加载路径全链拆解",
       "url": "/09_inference_system/vllm/module_analysis/05_weight_loading_deep_dive.html",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "CLAUDE.md",
+      "url": "/CLAUDE.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": ""
+    },
+    {
+      "title": "Demos：仓库内可运行的代码与 Notebook",
+      "url": "/demos.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": ""
+    },
+    {
+      "title": "没有进程、没有文件系统：把推理系统写成一个操作系统（ModelOS 调研）",
+      "url": "/09_inference_system/modelos-bare-metal-os.html",
+      "date": "2026-12-28",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
+      "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
+      "date": "2026-12-28",
+      "status": "new",
+      "module": "智能体"
+    },
+    {
+      "title": "AGILE：轻量异步 GPU-centric I/O 库精读",
+      "url": "/09_inference_system/gpu_ssd_io/references/01-agile-async-gpu-io.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "CAM：GPU 发起、CPU 托管的存储访问精读",
+      "url": "/09_inference_system/gpu_ssd_io/references/02-cam-gpu-initiated-cpu-managed.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "GORIO：远端 GPU-centric 存储访问精读",
+      "url": "/09_inference_system/gpu_ssd_io/references/03-gorio-remote-gpu-io.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "HBF 是 HBM 的替代吗？单位存储便宜了，Token 成本却可能更高",
+      "url": "/09_inference_system/kv_cache/04_memory_tiering/hbf-vs-hbm.html",
+      "date": "2026-12-28",
+      "status": "updated",
+      "module": "推理系统"
+    },
+    {
+      "title": "从 KV 分层到 GPU 副驾驶：OSDI 2026 推理侧 AI Infra 论文精读",
+      "url": "/09_inference_system/osdi2026/osdi2026-systems-review.html",
+      "date": "2026-12-28",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "02 · ECHO：原生稀疏注意力的无损 KV 预取卸载",
+      "url": "/09_inference_system/osdi2026/references/02-echo-kv-offloading-lossless-prefetching.html",
+      "date": "2026-12-28",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "06 · CoPilotIO：GPU 发起 I/O，CPU 当副驾驶轮询",
+      "url": "/09_inference_system/osdi2026/references/06-copilotio-cpu-copilot-gpu-io.html",
+      "date": "2026-12-28",
+      "status": "new",
+      "module": "推理系统"
+    },
+    {
+      "title": "MFlashKV 论文解读",
+      "url": "/09_inference_system/minimax_m4/mflashkv-paper.html",
+      "date": "2026-12-26",
+      "status": "new",
       "module": "推理系统"
     },
     {
@@ -361,27 +634,6 @@
       "module": "杂项"
     },
     {
-      "title": "GPU 调度为什么比 CPU 调度难——碎片化、拓扑、Gang Scheduling",
-      "url": "/03_ai_cluster_ops/04_gpu_scheduling/01_gpu_scheduling_problem.html",
-      "date": "2026-12-22",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "Gang Scheduling——分布式训练的 All-or-Nothing 调度",
-      "url": "/03_ai_cluster_ops/04_gpu_scheduling/02_gang_scheduling_for_training.html",
-      "date": "2026-12-22",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "JEPA 深度解析：路线之争、动作世界模型与「我解决了 JEPA」复现实测",
-      "url": "/08_agentic_system/concepts/jepa-deep-dive.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "智能体"
-    },
-    {
       "title": "CUDA 调试实战——从 cuda-gdb 到 compute-sanitizer",
       "url": "/02_gpu_programming/02_cuda/18_cuda_debugging.html",
       "date": "2026-12-21",
@@ -431,13 +683,6 @@
       "module": "GPU 编程"
     },
     {
-      "title": "GPU 访问网卡——GPUDirect RDMA、nvidia-peermem 与 ibverbs 注册链路",
-      "url": "/02_gpu_programming/02_cuda/29_gpu_nic_access.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "GPU 编程"
-    },
-    {
       "title": "PipeLink 调研：把 megakernel 拆成包，再用链接器合回来",
       "url": "/02_gpu_programming/05_compiler/02_pipelink.html",
       "date": "2026-12-21",
@@ -462,29 +707,8 @@
       "title": "CUDA 学习路径完整版：从第一行代码到手写 FlashAttention",
       "url": "/02_gpu_programming/99_courses/cuda-learning-path.html",
       "date": "2026-12-21",
-      "status": "new",
+      "status": "updated",
       "module": "GPU 编程"
-    },
-    {
-      "title": "DeepSeek 3FS 论文拆解：1 EiB 生产存储的带宽、一致性与兼容性",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/01_deepseek_3fs_paper.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "USRBIO 源码深拆：3FS 怎么把 FUSE 的数据路径搬进共享内存",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/02_usrbio_io_ring.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "chain 复制与故障恢复源码深拆：3FS 的读写提交语义",
-      "url": "/03_ai_cluster_ops/07_storage_3fs/03_chain_replication.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "集群运维"
     },
     {
       "title": "条件记忆：DeepSeek V4.1 Engram 如何用 O(1) 查表换掉一层计算",
@@ -517,13 +741,6 @@
     {
       "title": "MiniMax Sparse Attention 2（MSA2）全解：架构、训练与推理系统",
       "url": "/09_inference_system/minimax_m4/msa2-overview.html",
-      "date": "2026-12-21",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "vLLM KVConnector 生态源码深拆：PD 传输、存储池与分层卸载",
-      "url": "/09_inference_system/vllm/module_analysis/02_kv_connector_ecosystem.html",
       "date": "2026-12-21",
       "status": "new",
       "module": "推理系统"
@@ -1019,13 +1236,6 @@
       "module": "硬件架构"
     },
     {
-      "title": "GPUDirect Storage 与 cuFile：NVMe 直达显存的数据面",
-      "url": "/03_ai_cluster_ops/06_gpudirect_async/02_gpudirect-storage-cufile.html",
-      "date": "2026-12-11",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
       "title": "流匹配与整流：视频生成模型的训练目标",
       "url": "/12_video_generation/02-flow-matching.html",
       "date": "2026-12-10",
@@ -1114,13 +1324,6 @@
       "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive-v2.html",
       "date": "2026-12-10",
       "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "HBF 是 HBM 的替代吗？单位存储便宜了，Token 成本却可能更高",
-      "url": "/09_inference_system/hbf-vs-hbm.html",
-      "date": "2026-12-10",
-      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -1357,13 +1560,6 @@
     {
       "title": "MiniMax M4 的 KV Cache 搬进 SSD：MSA2 + MFlashKV 与五篇系统侧论文的路线对照",
       "url": "/09_inference_system/minimax_m4/mflashkv-vs-tiering.html",
-      "date": "2026-12-10",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "MiniMax M4 技术报告精读报告",
-      "url": "/09_inference_system/minimax_m4/minimax-m4-report.html",
       "date": "2026-12-10",
       "status": "new",
       "module": "推理系统"
@@ -1607,123 +1803,11 @@
       "module": "课程"
     },
     {
-      "title": "GPU 进程与资源管理",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/07_gpu_process_management.html",
-      "date": "2026-12-03",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
       "title": "第 6 讲图文教材：并行——从 TP 到 EP",
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/lecture-6-walkthrough.html",
       "date": "2026-12-03",
       "status": "new",
       "module": "课程"
-    },
-    {
-      "title": "GPU 设备属性查询：写 Kernel 前先查这张卡的并行上限",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/01_device_query.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "nvidia-smi 场景速查",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/03_nvidia_smi_guide.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "nvtop 快速入门",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/04_nvtop_guide.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "DCGM 监控实操",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/05_dcgm_monitoring.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "GPU 集群健康检查",
-      "url": "/03_ai_cluster_ops/01_gpu_ops/06_gpu_health_check.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "以太网 AI 网络：UEC 1.1、Spectrum-X 与 Scale-up 的三条路线",
-      "url": "/03_ai_cluster_ops/02_infiniband/02_ethernet_ai_networks.html",
-      "date": "2026-12-02",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL 技术理论深度解析",
-      "url": "/03_ai_cluster_ops/03_nccl/01_nccl_theory.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL 单卡验证指南",
-      "url": "/03_ai_cluster_ops/03_nccl/02_nccl_helloworld.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL 测试验证工具说明文档",
-      "url": "/03_ai_cluster_ops/03_nccl/03_nccl_tutorial.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL 基准测试方法论",
-      "url": "/03_ai_cluster_ops/03_nccl/04_nccl_benchmark.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL Debug 输出实战解读",
-      "url": "/03_ai_cluster_ops/03_nccl/05_nccl_debug_output.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NCCL 通信路径逐层压测——从 NVLink 到 PCIe Fallback",
-      "url": "/03_ai_cluster_ops/03_nccl/06_nccl_path_benchmark.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "拓扑感知调度——让调度器知道 NVLink 和 NUMA",
-      "url": "/03_ai_cluster_ops/04_gpu_scheduling/03_topology_aware_scheduling.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "集群运维"
-    },
-    {
-      "title": "NVL72 时代：NVLink 域从 8 卡到 72 卡，调度假设要重写",
-      "url": "/03_ai_cluster_ops/04_gpu_scheduling/05_nvl72_rack_scale.html",
-      "date": "2026-12-02",
-      "status": "new",
-      "module": "集群运维"
-    },
-    {
-      "title": "大模型推理并行策略——DP、TP、PP、EP 到底在切什么",
-      "url": "/09_inference_system/parallelism/parallelism_strategies.html",
-      "date": "2026-12-02",
-      "status": "updated",
-      "module": "推理系统"
     },
     {
       "title": "《Vibe Coding 编程实战》课程提纲",
@@ -1885,27 +1969,6 @@
       "date": "2026-11-29",
       "status": "updated",
       "module": "杂项"
-    },
-    {
-      "title": "FreeCodeCamp CUDA 课 · 从 C/C++ 基础到亲手写神经网络",
-      "url": "/02_gpu_programming/99_courses/freecodecamp-cuda-course.html",
-      "date": "2026-11-28",
-      "status": "updated",
-      "module": "GPU 编程"
-    },
-    {
-      "title": "模型升级了，KV Cache 还能接着用吗：DeepSeek-V4-Flash 跨版本复用实测",
-      "url": "/09_inference_system/kv_cache/01_concepts/09_cross_model/02_cross_version_kv_reuse.html",
-      "date": "2026-11-28",
-      "status": "new",
-      "module": "推理系统"
-    },
-    {
-      "title": "当复用跨出同前缀与同模型：四条路线与四种对齐开销",
-      "url": "/09_inference_system/kv_cache/06_kv_reuse/01_kv-reuse-overview.html",
-      "date": "2026-11-28",
-      "status": "updated",
-      "module": "推理系统"
     }
   ]
 }

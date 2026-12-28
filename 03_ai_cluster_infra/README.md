@@ -1,17 +1,18 @@
-# AI 集群运维与通信 (AI Cluster Operations & Communication)
+# AI 集群基础设施 (AI Cluster Infrastructure)
 
 ## 1. 概述
 
 单卡能跑起来的模型和一个几百卡的集群能稳定跑起来的模型，完全是两件事。这一章的目标就是回答一个很实际的问题：**当 GPU 数量从 1 张变成几十上百张之后，我们要看什么、要调什么、要防什么？**
 
-大致分成四条主线：
+大致分成五条主线：
 
 - **看得见**：GPU 本身的状态、温度、利用率得有工具能实时观察，出问题才不会两眼一抹黑。
 - **连得通**：多机之间要靠 InfiniBand / RoCE 这种高性能网络撑起集合通信的带宽与延迟，否则再强的算力也会被网络吃掉。
 - **通得快**：NCCL 把 AllReduce、AllGather 这些集合操作做成标准抽象，真正决定分布式训练扩展效率的往往是它的调优。
 - **调得开**：当 GPU 数量从几十张扩展到几百张，调度器需要理解拓扑、Gang Scheduling 和 GPU 共享策略，才能让训练作业跑对地方。
+- **搬得动**：训练与推理的数据要在 NVMe、显存、网络之间高效流动，GPUDirect Async/Storage 与 DeepSeek 3FS 这类存储管道决定了数据面的效率。
 
-把这四条线串起来，基本就是 AI 集群日常运维的主干。
+把这五条线串起来，基本就是 AI 集群基础设施的主干。
 
 ---
 
@@ -88,10 +89,7 @@ GPU 调度之上还有一层更物理的问题：**这些集群所在的数据�
 GPUDirect RDMA 修通了数据面之后，瓶颈挪到了控制面：每发一次 RDMA，都要 CPU 代理线程填描述符、踢门铃、盯完成。这一节拆这条十年的演进线，以及它在 MoE 融合 kernel 里的落点。
 
 - **深拆正文**：[GPUDirect Async 深拆](06_gpudirect_async/01_gpudirect-async-deep-dive.md)：窄义（2016 门铃半卸载）与广义（GPU 发起通信家族）的正名、GDA → IBGDA → GDAKI 三代演进、NCCL 2.28 GIN 的双后端设计与论文数字（arXiv 2511.15076 口径），以及 mKernel 的持久内核三路重叠与「GPU 决策、CPU 代理执行」控制路径（`db74982` 源码逐行核对）；控制路径三条路线对比收束全文。
-- **存储数据面**：[GPUDirect Storage 与 cuFile](06_gpudirect_async/02_gpudirect-storage-cufile.md)：NVMe 直达显存的三条路径与兼容模式陷阱，`gdscheck` 实测案例（装了 GDS 但跑在兼容模式），2026 年 cuFile 开源后的生态变化。
-- **BaM 深拆**：[BaM 深拆：GPU 主动发起 NVMe 访问的完整链路](06_gpudirect_async/03_bam-deep-dive.md)：GPUDirect Async KI Storage 的源码级展开：队列对驻留显存、`st.mmio` 门铃、ticket 轮换缓存、二次读一致性屏障（HEAD `315fadf` + ASPLOS'23 论文逐行核对），与 MFlashKV I/O 引擎的同族对照。
-- **CoPilotIO 深拆**：[BaM 的算力账，CoPilotIO 来还：GPU 主动 I/O 的下一步](06_gpudirect_async/05_copilotio-deep-dive.md)：机制线终点站——三类轮询停顿的量化拆解、SQ/CQ 分离与 barrier 挂起、自适应「切绑不迁移」，以及本仓对公开仓库 5ac629b 的五点一手复验：论文核心机制在公开基准中缺席（OSDI '26 论文口径，2026-12-22）。
-- **研究地图**：[GPU 访问 SSD 研究地图：BaM 之后的机制线与应用线](06_gpudirect_async/04_gpu-ssd-research-map.md)：机制线（AGILE/CAM/CoPilotIO/GORIO/uGDS）与应用线（Janus/Tutti/检索加速一代）两条谱系、对照总表、三条演进趋势与三个研究空白，口径分级标注。
+- **存储数据面**：[GPUDirect Storage 与 cuFile](06_gpudirect_async/02_gpudirect-storage-cufile.md)：NVMe 直达显存的三条路径与兼容模式陷阱，`gdscheck` 实测案例（装了 GDS 但跑在兼容模式），2026 年 cuFile 开源宣告与生态核查。BaM 之后的 GPU-SSD 研究谱系（深拆/研究地图/六系统精读）已迁至 [09_inference_system/gpu_ssd_io/](../09_inference_system/gpu_ssd_io/02_gpu-ssd-research-map.md)。
 
 ## 8. [存储专题：DeepSeek 3FS](07_storage_3fs/README.md)
 
