@@ -2320,6 +2320,10 @@
     "url": "/09_inference_system/kv_cache/07_kv_compression/07-multilevel-cache.html"
   },
   {
+    "title": "只留最后一层的 KV Cache：LastKV 把长上下文缓存压向 1/L（ICLR 2027 深读）",
+    "url": "/09_inference_system/kv_cache/07_kv_compression/08-lastkv.html"
+  },
+  {
     "title": "C 线：KV Cache 压缩/驱逐论文调研报告（2025 末–2026）",
     "url": "/09_inference_system/kv_cache/07_kv_compression/references/compression-report.html"
   },
@@ -4118,6 +4122,26 @@
   {
     "title": "390 篇新增、517 篇总量：原力注入 AI Infra 知识库 4.0 版本发布了",
     "url": "/99_misc/v4-release/article.html"
+  },
+  {
+    "title": "从「帮你写」到「替你干」：普通人用 WorkBuddy 变现的第一本书",
+    "url": "/99_misc/workbuddy_book_promo/article.html"
+  },
+  {
+    "title": "《WorkBuddy从上手到变现》图书信息与完整目录",
+    "url": "/99_misc/workbuddy_book_promo/references/01-图书信息与完整目录.html"
+  },
+  {
+    "title": "WorkBuddy 官方文档摘录",
+    "url": "/99_misc/workbuddy_book_promo/references/02-WorkBuddy官方文档摘录.html"
+  },
+  {
+    "title": "当当「人工智能类·非虚构图书榜」快照（12月21日–27日周榜）",
+    "url": "/99_misc/workbuddy_book_promo/references/03-当当榜单快照.html"
+  },
+  {
+    "title": "事实核对清单",
+    "url": "/99_misc/workbuddy_book_promo/references/04-事实核对清单.html"
   },
   {
     "title": "CLAUDE.md",
