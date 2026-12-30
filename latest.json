@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-29T22:00:07Z",
+  "generated_at": "2026-12-30T22:00:07Z",
   "window_days": 30,
-  "count": 280,
+  "count": 281,
   "items": [
+    {
+      "title": "MPS 深拆：多进程共享 GPU 的官方答案——从时间片串行到并发共享",
+      "url": "/02_gpu_programming/02_cuda/30_mps_multi_process_sharing.html",
+      "date": "2026-12-30",
+      "status": "new",
+      "module": "GPU 编程"
+    },
     {
       "title": "只留最后一层的 KV Cache：LastKV 把长上下文缓存压向 1/L（ICLR 2027 深读）",
       "url": "/09_inference_system/kv_cache/07_kv_compression/08-lastkv.html",
@@ -1309,7 +1316,7 @@
       "title": "递归自我改进：从 60 年的思想实验到 Gemini 4 的研发战略",
       "url": "/08_agentic_system/concepts/recursive-self-improvement.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "智能体"
     },
     {
