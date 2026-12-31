@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-31T02:55:29Z",
+  "generated_at": "2026-12-31T22:00:07Z",
   "window_days": 30,
-  "count": 281,
+  "count": 261,
   "items": [
+    {
+      "title": "原力注入 AI Infra 知识库 5.0 发布：三个月新增 396 篇，全仓 897 篇",
+      "url": "/99_misc/v5-release/article.html",
+      "date": "2026-12-31",
+      "status": "new",
+      "module": "杂项"
+    },
+    {
+      "title": "footprint 2026",
+      "url": "/99_misc/2026-footprint/footprint-2026.html",
+      "date": "2026-12-31",
+      "status": "new",
+      "module": "杂项"
+    },
     {
       "title": "MPS 深拆：多进程共享 GPU 的官方答案——从时间片串行到并发共享",
       "url": "/02_gpu_programming/02_cuda/30_mps_multi_process_sharing.html",
@@ -513,13 +527,6 @@
       "date": "2026-12-23",
       "status": "new",
       "module": "推理系统"
-    },
-    {
-      "title": "footprint 2026",
-      "url": "/99_misc/2026-footprint/footprint-2026.html",
-      "date": "2026-12-23",
-      "status": "new",
-      "module": "杂项"
     },
     {
       "title": "01 · Strata：GPU 当 I/O 引擎的分层上下文缓存",
@@ -1337,7 +1344,7 @@
       "title": "118 元一卡一小时：DeepInfer 昇腾生产代码拆解（二）",
       "url": "/09_inference_system/deepinfer/deepinfer-source-deep-dive-v2.html",
       "date": "2026-12-10",
-      "status": "new",
+      "status": "updated",
       "module": "推理系统"
     },
     {
@@ -1821,153 +1828,6 @@
       "url": "/10_ai_related_course/vllm_course/06-parallelism-ep/lecture-6-walkthrough.html",
       "date": "2026-12-03",
       "status": "new",
-      "module": "课程"
-    },
-    {
-      "title": "《Vibe Coding 编程实战》课程提纲",
-      "url": "/10_ai_related_course/vibe-coding/《Vibe Coding 编程实战》课程提纲（对外）.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第一章 Vibe Coding 简介与环境配置",
-      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第一章-Vibe Coding 简介与环境配置.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第三章 实战练习：Hello World 项目",
-      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第三章-实战练习-HelloWorld项目.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第二章 基础交互模式",
-      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第二章-基础交互模式.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第四章 第一部分总结与进阶准备",
-      "url": "/10_ai_related_course/vibe-coding/第一部分-Vibe Coding 基础入门/第四章-第一部分总结与进阶准备.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第九章 AI 模型集成与智能应用开发",
-      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第九章-AI模型集成与智能应用开发.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十一章 数据分析与智能可视化",
-      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十一章-数据分析与智能可视化.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十二章 微服务架构与服务治理",
-      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十二章-微服务架构与服务治理.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十章 实时通信与消息系统",
-      "url": "/10_ai_related_course/vibe-coding/第三部分-高级应用场景/第十章-实时通信与消息系统.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第七章 数据库设计与优化",
-      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第七章-数据库设计与优化.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第五章 现代前端开发实战",
-      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第五章-现代前端开发实战.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第八章 安全认证与权限管理",
-      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第八章-安全认证与权限管理.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第六章 高性能后端 API 开发",
-      "url": "/10_ai_related_course/vibe-coding/第二部分-常见编程场景实战/第六章-高性能后端API开发.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第二十章 部署运维与生产优化",
-      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第二十章-部署运维.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十七章 项目规划与系统架构设计",
-      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十七章-项目规划与架构设计.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十九章 高级功能与AI增强",
-      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十九章-高级功能实现.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十八章 核心业务功能开发",
-      "url": "/10_ai_related_course/vibe-coding/第五部分-综合项目实战/第十八章-核心功能开发.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十三章 代码质量管理与自动化测试",
-      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十三章-代码质量管理与自动化测试.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十五章 云平台部署与 DevOps 实践",
-      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十五章-云平台部署与DevOps实践.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十六章 安全最佳实践与性能优化",
-      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十六章-安全最佳实践与性能优化.html",
-      "date": "2026-12-01",
-      "status": "updated",
-      "module": "课程"
-    },
-    {
-      "title": "第十四章 项目管理与团队协作",
-      "url": "/10_ai_related_course/vibe-coding/第四部分-团队协作与最佳实践/第十四章-项目管理与团队协作.html",
-      "date": "2026-12-01",
-      "status": "updated",
       "module": "课程"
     }
   ]
