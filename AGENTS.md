@@ -37,7 +37,7 @@ rbenv exec bundle exec jekyll serve --port 4000
 - **`01_hardware_architecture`（硬件架构）**：涵盖从单机计算芯片（GPU、TPU）到大规模集群互联的技术细节，包括 GPUDirect、PCIe 总线以及 NVLink 等互连技术。
 - **`02_dpu_programming`（DPU 编程）**：包含 DOCA 编程指南等 DPU 相关的基础开发与实践内容。
 - **`02_gpu_programming`（GPU 编程基础）**：提供完整的开发知识体系，包含环境构建、CUDA 核心编程范式以及性能分析与调优指南。
-- **`03_ai_cluster_ops`（AI 集群运维与通信）**：包含 GPU 基础监控运维、InfiniBand 高性能网络以及 NCCL 分布式通信实战。
+- **`03_ai_cluster_infra`（AI 集群基础设施）**：包含 GPU 运维与调度、InfiniBand 高速网络、NCCL 分布式通信、数据中心与存储管道实战。
 - **`04_cloud_native_ai_platform`（云原生 AI 基础设施）**：聚焦 Kubernetes 生态在 AI 场景下的应用，探讨 GPU 资源池化（如 HAMi）、弹性调度与分布式推理/存储系统设计。
 - **`05_model_training_and_fine_tuning`（模型训练与微调）**：提供 AI 运维设计思路及垂域大模型 SFT 微调实践案例。
 - **`06_llm_theory_and_fundamentals`（大语言模型理论与基础）**：深度剖析量化、混合专家模型（MoE）、Embedding 技术，以及深度研究（Deep Research）等前沿 Agent 框架设计。
