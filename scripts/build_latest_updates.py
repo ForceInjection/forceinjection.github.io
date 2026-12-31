@@ -39,7 +39,7 @@ MODULE_LABELS = {
     "02_dpu_programming": "DPU 编程",
     "02_gpu_programming": "GPU 编程",
     "02_npu_programming": "NPU 编程",
-    "03_ai_cluster_ops": "集群运维",
+    "03_ai_cluster_infra": "集群基础设施",
     "04_cloud_native_ai_platform": "云原生 AI",
     "05_model_training_and_fine_tuning": "训练与微调",
     "06_llm_theory_and_fundamentals": "LLM 理论",
@@ -48,6 +48,7 @@ MODULE_LABELS = {
     "09_inference_system": "推理系统",
     "10_ai_related_course": "课程",
     "11_ai_native_everything": "AI Native",
+    "12_video_generation": "视频生成",
     "20_agent_skills": "Agent Skills",
     "21_openspec_practise": "OpenSpec",
     "98_llm_programming": "LLM 编程",
@@ -124,7 +125,7 @@ def build_latest():
             "url": url,
             "date": datetime.fromtimestamp(info["last_ts"], timezone.utc).strftime("%Y-%m-%d"),
             "status": "new" if info["added_in_window"] else "updated",
-            "module": MODULE_LABELS.get(module_raw, module_raw),
+            "module": MODULE_LABELS.get(module_raw, module_raw) or "站点",
         })
         if len(items) >= MAX_ITEMS:
             break
